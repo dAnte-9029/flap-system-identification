@@ -56,7 +56,7 @@ def run(model,task,seed,gpu):
     flight=pd.read_parquet(CACHE/"validation"/"windows.parquet").flight
     cfg=dict(model=model,task=task,seed=seed,base=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),
              dataset="velocity_rate_multistep_v1",ntrain=n,nvalidation=len(flight),batch=BATCH,epochs=EPOCHS,updates=total,
-             parameters=sum(p.numel() for p in net.parameters()),gpu=gpu,device=torch.cuda.get_device_name(),torch=torch.__version__)
+             parameters=sum(p.numel() for p in net.parameters()),gpu=gpu,device=torch.cuda.get_device_name(),torch=str(torch.__version__))
     dump(root/"config.json",cfg)
     print(root.name,cfg["parameters"],total,flush=True)
     static=[x[:BATCH].clone() for x in train]
@@ -85,7 +85,7 @@ def run(model,task,seed,gpu):
             net.eval()
             scores=np.concatenate([loss_items(net,[x[k:k+BATCH] for x in val]).cpu().numpy() for k in range(0,len(flight),BATCH)])
             net.train()
-        score=pd.Series(scores).groupby(flight.to_numpy()).mean().mean()
+        score=float(pd.Series(scores).groupby(flight.to_numpy()).mean().mean())
         delta=(tracked-init).abs().max().item()
         if not np.isfinite(score) or not delta>0:raise ValueError("invalid validation or no update")
         row=dict(epoch=epoch,updates=step,train=float(np.mean(losses)),validation=score,parameter_delta=delta,elapsed_s=time.monotonic()-begin)
