@@ -1,0 +1,10 @@
+{
+  "paired_metric_rows": 672,
+  "band_rows": 840,
+  "step_response_rows": 756,
+  "checkpoint_log_pairs": 24,
+  "max_archive_error_M0": 9.999999994736442e-08,
+  "max_archive_error_M1_q": 6.845209855055323e-07,
+  "matched_M0_rows": 96,
+  "matched_M1_rows": 96
+}

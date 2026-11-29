@@ -1,0 +1,58 @@
+base: 418020f4213609226fdcafe0b69b4b89b716a9c4
+dataset: reference_dynamics_data_v1/training_contract
+partitions: [train_mode3, validation_mode3]
+frame: origin_heading_local
+dt: 0.02
+history_samples: 26
+future_steps: 50
+physical_channels: [roll, pitch, v_forward, v_right, vD, p, q, r]
+commands: [roll_sp_rad, pitch_sp_rad, thrust_body_x]
+encoder: GRU
+hidden: 16
+seeds: [17, 23, 42]
+checkpoints: [1600, 3200]
+batch_size: 32
+optimizer: Adam
+lr: mission_koopman_round2.supplemental.rate
+grad_clip: 1.0
+consistency: 0.1
+loss: standardized_8_axis_MSE_plus_random_horizon_hidden_MSE
+sampler: paired_v2_CPU_generator_randint_window_then_horizon
+frequency:
+  profile: ../mission_frequency_timing/results/train_delay_profile.csv
+  selection: minimum_train_mse
+  origin: measured_grid_phase_and_frequency
+  past_thrust: four_pre_origin_commands
+  future_thrust: supplied_plan
+  integration: trapezoid_fixed_grid
+models:
+  M0: archived_koopman
+  M1: M0_plus_v3_train_fitted_q_second_harmonic_v5_predicted_phase
+  M2: M0_plus_train_least_squares_four_predicted_features_by_eight_outputs
+  M3: joint_affine_fundamental
+  M4: joint_affine_second_harmonic
+  M5: joint_affine_both_harmonics
+  M6: joint_affine_both_plus_residual_MLP_z_u_xi_tanh_width24
+evaluation:
+  horizons: [wave, 200ms, 500ms, 1s]
+  grouping: per_seed_per_flight_then_equal_mean
+  dct_band_edges_hz: [0, 2, 6, 11, 25]
+  position: right_endpoint_velocity_rectangle_in_NED_against_logged_displacement
+  example: middle_window_of_each_validation_flight_seed17_3200
+  timing: single_thread_CPU_origin_batch1_complete_normalized_history_to_physical_rollout
+normalization: original_v1_training_mean_and_std_shared_horizontal_velocity_scale
+initialization: same_seed_archived_architecture_plus_zero_columns_for_phase
+teacher: true_future_H26_window_only_as_consistency_target_with_v2_gradient
+network_depth: single_layer_GRU_hidden16_plus_full_24D_state_recurrence
+train_device: CUDA_FP32
+frequency_computation: fixed_grid_FP64_integral_then_FP32_features
+bench_device: Intel_Core_i9_14900K_single_PyTorch_thread
+runtime: PyTorch_2.7.0_cu128_RTX4090
+inference_benchmark:
+  logical_cpu: 8
+  batch: 1
+  pytorch_threads: 1
+  warmup_windows: 10
+  timed_validation_windows: 100
+  statistic_per_checkpoint: [median_ms, p90_ms]
+  includes: [phase_clock_if_used, encoder, propagation_50, physical_readout]
