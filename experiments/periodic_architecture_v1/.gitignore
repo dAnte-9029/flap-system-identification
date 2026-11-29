@@ -1,0 +1,4 @@
+results/cache/
+results/members/
+results/predictions/
+results/*.log

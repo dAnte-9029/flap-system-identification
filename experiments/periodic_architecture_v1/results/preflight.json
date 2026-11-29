@@ -1,0 +1,10 @@
+{
+  "causal_network_prefixes": 5,
+  "native_history_prefixes": 120,
+  "analytic_checks": [
+    "linear_ramp",
+    "sinusoid"
+  ],
+  "train_flights": 93,
+  "validation_flights": 27
+}

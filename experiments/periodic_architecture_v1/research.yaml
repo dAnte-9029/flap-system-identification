@@ -1,0 +1,19 @@
+base: 884d93d6
+dataset_registry: configs/data/velocity_rate_dataset_registry.yaml
+dataset: velocity_rate_multistep_v1
+partitions: [train, validation]
+matrix:
+  architectures: [mlp, gru, lstm, tcn, transformer]
+  tasks: [RAW, AVG]
+  seeds: [17, 29, 43]
+history_s: 0.4
+increment_step_s: 0.02
+train_horizon_s: 0.5
+eval_horizons_s: [0.2, 0.5, 1.0, 2.0]
+train_entry: train_member.py
+evaluation_entry: evaluate.py
+training:
+  completion: {mode: fixed_budget, epochs: 24, batch_size: 256}
+  best: lowest_flight_equal_normalized_native_validation_mse_0.5s
+primary: 0.5s_full_window_slow_target_and_task_gap_interaction
+bootstrap: {unit: flight, paired: true, draws: 2000, seed: 17}

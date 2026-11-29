@@ -1,0 +1,10 @@
+{
+  "native": "velocity_rate_multistep_v1",
+  "canonical": "canonical_v0.4_training_ready_split_measured_massprops_ratio8_phasefix_v3",
+  "native_dev_logs": 161,
+  "canonical_dev_logs": 25,
+  "matching_log_names": [],
+  "source": "/home/zn/flap-system-identification/dataset/velocity_rate_multistep_v1",
+  "counts_per_motor_revolution": 4096,
+  "ratio": "per-flight FLAP_RATIO"
+}
