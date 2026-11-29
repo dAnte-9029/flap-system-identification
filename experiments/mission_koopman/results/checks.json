@@ -1,0 +1,20 @@
+{
+  "train": {
+    "windows": 1076,
+    "flights": 5,
+    "max_inverse_rotation_m_s": 2.0265579223632812e-06,
+    "dates": [
+      "2026.9.6"
+    ]
+  },
+  "validation": {
+    "windows": 1521,
+    "flights": 4,
+    "max_inverse_rotation_m_s": 1.9073486328125e-06,
+    "dates": [
+      "2026.9.7"
+    ]
+  },
+  "parallel_vs_serial_max_normalized": 3.0994415283203125e-06,
+  "prefix_and_autonomous_input_invariance": "passed"
+}

@@ -1,0 +1,12 @@
+dataset: reference_dynamics_data_v1_contract
+mode: mission_loiter_target
+seed: 17
+hidden: [8, 16, 32]
+primary_hidden: 16
+frames: [ned, local]
+models: [persistence, autonomous, nonlinear, koopman]
+steps: 1600
+batch: 32
+dt: 0.02
+history: 26
+forecast: 50
