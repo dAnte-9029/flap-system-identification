@@ -1,0 +1,5 @@
+{
+  "original_float32_max": 1.3516998298435112e-08,
+  "diagnostic_float64_max": 1.1157419146923253e-06,
+  "past_measured_mean_to_future_mean_frequency_rmse_hz": 0.21451352107300037
+}
