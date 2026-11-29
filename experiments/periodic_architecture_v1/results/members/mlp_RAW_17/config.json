@@ -1,0 +1,16 @@
+{
+  "model": "mlp",
+  "task": "RAW",
+  "seed": 17,
+  "base": "19812c3071587bfacdcedb3ae4b7a36b4b2d8675",
+  "dataset": "velocity_rate_multistep_v1",
+  "ntrain": 10383,
+  "nvalidation": 2851,
+  "batch": 256,
+  "epochs": 24,
+  "updates": 984,
+  "parameters": 33474,
+  "gpu": 0,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.0+cu128"
+}

@@ -1,0 +1,7 @@
+{
+  "members": 30,
+  "max_same_operator_identity_error": 8.646416915780719e-13,
+  "paired_windows": 2851,
+  "flights": 27,
+  "native_endpoints_tolerance_s": 0.012
+}

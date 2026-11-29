@@ -1,0 +1,7 @@
+{
+  "steps": 984,
+  "best": 0.032566722482442856,
+  "best_epoch": 22,
+  "seconds": 4.207204298116267,
+  "recovered": "Completed all epochs; converted NumPy score for JSON serialization."
+}
