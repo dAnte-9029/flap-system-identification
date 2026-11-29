@@ -1,0 +1,2 @@
+M6 17 800 0.23705 10.21
+M6 17 400 -> 800 matches all tensors, RNG and losses exactly

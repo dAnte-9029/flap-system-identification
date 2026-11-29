@@ -1,0 +1,10 @@
+{
+  "checkpoints": 192,
+  "common_windows": 1521,
+  "training_windows": 1076,
+  "matched_v6_metric_rows": 192,
+  "v6_metric_max_difference": 0.0,
+  "v6_weight_max_difference": 0.0,
+  "grid_metric_rows": 38400,
+  "held_out_rules": 64
+}

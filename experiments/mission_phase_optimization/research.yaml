@@ -1,0 +1,38 @@
+base: 1af6948d7e2970eb754463ae1d9e2b27da0bda79
+contract: reference_dynamics_data_v1/training_contract
+splits: [train_mode3, validation_mode3]
+frame: origin_heading_local
+history_rows: 26
+horizon_rows: 50
+dt_s: 0.02
+seeds: [17, 23, 42]
+batch: 32
+steps: 3200
+interval: 400
+optimizer: torch.optim.Adam_defaults
+schedule: v2_supplemental.rate
+gradient_clip: 1.0
+consistency: 0.1
+encoder_hidden: 16
+clock: v5_positive_thrust_delay4_origin_only_fixed_grid
+baseline_gru_width: 32
+lofo: select_one_step_per_structure_on_other_3_flights_and_all_3_seeds
+reference: archived_M5_step3200_on_same_selection_flights
+tie_break: earliest_step
+p_thresholds_train_only:
+  absolute_p_large_quantile: 0.90
+  abs_delta_p_per_grid_step_spike_quantile: 0.95
+  abs_origin_roll_quantile: 0.5
+  planned_roll_sp_max_deviation_from_first_quantile: 0.5
+p_head: train_LS_no_intercept_harmonic_pairs_1_2_3_4_on_frozen_3200_residual
+p_oracle: future_measured_grid_phase_for_diagnostic_head_only
+D1_candidate_if_tradeoff: double_velocity_axis_weights_normalize_sum_to_8
+D3_after_D1:
+  arms: [AngLinear, AngTanh]
+  parent: M5
+  bottleneck_rank: 8
+  output_coordinates: [p, q, r]
+  input: all_24_lifted_states_and_current_3_controls_and_next_4_predicted_phase_features
+  output_weights: zero_initialization
+  common_parameters: 2536
+  weighted_loss: false
