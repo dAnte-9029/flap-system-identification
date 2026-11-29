@@ -1,0 +1,14 @@
+{
+  "model": "tcn",
+  "arm": "RAW",
+  "seed": 17,
+  "gpu": 1,
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "uuid": "8779821a-e3ac-305e-698b-553198b51b1f",
+  "base": "eda61246c780a113efa174f1f84d0c47c0984dd3",
+  "parameters": 33564,
+  "batch": 256,
+  "updates_per_epoch": 41,
+  "selection": "minimum flight-equal native 0.5 s normalized MSE",
+  "dataset": "velocity_rate_multistep_v1"
+}

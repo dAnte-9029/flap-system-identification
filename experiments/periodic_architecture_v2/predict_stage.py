@@ -26,7 +26,7 @@ def predict(stage,model,arm,seed,epoch):
     np.save(dest/f"{model}_{arm}_{seed}.npy",path)
 def main(stage):
     epoch=24 if stage=="A24" else json.loads((OUT/(stage+"_complete.json")).read_text())["epoch"]
-    aepoch=json.loads((OUT/"A_complete.json").read_text())["epoch"]
+    aepoch=json.loads((OUT/"A_complete.json").read_text())["epoch"] if stage=="B" else epoch
     for m in MODELS:
         for s in SEEDS:
             for arm in (["RAW","AVG"] if stage in ("A","A24") else ["B1","AVG"]):

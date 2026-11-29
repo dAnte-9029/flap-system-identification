@@ -1,0 +1,14 @@
+{
+  "model": "lstm",
+  "arm": "AVG",
+  "seed": 17,
+  "gpu": 0,
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "uuid": "3c1b267e-85c0-d179-2a14-4ae44cc6a267",
+  "base": "eda61246c780a113efa174f1f84d0c47c0984dd3",
+  "parameters": 29866,
+  "batch": 256,
+  "updates_per_epoch": 41,
+  "selection": "minimum flight-equal native 0.5 s normalized MSE",
+  "dataset": "velocity_rate_multistep_v1"
+}

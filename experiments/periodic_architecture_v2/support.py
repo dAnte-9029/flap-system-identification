@@ -31,6 +31,9 @@ def main():
                         rec["oldest_avg_s_"+ch]=dec-t[first].min()
                         rec["avg_extra_s_"+ch]=t[sel].min()-t[first].min()
                         rec["initial_avg_span_s_"+ch]=dec-t[first[-1]]
+                        rec["B1_support_s_"+ch]=max(rec["oldest_raw_s_"+ch],rec["initial_avg_span_s_"+ch])
+                        rec["B2_support_s_"+ch]=rec["oldest_avg_s_"+ch]
+                        rec["extra_B2_over_B1_s_"+ch]=rec["B2_support_s_"+ch]-rec["B1_support_s_"+ch]
                     rows.append(rec)
         frame=pd.DataFrame(rows).set_index("index").sort_index()
         assert frame.window.to_list()==ids.window.to_list()

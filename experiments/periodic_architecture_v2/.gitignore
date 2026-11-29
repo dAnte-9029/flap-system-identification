@@ -2,3 +2,5 @@ results/cache/
 results/predictions/
 results/logs/
 results/members/*/resume.pt
+results/score_*.log
+results/summary_*.log

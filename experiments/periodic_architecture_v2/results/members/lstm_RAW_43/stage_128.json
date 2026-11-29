@@ -1,0 +1,7 @@
+{
+  "epoch": 128,
+  "best": 0.23726265132427216,
+  "best_epoch": 125,
+  "plateau": true,
+  "updates": 5248
+}
