@@ -1,0 +1,9 @@
+{
+  "dataset": "velocity_rate_multistep_v1",
+  "hashes": 359,
+  "partitions": [
+    "train",
+    "validation"
+  ],
+  "original": "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v1/experiments/periodic_architecture_v1/results"
+}

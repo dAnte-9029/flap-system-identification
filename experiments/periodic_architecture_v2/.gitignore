@@ -1,0 +1,4 @@
+results/cache/
+results/predictions/
+results/logs/
+results/members/*/resume.pt

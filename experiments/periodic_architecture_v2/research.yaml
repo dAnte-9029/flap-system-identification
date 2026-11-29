@@ -1,0 +1,20 @@
+base: a1ee507f558ef3460cce2782961f7bddf3f1a213
+dataset: velocity_rate_multistep_v1
+train: {flights: 93, windows: 10383}
+validation: {flights: 27, windows: 2851}
+history_s: 0.4
+step_s: 0.02
+training_horizon_s: 0.5
+seeds: [17,29,43]
+training:
+  completion: {mode: validation_plateau, first_decision_epoch: 128, extension_epochs: 16, maximum_relative_median_change: 0.01, maximum_relative_best_gain_in_last_16_epochs: 0.005}
+  lr_schedule: {1: 0.001, 49: 0.0003, 81: 0.0001, 113: 0.00003, 145: 0.00001}
+  optimizer: Phase I AdamW
+  selection: lowest 0.5 s validation loss so far
+  allocation: same physical GPU for each architecture-seed triplet RAW-AVG-B1
+evaluation:
+  horizons_s: [0.2, 0.5, 1.0, 2.0]
+  intervals_s: [[0.5,1.0], [1.0,2.0]]
+  bootstrap: {draws: 2000, seed: 17, cluster: flight, fixed_seeds: true}
+  primary_checks: [0.5s rate, 2s vD, 2s six-axis relative score, incremental interval errors]
+  operators: [native_trailing_beat, no_preorigin_observation, decision_known_period]

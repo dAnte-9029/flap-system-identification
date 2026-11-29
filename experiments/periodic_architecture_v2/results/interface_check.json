@@ -1,0 +1,27 @@
+{
+  "mlp": {
+    "params": 33474,
+    "b2_prediction_max_error": 0,
+    "b2_native_loss_max_error": 0
+  },
+  "gru": {
+    "params": 31272,
+    "b2_prediction_max_error": 0,
+    "b2_native_loss_max_error": 0
+  },
+  "lstm": {
+    "params": 29866,
+    "b2_prediction_max_error": 0,
+    "b2_native_loss_max_error": 0
+  },
+  "tcn": {
+    "params": 33564,
+    "b2_prediction_max_error": 0,
+    "b2_native_loss_max_error": 0
+  },
+  "transformer": {
+    "params": 34222,
+    "b2_prediction_max_error": 0,
+    "b2_native_loss_max_error": 0
+  }
+}
