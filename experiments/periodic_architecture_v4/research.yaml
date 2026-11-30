@@ -1,0 +1,9 @@
+base: e94879f3bd458740057c5d7cdf455072f59a9117
+dataset: velocity_rate_multistep_v1
+train_windows: 10383
+validation_windows: 2851
+models: [gru, tcn]
+seeds: [17, 29, 43]
+arms: [D1, D2]
+training: {new_steps: 100, reused_steps: 25, dt_seconds: 0.02, history_seconds: 0.4, common_epoch: 144, updates_per_epoch: 41, extension_epochs: 16, completion: phase_III_plateau}
+evaluation: {primary: full_2s_slow_vD, bootstrap_unit: paired_flight, draws: 2000, bootstrap_seed: 17, selection: [own_horizon_best, epoch_144_last]}

@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+import os
 import sys
 import numpy as np
 HERE=Path(__file__).resolve().parent
@@ -8,8 +9,8 @@ sys.path.insert(0,str(V2))
 from protocol import MAIN, ROOT, AXES, SEEDS, HORIZONS, physical_gpu, rate, plateau, dump
 OLD=MAIN/".worktrees/periodic-dynamics-architecture-comparison-v2/experiments/periodic_architecture_v2"
 CACHE=OLD/"results/cache"
-OUT=HERE/"results"
-EXT=OUT/"native"
+OUT=Path(os.environ.get("FLAP_PERIODIC_RUN_DIR", HERE/"results"))
+EXT=Path(os.environ.get("FLAP_PERIODIC_NATIVE_CACHE", OUT/"native"))
 MODELS=("gru","tcn")
 MAPPING={"C1":"RAW","C2":"B1","C3":"AVG"}
 TARGET={"C1":"RAW","C2":"AVG","C3":"AVG","D1":"AVG","D2":"AVG"}
