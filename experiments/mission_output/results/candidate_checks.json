@@ -1,0 +1,44 @@
+[
+  {
+    "name": "HistorySkip",
+    "seed": 17,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 8.326672684688674e-17
+  },
+  {
+    "name": "ContextSkip",
+    "seed": 17,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 8.326672684688674e-17
+  },
+  {
+    "name": "HistorySkip",
+    "seed": 23,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 8.326672684688674e-17
+  },
+  {
+    "name": "ContextSkip",
+    "seed": 23,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 8.326672684688674e-17
+  },
+  {
+    "name": "HistorySkip",
+    "seed": 42,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 2.220446049250313e-16
+  },
+  {
+    "name": "ContextSkip",
+    "seed": 42,
+    "init_error": 0.0,
+    "suffix_prefix": 0.0,
+    "score_diff": 8.326672684688674e-17
+  }
+]
