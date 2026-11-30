@@ -1,0 +1,13 @@
+study: periodic-dynamics-architecture-comparison-v8
+parent: ee86142d45a4aad57d381e05a19c799906213f64
+training: false
+seeds: [17, 29, 43]
+populations:
+  development: {windows: 2851, flights: 27}
+  historical_holdout: {windows: 3382, flights: 28, role: supplementary}
+statistics: {unit: flight, resamples: 2000, seed: 17, intervals: percentile_95, seed_estimand: fixed_mean}
+E1: {arm: C1, supervision_s: 2, orders: [1, 2, 3], native_clocks: [v, w], fit_window_s: 2}
+E2: {cutpoints: development_axis_specific_tertiles, continuous: within_flight_spearman}
+E3: {history_nodes: 21, diagnostic_steps: [1, 10, 25, 50, 100], suffix_mass: 0.95, numerical_zero_mass: 1.0e-10}
+E4: {dt_s: 0.02, reset_steps: [1, 5, 10, 25, 50], perturb_steps: [0, 25], perturb_norm: 0.01}
+E5: deferred

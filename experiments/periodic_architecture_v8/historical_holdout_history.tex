@@ -1,0 +1,37 @@
+\begin{tabular}{lllrr}
+\toprule
+ &  &  & mass & nodes95 \\
+model & training steps & mode &  &  \\
+\midrule
+\multirow[t]{4}{*}{gru} & \multirow[t]{2}{*}{25} & direct & 0.0202 & 18.5000 \\
+ &  & full & 1.5149 & 18.6667 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{100} & direct & 0.0352 & 18.9524 \\
+ &  & full & 0.2490 & 18.8333 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{lstm} & \multirow[t]{2}{*}{25} & direct & 0.0478 & 19.1905 \\
+ &  & full & 1.8900 & 19.3095 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{100} & direct & 0.0444 & 18.6429 \\
+ &  & full & 0.2997 & 18.8333 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{mlp} & \multirow[t]{2}{*}{25} & direct & 0.7907 & 21.0000 \\
+ &  & full & 2.7465 & 20.9881 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{100} & direct & 0.2515 & 20.1429 \\
+ &  & full & 0.7626 & 20.9643 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{tcn} & \multirow[t]{2}{*}{25} & direct & 0.0000 & 0.0000 \\
+ &  & full & 1.5482 & 18.8571 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{100} & direct & 0.0000 & 0.0000 \\
+ &  & full & 0.1541 & 18.9762 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{transformer} & \multirow[t]{2}{*}{25} & direct & 0.0000 & 0.0000 \\
+ &  & full & 0.2574 & 19.9405 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{100} & direct & 0.0000 & 0.0000 \\
+ &  & full & 0.2186 & 19.7619 \\
+\cline{1-5} \cline{2-5}
+\bottomrule
+\end{tabular}
