@@ -1,0 +1,6 @@
+category,category_label,compatibility,records,physical_logs
+2,documented_project_exposure,basis_confirmed,148,148
+2,documented_project_exposure,incompatible,45,45
+2,documented_project_exposure,uncertain,74,74
+3,observation_or_platform_incompatible,incompatible,169,168
+4,history_or_admissibility_unresolved,uncertain,49,49

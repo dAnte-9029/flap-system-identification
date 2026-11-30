@@ -1,0 +1,22 @@
+phase: VI
+base: 61a906970272d280892dd28a3b7ebe1887c29788
+dataset: velocity_rate_multistep_v1
+frozen_protocol_lock_sha256: e2e35864db3a8b92e8eff7e25633bab063ed9b065f1b61779574e4c3ce74acbd
+model_count: 105
+new_training_runs: 0
+primary_question: RQ2
+routes:
+  historical_holdout:
+    population: series_held_out_with_documented_prior_project_performance
+    source_partition: test
+    flight_roster: historical_roster.csv
+    expected_dates: {"2026-09-08": 6, "2026-09-19": 22}
+    authorization: separate_explicit_user_authorization
+  new_independent:
+    population: additional_native_six_axis_flights_after_use_history_review
+    source_partition: separately_registered
+    authorization: separate_explicit_user_authorization
+  development_replay:
+    source_partition: validation
+    purpose: verification_only
+phase_v_project_independence: not_passed

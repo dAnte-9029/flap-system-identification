@@ -1,0 +1,9 @@
+{
+  "metadata_only_roster_size": 28,
+  "checks": {
+    "no_authorization": "historical holdout requires separate explicit user authorization",
+    "mismatched_authorization": "authorization does not identify this frozen historical cohort and purpose",
+    "metadata_only_cannot_read": "metadata-only cohort cannot read held-out observations",
+    "original_v5_independence_gate": "V-A independence audit has no test clearance"
+  }
+}

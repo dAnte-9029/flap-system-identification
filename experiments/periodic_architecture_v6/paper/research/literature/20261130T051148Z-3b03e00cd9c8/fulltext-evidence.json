@@ -1,0 +1,42 @@
+{
+  "doi:10.48550/arxiv.2206.12928": {
+    "id": "doi:10.48550/arxiv.2206.12928",
+    "verdict": "eligible",
+    "reason": "作者实验全因子表交叉三种拟合长度、三种历史估计长度和四种估计器，可反证一般性的历史与时域新颖性声明。",
+    "fulltext": {
+      "version": "author arXiv full text",
+      "source": "https://arxiv.org/pdf/2206.12928",
+      "locator": "Tables 1, 3 and Figures 11 and 12 in the pick-and-place section"
+    },
+    "implementation": {
+      "status": "open_source",
+      "repository": "https://github.com/forgi86/sysid-neural-estimator",
+      "attribution": "https://github.com/forgi86/sysid-neural-estimator/blob/7473be56be61b53f4e035db6c41cf4efbdc8cff3/README.md",
+      "revision": "7473be56be61b53f4e035db6c41cf4efbdc8cff3",
+      "license": "MIT",
+      "license_source": "https://github.com/forgi86/sysid-neural-estimator/blob/7473be56be61b53f4e035db6c41cf4efbdc8cff3/LICENSE.md",
+      "locator": "examples/pick_place/does/doe1_plan.py, build.full_fact",
+      "finding": "作者实验全因子表交叉三种拟合长度、三种历史估计长度和四种估计器，可反证一般性的历史与时域新颖性声明。"
+    }
+  },
+  "doi:10.48550/arxiv.2210.14816": {
+    "id": "doi:10.48550/arxiv.2210.14816",
+    "verdict": "eligible",
+    "reason": "历史输入输出经 encoder 初始化，模型按未来控制递推 T 步。作者另公开了图 3–4 和图 6 的独立实验代码块。",
+    "fulltext": {
+      "version": "published Automatica article",
+      "source": "https://research.tue.nl/files/306054248/1-s2.0-S0005109823003710-main.pdf",
+      "locator": "Sections 5.4 and 5.6, Figures 3, 4 and 6"
+    },
+    "implementation": {
+      "status": "open_source",
+      "repository": "https://github.com/GerbenBeintema/deepSI",
+      "attribution": "https://research.tue.nl/files/306054248/1-s2.0-S0005109823003710-main.pdf",
+      "revision": "3851ebda19144c658e0efc9beed25d3c916ed8d5",
+      "license": "BSD-3-Clause",
+      "license_source": "https://github.com/GerbenBeintema/deepSI/blob/3851ebda19144c658e0efc9beed25d3c916ed8d5/LICENSE",
+      "locator": "deepSI/models.py, SUBNET.create_arrays and SUBNET.forward",
+      "finding": "历史输入输出经 encoder 初始化，模型按未来控制递推 T 步。作者另公开了图 3–4 和图 6 的独立实验代码块。"
+    }
+  }
+}

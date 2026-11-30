@@ -1,0 +1,192 @@
+root,extension,path,category
+/home/zn/QgcLogs,.ulog,,none found
+/home/zn/QgcLogs,.px4log,,none found
+/home/zn/QgcLogs,.bin,,none found
+/home/zn/QgcLogs,.bag,,none found
+/home/zn/QgcLogs,.db3,,none found
+/home/zn/QgcLogs,.7z,,none found
+/home/zn/QgcLogs,.tgz,,none found
+/home/zn/QgcLogs,.tar,,none found
+/home/zn/QgcLogs,.rar,,none found
+/home/zn/QgcLogs,.tlog,,none found
+/home/zn/QgcLogs,.ulg.gz,,none found
+/home/zn/QgcLogs,.ulg.xz,,none found
+/home/zn/QgcLogs,.ulg.zst,,none found
+/home/zn/QgcLogs,.ubx,,none found
+/home/zn/QgcLogs,.mcap,,none found
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/9.12数据/归档.zip,archive central directory listed in zip_inventory
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/9.12数据/._归档.zip,filesystem metadata
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/9.28数据/analysis_928.zip,archive central directory listed in zip_inventory
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/9.28数据/analysis_928_c_release_audit.zip,archive central directory listed in zip_inventory
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/9.28数据/analysis_928_wp.zip,archive central directory listed in zip_inventory
+/home/zn/QgcLogs,.zip,/home/zn/QgcLogs/10.11数据-1/归档.zip,archive central directory listed in zip_inventory
+/home/zn/数据,.ulog,,none found
+/home/zn/数据,.px4log,,none found
+/home/zn/数据,.bin,,none found
+/home/zn/数据,.bag,,none found
+/home/zn/数据,.db3,,none found
+/home/zn/数据,.7z,,none found
+/home/zn/数据,.tgz,,none found
+/home/zn/数据,.tar,,none found
+/home/zn/数据,.rar,,none found
+/home/zn/数据,.tlog,,none found
+/home/zn/数据,.ulg.gz,,none found
+/home/zn/数据,.ulg.xz,,none found
+/home/zn/数据,.ulg.zst,,none found
+/home/zn/数据,.ubx,,none found
+/home/zn/数据,.mcap,,none found
+/home/zn/数据,.zip,/home/zn/数据/9.12数据/归档.zip,archive central directory listed in zip_inventory
+/home/zn/数据,.zip,/home/zn/数据/9.12数据/._归档.zip,filesystem metadata
+/home/zn/flap-trajectory-reconstrction,.ulog,,none found
+/home/zn/flap-trajectory-reconstrction,.px4log,,none found
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/full_observation_reconstruction_v1/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/full_observation_reconstruction_v1/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/full_observation_reconstruction_v1/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_1_20261017/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_1_20261017/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_1_20261017/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_20261017/postfit_verification/stage02_verify.bin,reconstruction numerical verification product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_6_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_6_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_6_20261019/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_3B_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_3B_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_3B_20261019/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_original/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_original/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_original/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_adapted/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_adapted/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_adapted/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage01_20261017/build_initial/CMakeFiles/3.22.1/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_20261017/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_20261017/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_20261017/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_4_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_4_20261019/build/CMakeFiles/3.31.8/CMakeDetermineCompilerABI_CXX.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bin,/home/zn/flap-trajectory-reconstrction/runs/stage02_4_20261019/build/CMakeFiles/FindOpenMP/ompver_C.bin,CMake build product
+/home/zn/flap-trajectory-reconstrction,.bag,,none found
+/home/zn/flap-trajectory-reconstrction,.db3,,none found
+/home/zn/flap-trajectory-reconstrction,.7z,,none found
+/home/zn/flap-trajectory-reconstrction,.tgz,,none found
+/home/zn/flap-trajectory-reconstrction,.tar,,none found
+/home/zn/flap-trajectory-reconstrction,.rar,,none found
+/home/zn/flap-trajectory-reconstrction,.tlog,,none found
+/home/zn/flap-trajectory-reconstrction,.ulg.gz,,none found
+/home/zn/flap-trajectory-reconstrction,.ulg.xz,,none found
+/home/zn/flap-trajectory-reconstrction,.ulg.zst,,none found
+/home/zn/flap-trajectory-reconstrction,.ubx,,none found
+/home/zn/flap-trajectory-reconstrction,.mcap,,none found
+/home/zn/flap-trajectory-reconstrction,.zip,,none found
+/home/zn/flapping_wing_robot,.ulog,,none found
+/home/zn/flapping_wing_robot,.px4log,,none found
+/home/zn/flapping_wing_robot,.bin,,none found
+/home/zn/flapping_wing_robot,.bag,,none found
+/home/zn/flapping_wing_robot,.db3,,none found
+/home/zn/flapping_wing_robot,.7z,,none found
+/home/zn/flapping_wing_robot,.tgz,,none found
+/home/zn/flapping_wing_robot,.tar,,none found
+/home/zn/flapping_wing_robot,.rar,,none found
+/home/zn/flapping_wing_robot,.tlog,,none found
+/home/zn/flapping_wing_robot,.ulg.gz,,none found
+/home/zn/flapping_wing_robot,.ulg.xz,,none found
+/home/zn/flapping_wing_robot,.ulg.zst,,none found
+/home/zn/flapping_wing_robot,.ubx,,none found
+/home/zn/flapping_wing_robot,.mcap,,none found
+/home/zn/flapping_wing_robot,.zip,,none found
+/home/zn/flap_sensing,.ulog,,none found
+/home/zn/flap_sensing,.px4log,,none found
+/home/zn/flap_sensing,.bin,,none found
+/home/zn/flap_sensing,.bag,,none found
+/home/zn/flap_sensing,.db3,,none found
+/home/zn/flap_sensing,.7z,,none found
+/home/zn/flap_sensing,.tgz,,none found
+/home/zn/flap_sensing,.tar,,none found
+/home/zn/flap_sensing,.rar,,none found
+/home/zn/flap_sensing,.tlog,,none found
+/home/zn/flap_sensing,.ulg.gz,,none found
+/home/zn/flap_sensing,.ulg.xz,,none found
+/home/zn/flap_sensing,.ulg.zst,,none found
+/home/zn/flap_sensing,.ubx,,none found
+/home/zn/flap_sensing,.mcap,,none found
+/home/zn/flap_sensing,.zip,,none found
+/home/zn/flap-system-identification,.ulog,,none found
+/home/zn/flap-system-identification,.px4log,,none found
+/home/zn/flap-system-identification,.bin,,none found
+/home/zn/flap-system-identification,.bag,,none found
+/home/zn/flap-system-identification,.db3,,none found
+/home/zn/flap-system-identification,.7z,,none found
+/home/zn/flap-system-identification,.tgz,,none found
+/home/zn/flap-system-identification,.tar,,none found
+/home/zn/flap-system-identification,.rar,,none found
+/home/zn/flap-system-identification,.tlog,,none found
+/home/zn/flap-system-identification,.ulg.gz,,none found
+/home/zn/flap-system-identification,.ulg.xz,,none found
+/home/zn/flap-system-identification,.ulg.zst,,none found
+/home/zn/flap-system-identification,.ubx,,none found
+/home/zn/flap-system-identification,.mcap,,none found
+/home/zn/flap-system-identification,.zip,/home/zn/flap-system-identification/research/reproductions/rep-2b73f31d81ac4c60/work/structured_NODEs/Data.zip,external reproduction archive; no native log member
+/home/zn/temp,.ulog,,none found
+/home/zn/temp,.px4log,,none found
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_200eval_tiis6K/portable/c2c/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_200eval_tiis6K/portable/c1/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_200eval_tiis6K/portable/c3a/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2c_promotion_20260812_164646/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2c_promotion_20260812_164646/c1/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_rehearsal_fix_eval_uvuuru/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_rehearsal_fix_eval_uvuuru/c1/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2c_model500_eval_20260812_XYgtjJ/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2b_eval_20260812_XvHIqj/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_c2c_detail_YpE8eG/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_short_resume_eval_Cuwbnk/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2a_retention_20260811/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c1/portable3/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_short_resume_eval_Cuwbnk/c3a/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c1/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c3a/portable2/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2b_c1_retention_20260812_SUGzVz/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_256_validation_20260811/portable_c2a_eval/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c3a/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_eval_VCwUpU/portable/c2c/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_rehearsal_fix_eval_uvuuru/c3a/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_256_validation_20260811/portable_c1_eval/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_eval_VCwUpU/portable/c1/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_benchmark_20260811/portable_env128/train/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_benchmark_20260811/portable_env64/train/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_adaptive_eval_VCwUpU/portable/c3a/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_256_validation_20260811/portable/train/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_promotion_20260812_pHIp7i/c1/portable2/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_cpu_native_benchmark_20260811/portable_env256/train/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2c_525_550_eval_20260812_GrJXZX/c2c/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c2c_525_550_eval_20260812_GrJXZX/c1/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bin,/home/zn/temp/pure_rl_c3a_short_resume_eval_Cuwbnk/c1/portable/cache/nv_shadercache/GLCache/d11dcff50d07dfe9a860932261446f34/39b7e5c3da602aa7/b9f71d29046c5483.bin,simulation shader cache
+/home/zn/temp,.bag,,none found
+/home/zn/temp,.db3,,none found
+/home/zn/temp,.7z,,none found
+/home/zn/temp,.tgz,,none found
+/home/zn/temp,.tar,,none found
+/home/zn/temp,.rar,,none found
+/home/zn/temp,.tlog,,none found
+/home/zn/temp,.ulg.gz,,none found
+/home/zn/temp,.ulg.xz,,none found
+/home/zn/temp,.ulg.zst,,none found
+/home/zn/temp,.ubx,,none found
+/home/zn/temp,.mcap,,none found
+/home/zn/temp,.zip,,none found
+/data/zn,.ulog,,none found
+/data/zn,.px4log,,none found
+/data/zn,.bin,,none found
+/data/zn,.bag,,none found
+/data/zn,.db3,,none found
+/data/zn,.7z,,none found
+/data/zn,.tgz,,none found
+/data/zn,.tar,,none found
+/data/zn,.rar,,none found
+/data/zn,.tlog,,none found
+/data/zn,.ulg.gz,,none found
+/data/zn,.ulg.xz,,none found
+/data/zn,.ulg.zst,,none found
+/data/zn,.ubx,,none found
+/data/zn,.mcap,,none found
+/data/zn,.zip,,none found

@@ -1,0 +1,14 @@
+{
+  "records": 485,
+  "distinct_physical_log_keys": 484,
+  "unresolved_copy_paths": 30,
+  "records_by_category": {
+    "1": 0,
+    "2": 267,
+    "3": 169,
+    "4": 49
+  },
+  "independent_candidate_physical_logs": 0,
+  "archived_role_records": 9017,
+  "archived_role_records_outside_catalog": 0
+}

@@ -1,0 +1,396 @@
+source,revision,role,study,role_class,distinct_tokens,matched_tokens
+/home/zn/flap-system-identification/.worktrees/mission-phase-tcn-v11/experiments/mission_phase_tcn/results/P0_17_3200_metrics.csv.gz,d0793256dc46e001faf1da1ca39389a5517384e982f6b34845d0144c16b783f4,P0 seed17 per-flight scores,Mission v11 working tree,performance,39,39
+/home/zn/flap-system-identification/dataset/trajectory_v1_august_f5_c4/manifest.json,8877de54775f93aa2b594f77e7692a3d592c94e9697dfc75a742c0b5b6847100,sealed August trajectory identity,August trajectory baselines,protected,3,3
+/home/zn/flap-trajectory-reconstrction/runs/stage00_20261017/audit_final/per_log.csv,27e77defa3ade42009203ac3e8113904c797888f1114f72a2682f3b7fb722e06,observability and source QA,trajectory reconstruction stage 00,registered_or_qa,91,91
+IsaacLab/docs/analysis/flapping_px4/px4_real_reference_20260411/px4_real_flight_reference.md,69d316e4434672344e8f04d54f0d4859d05edecf,reported real PX4 regimes informed reset and controller recommendations,IsaacLab simulation controller reference,research_decision,5,5
+IsaacLab/docs/audits/2026-10-29-realflight-aero-evidence/results/response_per_flight.csv,69d316e4434672344e8f04d54f0d4859d05edecf,observed motion/response support used in aerodynamic architecture recommendation,IsaacLab aero architecture,research_decision,161,161
+IsaacLab/source/flapping_bot/flapping_bot/config/real_flight_domain_profile_v1.json,69d316e4434672344e8f04d54f0d4859d05edecf,train distributions set simulator ranges,IsaacLab domain profile,research_decision,20,20
+QgcLogs/analysis_out/2026.3.3_review/real_flights_metrics.csv,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,sensor/control diagnostics; subsequent model use unresolved,QgcLogs instrument comparison,uncertain_use,3,3
+QgcLogs/analysis_out/2026.3.8_rtk_review/rtk_metrics.csv,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,sensor/control diagnostics; subsequent model use unresolved,QgcLogs instrument comparison,uncertain_use,2,2
+QgcLogs/analysis_out/log_0_2026-1-16-15-09-06_vertail1/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_0_2026-1-16-16-33-16loiter/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_0_2026-1-16-17-27-24straight/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_0_2026-1-22-13-33-30NPFG/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_0_2026-1-22-15-01-14l1/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_0_2026-1-22-16-14-44/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_16_2026-1-15-14-22-14thisone/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_17_2026-1-15-15-16-34small_field/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_18_2026-1-8-23-28-58thisone/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_18_2026-1-8-23-28-58thisone_v2/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_1_2026-1-22-13-46-54l1/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_1_2026-1-22-15-13-28npfg/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_1_2026-1-22-16-23-18/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_21_2026-1-15-16-42-36bigger_bat_best/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_2_2026-1-22-17-05-52/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_3_2026-1-22-17-22-38/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_41_2026-1-8-22-52-32/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/log_41_2026-1-8-22-52-32_v2/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/test_log41/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/test_log41_v2/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/test_log41_v3/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/test_log41_v4/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+QgcLogs/analysis_out/test_log45/report.md,54e6ff8550e30aa1a10e6ac10d1aa12fceb15b9a,flight/control-link analysis; subsequent model use unresolved,QgcLogs historical instrumentation,uncertain_use,1,1
+artifacts/20260721_delaurier_attitude_aware_3b5d4ec_ratio8_phasefix_trainval_v4/manifest.json,61a906970272d280892dd28a3b7ebe1887c29788,prior evaluated on train partition,DeLaurier canonical prior,performance,20,20
+artifacts/20260721_delaurier_attitude_aware_3b5d4ec_ratio8_phasefix_trainval_v4/manifest.json,61a906970272d280892dd28a3b7ebe1887c29788,prior evaluated on validation partition,DeLaurier canonical prior,performance,5,5
+dataset/canonical_v0.4_training_ready_split_measured_massprops_ratio8_phasefix_v3/all_logs.csv,61a906970272d280892dd28a3b7ebe1887c29788,registered test,canonical ratio-8 phasefix v3,registered_or_qa,4,4
+dataset/canonical_v0.4_training_ready_split_measured_massprops_ratio8_phasefix_v3/all_logs.csv,61a906970272d280892dd28a3b7ebe1887c29788,registered train,canonical ratio-8 phasefix v3,registered_or_qa,20,20
+dataset/canonical_v0.4_training_ready_split_measured_massprops_ratio8_phasefix_v3/all_logs.csv,61a906970272d280892dd28a3b7ebe1887c29788,registered val,canonical ratio-8 phasefix v3,registered_or_qa,5,5
+dataset/velocity_rate_multistep_v1/flight_provenance.json,61a906970272d280892dd28a3b7ebe1887c29788,test registered and structural QA,native dataset,registered_or_qa,33,33
+dataset/velocity_rate_multistep_v1/flight_provenance.json,61a906970272d280892dd28a3b7ebe1887c29788,train registered and structural QA,native dataset,registered_or_qa,122,122
+dataset/velocity_rate_multistep_v1/flight_provenance.json,61a906970272d280892dd28a3b7ebe1887c29788,validation registered and structural QA,native dataset,registered_or_qa,39,39
+docs/analysis/results/actuator_only_joint_v1/per_log.csv,d0f2bd3de82e41ce3f5e07072d783d30bd40cd0d,aggregate flight record; role unproven,actuator_only_joint_v1,documented_only,17,17
+docs/analysis/results/angular_rate_measurement_audit_v1/alignment_per_flight.csv,ae6afa2c4e937370808ce05f9ad70764ea0f5c88,aggregate flight record; role unproven,angular_rate_measurement_audit_v1,documented_only,20,20
+docs/analysis/results/conditional_excitation_v1/per_log_metrics.csv,bc0895d7a579829f19acf876a3d151a73d7ce8a5,aggregate flight record; role unproven,conditional_excitation_v1,documented_only,41,41
+docs/analysis/results/control_dynamics_realdata_v1/baseline/per_flight.csv,bdbc33eb0380d7185524221f9d3def4d74748210,archived model scores,control_dynamics_realdata_v1,performance,17,17
+docs/analysis/results/control_dynamics_realdata_v1/credibility/per_flight.csv,4cf28fef401cfeece65ace577ca4735167b6a69d,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,17,17
+docs/analysis/results/control_dynamics_realdata_v1/ensemble_candidate/per_flight.csv,440ecb10975da5003bbb16341869cfc1cba22672,archived model scores,control_dynamics_realdata_v1,performance,17,17
+docs/analysis/results/control_dynamics_realdata_v1/local_identification/per_flight.csv,2d6759170f0128a873b12fc1ae2ef66e7c130748,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,58,58
+docs/analysis/results/control_dynamics_realdata_v1/past_residual_information/envelope_coverage_per_flight.csv,2f3eb97791a81711bec11e6744493c538abb161b,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,58,58
+docs/analysis/results/control_dynamics_realdata_v1/past_residual_information/per_flight.csv,c0a15f7f87b507714e70dc6707658417881a3f6f,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,58,58
+docs/analysis/results/control_dynamics_realdata_v1/phase_residual_screen/per_flight.csv,abbd4edfbb02353de20840427d358a1b30b1220d,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,58,58
+docs/analysis/results/control_dynamics_realdata_v1/reference_iv_diagnostic/per_flight.csv,12af74e0bd8b752d6dfd150603796ecd55d523a8,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,41,41
+docs/analysis/results/control_dynamics_realdata_v1/reference_iv_validation/per_flight.csv,708f286489bbc42f4055012886705c46bc279460,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,17,17
+docs/analysis/results/control_dynamics_realdata_v1/reference_semantics/conditional_relevance_per_flight.csv,11ad69b4576be9129bf70768005850373c51c069,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,41,41
+docs/analysis/results/control_dynamics_realdata_v1/response_probe/per_flight.csv,1115ccd6c9b4ec30f5b55f6801a376168f666a75,aggregate flight record; role unproven,control_dynamics_realdata_v1,documented_only,17,17
+docs/analysis/results/control_response_lags_v1/per_log_lags.csv,9d3ac7e81757affcf2725176c11b03585ceae4b6,aggregate flight record; role unproven,control_response_lags_v1,documented_only,41,41
+docs/analysis/results/control_windows_v10/lag_per_flight.csv,8764aa3cd955293472a3df6526b7666eccc58be1,aggregate flight record; role unproven,control_windows_v10,documented_only,5,5
+docs/analysis/results/control_windows_v10/oof_yaw_per_flight.csv,c4397890173a593beb85c05ef547164e34db13ba,archived model scores,control_windows_v10,performance,5,5
+docs/analysis/results/control_windows_v10/state_per_flight.csv,3b85fd3854579b52171cf16c76319092114a7eef,aggregate flight record; role unproven,control_windows_v10,documented_only,5,5
+docs/analysis/results/control_windows_v11/oof_yaw_per_flight.csv,7d623538c5c09421989d9e0183e381e66b99f64b,archived model scores,control_windows_v11,performance,5,5
+docs/analysis/results/control_windows_v11/state_per_flight.csv,e0951781fc436deb5bf400d30886c2e31ee57f71,aggregate flight record; role unproven,control_windows_v11,documented_only,5,5
+docs/analysis/results/control_windows_v12/overall_per_flight.csv,241e9a9d31993e1fbb90f01cb3bf9094e06c721b,aggregate flight record; role unproven,control_windows_v12,documented_only,5,5
+docs/analysis/results/control_windows_v12/posthoc_within_mode_per_flight.csv,6f0940c87b231d3764b4d83429fc4c4c60f16e50,aggregate flight record; role unproven,control_windows_v12,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold0/identity/per_flight.csv,14ad959c72dbd222d0ff421b855c5348f3c47649,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold0/seed17/per_flight.csv,0acc605c489e3190b4f2b13b48d12f2e60b70ba9,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold0/seed23/per_flight.csv,2e971ba7bca896e727d3b7682fecf1392f36799d,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold0/seed42/per_flight.csv,7b89c77046fe562ed8c36590ac173cb5b03650a7,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold1/seed17/per_flight.csv,9e899101f26a2d355e2e1463463f0b9275b53664,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold1/seed23/per_flight.csv,3d6f48206460f3a7b941268aaba87c96ef29feeb,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold1/seed42/per_flight.csv,092d3f68666666a093562bc6cad6622f4e826cc8,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold2/seed17/per_flight.csv,0871f2a489c1b6729241e52d7cb2e55676e2c228,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold2/seed23/per_flight.csv,bf9f8ecaceb2290b9f93a0690f48a38eeab986a4,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold2/seed42/per_flight.csv,c00b5109c01343575a4378dc41ea06baf9e9067c,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold3/seed17/per_flight.csv,4b3d7bfa50f1fdf20a07428b6db3e893a8faa5db,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold3/seed23/per_flight.csv,fadc2fb7b8bf4a763c792997cf4860bf69f8797a,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold3/seed42/per_flight.csv,ddc1aa138e221bb3b637ae8ebdea10eca1f27c8a,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold4/seed17/per_flight.csv,d9bfe5085a3749ad1ece5aadd10404096e81d8a7,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold4/seed23/per_flight.csv,1632f0088b922b08e8f88f18ccaa9055c85b09ff,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/fold4/seed42/per_flight.csv,b9d762b2f21cc3ae41df8ac9b08cc50012c09a3a,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/state_per_flight.csv,25690e3b78d4aed48da6656133cd7676a74d8b39,aggregate flight record; role unproven,control_windows_v13,documented_only,5,5
+docs/analysis/results/control_windows_v13/strata_per_flight.csv,b55160e5e64f65fbea10823fd88595edab20df1a,archived model scores,control_windows_v13,performance,5,5
+docs/analysis/results/control_windows_v13/waveform_per_flight.csv,78d7d486dc2e5ade2afaa2de95933be115203773,archived model scores,control_windows_v13,performance,5,5
+docs/analysis/results/control_windows_v14/block_drift_per_flight.csv,e1378073e551b9f3ab51e8bb337d07c540f80407,aggregate flight record; role unproven,control_windows_v14,documented_only,5,5
+docs/analysis/results/control_windows_v14/source_timing_per_flight.csv,5d22f01c511265cb506d41fa31edda4aed744f4a,aggregate flight record; role unproven,control_windows_v14,documented_only,5,5
+docs/analysis/results/control_windows_v15/prefix_per_flight.csv,e484368d6be78cb45557139b8e363ae7b9fe3233,aggregate flight record; role unproven,control_windows_v15,documented_only,5,5
+docs/analysis/results/control_windows_v15/strata_per_flight.csv,0f0b37bfab056a4aa4e59413edf28574c37aba93,aggregate flight record; role unproven,control_windows_v15,documented_only,5,5
+docs/analysis/results/control_windows_v16/oof_association_per_flight.csv,41e55a1f610743a9906862862c0ec4afb5e3d5c0,aggregate flight record; role unproven,control_windows_v16,documented_only,5,5
+docs/analysis/results/control_windows_v16/per_flight.csv,d0d770c9d984f6fee8f568f66dd9fef74d796bd5,aggregate flight record; role unproven,control_windows_v16,documented_only,5,5
+docs/analysis/results/control_windows_v17/increment_per_flight.csv,b66fed2876412a47a557f3d99e66ff482e4d1494,aggregate flight record; role unproven,control_windows_v17,documented_only,5,5
+docs/analysis/results/control_windows_v17/per_flight.csv,7bc2e5bfe5bb78c9a89409197d4717670b26ca6b,aggregate flight record; role unproven,control_windows_v17,documented_only,5,5
+docs/analysis/results/control_windows_v18/increment_per_flight.csv,a04a31b416e7c88964a7ec6cbb27784bc372c90a,aggregate flight record; role unproven,control_windows_v18,documented_only,5,5
+docs/analysis/results/control_windows_v18/per_flight.csv,0e7f5338ab7567a4c20f201f40ea6eb498070175,aggregate flight record; role unproven,control_windows_v18,documented_only,5,5
+docs/analysis/results/control_windows_v18/reference_per_flight.csv,44c4590687d47cbbf47b7401f9e6c320461075ea,archived model scores,control_windows_v18,performance,5,5
+docs/analysis/results/control_windows_v19/attitude_attribution_per_flight.csv,fd025b543a3be53c8ed9108fb085c4811eb2571d,aggregate flight record; role unproven,control_windows_v19,documented_only,5,5
+docs/analysis/results/control_windows_v19/q_decomposition_per_flight.csv,974c92b921f980daad0154ba0ca7448ca8d7baed,archived model scores,control_windows_v19,performance,5,5
+docs/analysis/results/control_windows_v19/reference_per_flight.csv,e0fa17d5c207d6f84ca42f6985e9abc846de9f84,archived model scores,control_windows_v19,performance,5,5
+docs/analysis/results/control_windows_v2/evaluation/per_flight_rmse.csv,1a616f07c4a925990fb7b18dc8190794d7e2a752,aggregate flight record; role unproven,control_windows_v2,documented_only,9,9
+docs/analysis/results/control_windows_v2/evaluation/worst_flight_rmse.csv,0bffd336c11c68bdf4dd3b20a9fbdc166c2de30d,unresolved schema,control_windows_v2,no_identity_column,0,0
+docs/analysis/results/control_windows_v20/bounds_per_flight.csv,b04adc8583364d41fd781e9b4dcc54ac150e7da6,aggregate flight record; role unproven,control_windows_v20,documented_only,5,5
+docs/analysis/results/control_windows_v20/support_per_flight.csv,8ac6bfada04c20161ee077910290b4b67da33780,aggregate flight record; role unproven,control_windows_v20,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold0/seed17/per_flight.csv,a6cf68d5c14815c020a150394841da75350c9bf8,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold0/seed23/per_flight.csv,218c27dd4b0addc71976c5c87398429968f43d38,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold0/seed42/per_flight.csv,a0cada8255eaa4c932f9e379433262e46ddc3b97,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold1/seed17/per_flight.csv,c50b16da7428545ff18184991add4fda99e86669,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold1/seed23/per_flight.csv,d9929bf0437046b652b26c428ee8c61d15a34427,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold1/seed42/per_flight.csv,dd9b4a6e7cd035a1a06ac1d7761a509fc58283df,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold2/seed17/per_flight.csv,a4016916f5b4debe5df18f130d377f9cc966ac8c,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold2/seed23/per_flight.csv,dfb5d91ddd7da37f7155248d214ab74a596d9fff,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold2/seed42/per_flight.csv,1aaf0ad20c58f747dca6cd8ad09d92ff2aca9db4,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold3/seed17/per_flight.csv,9565040edc0cf42216700d3df628bffae3eec63e,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold3/seed23/per_flight.csv,64fb303a5207d4061dfbbc7e57570c880a3feeb0,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold3/seed42/per_flight.csv,aef7f3aa0df8ac3cdca207b4d620b4eae6e7324d,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold4/seed17/per_flight.csv,6da23c18da227be55c29f5702a244d7244ae1841,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold4/seed23/per_flight.csv,bc55351e4f0e0651d6259d62aadb4fc60d0c4adb,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/fold4/seed42/per_flight.csv,244ffca9a9cb13add4f17189c7f6c6287e019297,aggregate flight record; role unproven,control_windows_v23,documented_only,5,5
+docs/analysis/results/control_windows_v23/metrics_per_flight.csv,26d7f95c3063687352f45ba210b4fe08b886b844,archived model scores,control_windows_v23,performance,5,5
+docs/analysis/results/control_windows_v24/per_flight.csv,de5874dd0b0f85b3cd156d7862502ee30b12bb22,aggregate flight record; role unproven,control_windows_v24,documented_only,5,5
+docs/analysis/results/control_windows_v25/metrics_per_flight.csv,0800a0a30744d5e05fb40a2a849682a2aa609ac1,archived model scores,control_windows_v25,performance,5,5
+docs/analysis/results/control_windows_v25/q_per_flight.csv,e24492fc66e5593f67e320487d43d06df60b92c4,aggregate flight record; role unproven,control_windows_v25,documented_only,5,5
+docs/analysis/results/control_windows_v26/age_per_flight.csv,d16838453828963232f110b6488fe29b80f77a47,aggregate flight record; role unproven,control_windows_v26,documented_only,5,5
+docs/analysis/results/control_windows_v26/association_per_flight.csv,c4cb6316980765ee83497053e99a138986da0f5e,aggregate flight record; role unproven,control_windows_v26,documented_only,5,5
+docs/analysis/results/control_windows_v26/q_per_flight.csv,fcbf61bbb1af8413bb2f8a64393fa5477ee4aca4,aggregate flight record; role unproven,control_windows_v26,documented_only,5,5
+docs/analysis/results/control_windows_v26/q_strata_per_flight.csv,9bd7b4058142db0071bfd9a0b339ebdc1f2df0b5,aggregate flight record; role unproven,control_windows_v26,documented_only,5,5
+docs/analysis/results/control_windows_v26/support_coverage_per_flight.csv,4a05566c6aa0e293e5f30cbe9454f32b8625ffd9,aggregate flight record; role unproven,control_windows_v26,documented_only,5,5
+docs/analysis/results/control_windows_v27/metrics_per_flight.csv,e901191a0b6ca7ca3df9c73f34376b1a13405c90,archived model scores,control_windows_v27,performance,5,5
+docs/analysis/results/control_windows_v27/q_per_flight.csv,8440013444e2712b12a56e50bbc9b224e1510251,aggregate flight record; role unproven,control_windows_v27,documented_only,5,5
+docs/analysis/results/control_windows_v3/diagnostic_per_flight.csv,c10f3465966535e83331c958d003837ad21873bf,aggregate flight record; role unproven,control_windows_v3,documented_only,14,14
+docs/analysis/results/control_windows_v3/evaluation/per_flight_rmse.csv,2dfdb6324457fbfe57a76acd1df10646ff836004,aggregate flight record; role unproven,control_windows_v3,documented_only,9,9
+docs/analysis/results/control_windows_v3/ridge/per_flight_rmse.csv,97392c47c8f3e6e59204dd0b60d487abbe7ef4a2,aggregate flight record; role unproven,control_windows_v3,documented_only,14,14
+docs/analysis/results/control_windows_v3/unit_gravity/diagnosis/per_flight.csv,bc20747dcf58e6b9092bdcaa395370e501077d06,aggregate flight record; role unproven,control_windows_v3,documented_only,14,14
+docs/analysis/results/control_windows_v3/unit_gravity/evaluation/per_flight_rmse.csv,33aa67c8f05550b51777053d8c578d234e7f4f7e,aggregate flight record; role unproven,control_windows_v3,documented_only,9,9
+docs/analysis/results/control_windows_v30/metrics_per_flight.csv,b4473cc7930a3bf0d8ecfb552b0f046c21e9435d,archived model scores,control_windows_v30,performance,5,5
+docs/analysis/results/control_windows_v32/by_flight_rmse.csv,66373bc77ec83a121b89b0a7d8dc66b02d7efc37,archived model scores,control_windows_v32,performance,5,5
+docs/analysis/results/control_windows_v33/by_flight_rmse.csv,aba14c72367c1657eac32ae3ba637036db01ffe8,archived model scores,control_windows_v33,performance,5,5
+docs/analysis/results/control_windows_v35/metrics_per_flight.csv,19cc5933430368842cae678d8c38483e3a7f90db,archived model scores,control_windows_v35,performance,5,5
+docs/analysis/results/control_windows_v35/rolling_per_flight.csv,2d3455d15f3c8f892d21cd38357590162c4c9b14,archived model scores,control_windows_v35,performance,5,5
+docs/analysis/results/control_windows_v38/metrics_per_flight.csv,349e90e9195712cca4369b49a5da1b8b729d4517,aggregate flight record; role unproven,control_windows_v38,documented_only,5,5
+docs/analysis/results/control_windows_v4/slow_objective/per_flight.csv,4d0e8c386ce2690b55fea76a247a7bf68803e566,aggregate flight record; role unproven,control_windows_v4,documented_only,14,14
+docs/analysis/results/control_windows_v4/tiny_per_flight.csv,15060baf504ddeceddf5534b2b5f5e21fdf50e5a,aggregate flight record; role unproven,control_windows_v4,documented_only,5,5
+docs/analysis/results/control_windows_v40/action_metrics_per_flight.csv,45b0695ca4f96a6ca70c73fd99af698d808dbc1a,unresolved schema,control_windows_v40,no_identity_column,0,0
+docs/analysis/results/control_windows_v40/sensitivity_per_flight.csv,ac2f3c71bfbef6a51187c4be3008bc32905b469a,unresolved schema,control_windows_v40,no_identity_column,0,0
+docs/analysis/results/control_windows_v40/state_metrics_per_flight.csv,239f6b714b4d266f7a08d22c5289440af48d9d05,unresolved schema,control_windows_v40,no_identity_column,0,0
+docs/analysis/results/control_windows_v40/time_curves_per_flight.csv,1e4aa237f8775a0a68f9d835fa1b898a380ee8ed,unresolved schema,control_windows_v40,no_identity_column,0,0
+docs/analysis/results/control_windows_v41/factor_moments_per_flight.csv,b113581c212f3354ecba3aa4060661650a0141f5,unresolved schema,control_windows_v41,no_identity_column,0,0
+docs/analysis/results/control_windows_v41/oracle_clipping_per_flight.csv,e93e716ce78b10913a99b8ba2fcdc979bba8018e,unresolved schema,control_windows_v41,no_identity_column,0,0
+docs/analysis/results/control_windows_v42/kinematics_per_flight.csv,a4d7cb58301561e7f54888a94ca6942fac5b9a85,unresolved schema,control_windows_v42,no_identity_column,0,0
+docs/analysis/results/control_windows_v43/conditional/independent_flight_metrics.csv,1da3ad14df604115e44eb9937d9bb1767c8aa66a,unresolved schema,control_windows_v43,no_identity_column,0,0
+docs/analysis/results/control_windows_v43/conditional/state_per_flight.csv,2b49417b81bfb1bfe43305c03ca16caba19dc451,unresolved schema,control_windows_v43,no_identity_column,0,0
+docs/analysis/results/control_windows_v43/coupled/action_per_flight.csv,dc9d9e3a99800f1bc0c8ef13ba8a52a4b970736f,unresolved schema,control_windows_v43,no_identity_column,0,0
+docs/analysis/results/control_windows_v43/coupled/independent_flight_metrics.csv,fec96d0365b58a4d54935ef29f2c2741084c2857,unresolved schema,control_windows_v43,no_identity_column,0,0
+docs/analysis/results/control_windows_v43/coupled/state_per_flight.csv,4a9e97b96acf9af71c84849eb16e2f0d7fc2dbf3,unresolved schema,control_windows_v43,no_identity_column,0,0
+docs/analysis/results/control_windows_v44/coupling_changes_per_flight.csv,c3a4a17a793270dc81cd2abf81ba8ee7c92f916e,unresolved schema,control_windows_v44,no_identity_column,0,0
+docs/analysis/results/control_windows_v44/rate_parts_per_flight.csv,35270ce16ee13602bc6540729c783a23d2b070d2,unresolved schema,control_windows_v44,no_identity_column,0,0
+docs/analysis/results/control_windows_v46/metrics_per_flight.csv,98af778b8cdc71b701da0e7d797cc34e11310cf2,archived model scores,control_windows_v46,performance,5,5
+docs/analysis/results/control_windows_v5/formal/aa50_17/per_flight.csv,1cec3827747629cbde965edb786ba84ff0f0b774,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal/aa50_23/per_flight.csv,ed0a3cc6544286c2875b7c60cc39c957d73ae53f,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal/aa50_42/per_flight.csv,7c5bed64c2187700e16e3e609069f87a1c2e20dc,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal/raw100_17/per_flight.csv,e3da0661dbbdbb11af655299d790cd420429cd7b,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal/raw100_23/per_flight.csv,7c03a691ce315720e64493c2c58b3a2e90c43d3c,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal/raw100_42/per_flight.csv,8d337d3479658783b8bad943ac9f3c8c1a28d748,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/formal_per_flight.csv,f0f1bfc9ebbd07353bf470743ad237c776583065,aggregate flight record; role unproven,control_windows_v5,documented_only,14,14
+docs/analysis/results/control_windows_v5/reference_hold_per_flight.csv,c2db81a6be09cfb89f3654880ef97afaa30dba64,aggregate flight record; role unproven,control_windows_v5,documented_only,9,9
+docs/analysis/results/control_windows_v5/tiny/aa50_17/per_flight.csv,bee583d0e240ba65cd33b7c266cb75bfccf88dff,aggregate flight record; role unproven,control_windows_v5,documented_only,5,5
+docs/analysis/results/control_windows_v5/tiny/raw100_17/per_flight.csv,4e94772f8aa610960da7802911d49796b68d1063,aggregate flight record; role unproven,control_windows_v5,documented_only,5,5
+docs/analysis/results/control_windows_v5/tiny_per_flight.csv,1160e5d3e46ec450ef8fd8d8d217c47067ff25a2,aggregate flight record; role unproven,control_windows_v5,documented_only,5,5
+docs/analysis/results/control_windows_v6/formal/direct_17/1600_per_flight.csv,cae064ec1a05ebe1471d428a7a8e686635a6b75b,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/direct_17/6400_per_flight.csv,2c40b56a4ee4bf9a680717b67c7df5940bae5247,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/direct_23/1600_per_flight.csv,acc6514ba15002d184a714dedc0e08bfb6b07133,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/direct_23/6400_per_flight.csv,db70071d8e4a6c57229088752052159c057e4843,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/direct_42/1600_per_flight.csv,deab22dd677c2265d5868c0b084e74298f2d4261,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/direct_42/6400_per_flight.csv,a7369e2b8359c04c10700faabdeb41971762d3bc,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_17/1600_per_flight.csv,84c329db8b6399a3993a89c1e31e353a216f763e,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_17/6400_per_flight.csv,b7c7c5136de720949fd35c75faff239ff9ed6eee,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_23/1600_per_flight.csv,63f389c818dd8472e77fe75bb3d981e4686bf0d7,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_23/6400_per_flight.csv,9421b7095bfa8c76196d1efe444bfec96f5f64f5,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_42/1600_per_flight.csv,b557ca83cb1ec87e75726fdf4df2cebf25554434,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal/integrated_42/6400_per_flight.csv,7b72202370c197089caf3aaa8cd9d77d912a19b1,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/formal_per_flight.csv,cd94c39f0a7712d423ccabfb242b2d771af17f9d,aggregate flight record; role unproven,control_windows_v6,documented_only,14,14
+docs/analysis/results/control_windows_v6/reference_hold_per_flight.csv,e30272b92296f45e94d69790dc26a08d6d24b51b,aggregate flight record; role unproven,control_windows_v6,documented_only,9,9
+docs/analysis/results/control_windows_v6/tiny/direct_17/1600_per_flight.csv,7737ff8e077b6ef5b71c2739d8a10b138a72f81a,aggregate flight record; role unproven,control_windows_v6,documented_only,5,5
+docs/analysis/results/control_windows_v6/tiny/direct_17/6400_per_flight.csv,bec399f4618643d66f3adf6431c2423ebc7e98c7,aggregate flight record; role unproven,control_windows_v6,documented_only,5,5
+docs/analysis/results/control_windows_v6/tiny/integrated_17/1600_per_flight.csv,fd8fe64fe42f29cd8f08aa7a290a4afb78dde59e,aggregate flight record; role unproven,control_windows_v6,documented_only,5,5
+docs/analysis/results/control_windows_v6/tiny/integrated_17/6400_per_flight.csv,4291cf79dbb59563793b4694622f37647fc8fb5e,aggregate flight record; role unproven,control_windows_v6,documented_only,5,5
+docs/analysis/results/control_windows_v6/tiny_per_flight.csv,9582d296c48f94b87f3d4751cadc39e70df8b0bb,aggregate flight record; role unproven,control_windows_v6,documented_only,5,5
+docs/analysis/results/control_windows_v7/frozen_per_flight.csv,ba45fd3cbaf39ffde71a951fa04b2cd9f551f2a8,aggregate flight record; role unproven,control_windows_v7,documented_only,14,14
+docs/analysis/results/control_windows_v7/phase_per_flight.csv,1943c9e144bbb8361a9a91f9c5b24a70766e3893,archived model scores,control_windows_v7,performance,14,14
+docs/analysis/results/control_windows_v7/replay_per_flight.csv,e5eaf0a461a98b11c16a9fae7bf5fab6970029b0,aggregate flight record; role unproven,control_windows_v7,documented_only,14,14
+docs/analysis/results/control_windows_v8/cv_per_flight.csv,8a171713a5136ea935c1fad4c41ecb1766e1cb27,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/development_per_flight.csv,fb1ad4f4068c408c6e38951bf3014d245244c298,aggregate flight record; role unproven,control_windows_v8,documented_only,9,9
+docs/analysis/results/control_windows_v8/fold0/hold_17/per_flight.csv,369b8714cc113dd932603c788345baa28f6f18cd,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold0/hold_23/per_flight.csv,f350e858a50111b2f7c028e629e03c4e5b825981,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold0/hold_42/per_flight.csv,16484109a4bacb02fe33891f0500be8e96031dfc,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold0/phase_17/per_flight.csv,3f5c0ad3be08920c735de12f866b8d384a95925c,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold0/phase_23/per_flight.csv,302ee1f9face789c0066ae4f386f0c6e2f87303a,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold0/phase_42/per_flight.csv,eb3965d1ec7ae0189c136b194b15fa04e0e993c2,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/hold_17/per_flight.csv,a79a8d9390c77b292ff5a4206f2f78af5f8e03e6,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/hold_23/per_flight.csv,4adb2243d1df10b0e1ca83b7e3de4d12ec966e12,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/hold_42/per_flight.csv,c375e5dba8280cd02529b65e381a1a474853135e,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/phase_17/per_flight.csv,f51d11ba45e9aa8811ecc04a1c1127c856a0d644,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/phase_23/per_flight.csv,e16c685f81edda6a0a124ad6aa4ad08cffc3125e,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold1/phase_42/per_flight.csv,04c342f4b638e421dab8fd186c885444783f0024,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/hold_17/per_flight.csv,901714554e68726ac6a0086e46ece07754376788,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/hold_23/per_flight.csv,c3b98714049a84c0e71c8c71018684a2946f982c,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/hold_42/per_flight.csv,2e30d78b0233d78c313f676acb6af54bc6733651,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/phase_17/per_flight.csv,2bb21d0c96db958733bdc775403cd14262874b53,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/phase_23/per_flight.csv,8215a5d6eba6b501034cf0dd34894bd9f6cb32bd,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold2/phase_42/per_flight.csv,82f7b6b398ac9c349013e215c4ba850d66455d37,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/hold_17/per_flight.csv,94b0f657b7ecb961fd9198effd26e80c1d03389b,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/hold_23/per_flight.csv,aae93327081706dbbf797f9e95188e773abf7def,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/hold_42/per_flight.csv,0a51b65bc16290a46e0284172d9599540391a446,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/phase_17/per_flight.csv,715bced9d4cfe264b09b09ce0222cef6b0e0a652,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/phase_23/per_flight.csv,a95e93979727279e37aac83f44a6e774f50d1beb,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold3/phase_42/per_flight.csv,4bd0b0351cbcc990118c6a04b8b3f0fe9ebbde65,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/hold_17/per_flight.csv,aa93ca8377f13f6311fd2a15a31b569bad3ec9fc,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/hold_23/per_flight.csv,019f33a6ebaaa01aa70e54ef21d5cc3eb0a32473,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/hold_42/per_flight.csv,1a9a196c166e963c95169990f495f045738bb91b,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/phase_17/per_flight.csv,92977edd35263c187490059725ab8a34781b5814,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/phase_23/per_flight.csv,abc810f0a9b997a47006a164d019dc0343a30784,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v8/fold4/phase_42/per_flight.csv,daa2af9b536f563e52276cee7e1be9198cf52688,aggregate flight record; role unproven,control_windows_v8,documented_only,5,5
+docs/analysis/results/control_windows_v9/decomposition_per_flight.csv,46800fe4c7a789d12535e781e4704b9e6342bfdd,archived model scores,control_windows_v9,performance,5,5
+docs/analysis/results/control_windows_v9/predictor_per_flight.csv,d8622f19db4b22fe6744f6811a40c901c178088a,archived model scores,control_windows_v9,performance,5,5
+docs/analysis/results/discrete_delta_gru_v1/dt_per_flight.csv,6a5e879f42f4006c6083a4dd3700fb876c68f7f9,aggregate flight record; role unproven,discrete_delta_gru_v1,documented_only,25,25
+docs/analysis/results/existing_response_candidates_v1/response_per_flight.csv,20f147d6b39c572e3228410fce42eb413075ce3f,aggregate flight record; role unproven,existing_response_candidates_v1,documented_only,33,33
+docs/analysis/results/joint_command_local_reset_v1/per_flight.csv,fa7e7b76ab31fd64f1198d6267178744c676ccd2,aggregate flight record; role unproven,joint_command_local_reset_v1,documented_only,17,17
+docs/analysis/results/joint_command_response_v1/coverage_per_flight.csv,31f5cde3686ee438da79222f55ccc53d40d4e15b,aggregate flight record; role unproven,joint_command_response_v1,documented_only,17,17
+docs/analysis/results/joint_command_response_v1/per_flight.csv,3778b8c9472f4c65a0a58f55b4d4eb1572c041f3,aggregate flight record; role unproven,joint_command_response_v1,documented_only,17,17
+docs/analysis/results/local_rate_error_decomposition_v1/per_flight.csv,5575a206ac565dea5de6e650e1662b4e0cc63045,aggregate flight record; role unproven,local_rate_error_decomposition_v1,documented_only,17,17
+docs/analysis/results/main_v2_free_running_5s/per_flight.csv,93da2a6fad62b9d5da93f83d93c1dcdb72da2ed8,aggregate flight record; role unproven,main_v2_free_running_5s,documented_only,5,5
+docs/analysis/results/main_v2_increment_supervision/S0/per_flight.csv,2a702c231e57a5978481dfe6555cc673fc5c6cba,aggregate flight record; role unproven,main_v2_increment_supervision,documented_only,5,5
+docs/analysis/results/main_v2_increment_supervision/S1/per_flight.csv,a4dbcbd01560be9bf4f4f5552419930b3eb738d7,aggregate flight record; role unproven,main_v2_increment_supervision,documented_only,5,5
+docs/analysis/results/main_v2_recurrent_representation/per_flight.csv,73b8a40218da0be5755c6614cb6981f697a8897d,aggregate flight record; role unproven,main_v2_recurrent_representation,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/R1/per_flight.csv,3d4213bc103e9a3bdb727f5f801e44c2b7a15a0c,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/R2/per_flight.csv,64f56a86b70dbb31a5262dae3a7fe1ce7685dc46,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/R3-high/per_flight.csv,3bd67ee16cdfb7c210e7522afa8589b17b7d7e21,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/R3-max/per_flight.csv,9071e36e5976a36c46d405ce76a3fd126eeadbdc,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/R3/per_flight.csv,420a07c206a661d8b642b02ea0961f45cc1414fa,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_rollout_consistency/Step5_S1/per_flight.csv,36dc65888fd0f13da5303ea820f5b2173ed5324a,aggregate flight record; role unproven,main_v2_rollout_consistency,documented_only,5,5
+docs/analysis/results/main_v2_training_objective_ablation/A0_baseline_retrain/per_flight.csv,0ad3e5b9d19e893b775b74ed40033d9fe3ec3cf1,aggregate flight record; role unproven,main_v2_training_objective_ablation,documented_only,5,5
+docs/analysis/results/main_v2_training_objective_ablation/A1_longer_rollout/per_flight.csv,726e6fe79c2a25aa4c3433e3656f01e439695fb9,aggregate flight record; role unproven,main_v2_training_objective_ablation,documented_only,5,5
+docs/analysis/results/main_v2_training_objective_ablation/A2_multi_horizon/per_flight.csv,f4092871fbe3361d5853a391403e3e67abbc973e,aggregate flight record; role unproven,main_v2_training_objective_ablation,documented_only,5,5
+docs/analysis/results/main_v2_training_objective_ablation/A3_dynamic_delta/per_flight.csv,ad0c8a4bdb0bbc20c77c50d70f300ea75495521d,aggregate flight record; role unproven,main_v2_training_objective_ablation,documented_only,5,5
+docs/analysis/results/model_flight_response_diagnostic_v1/alignment_per_flight.csv,f5fba181d94dfcfe54abb82769a94525c3d8d17d,aggregate flight record; role unproven,model_flight_response_diagnostic_v1,documented_only,17,17
+docs/analysis/results/model_flight_response_diagnostic_v1/axis_local_per_flight.csv,11aff5b4743283b8907f2b6002bcd2c6a6a9cc0c,aggregate flight record; role unproven,model_flight_response_diagnostic_v1,documented_only,17,17
+docs/analysis/results/model_flight_response_diagnostic_v1/errors_per_flight.csv,60eb54d8f0e7c20fa9bbf04bcf8346e358b280eb,aggregate flight record; role unproven,model_flight_response_diagnostic_v1,documented_only,17,17
+docs/analysis/results/model_flight_response_diagnostic_v1/per_flight_coverage.csv,868bbe2b62c1334d73eac558df92cfd8a1b3a9eb,aggregate flight record; role unproven,model_flight_response_diagnostic_v1,documented_only,17,17
+docs/analysis/results/model_flight_response_diagnostic_v1/response_per_flight.csv,73146386ad93423c3bf3168d1ba2807568e87454,aggregate flight record; role unproven,model_flight_response_diagnostic_v1,documented_only,17,17
+docs/analysis/results/observation_scoring_sensitivity_v1/per_flight.csv,ddec2c77459769bbb01a85213ce88326e0edcd32,aggregate flight record; role unproven,observation_scoring_sensitivity_v1,documented_only,17,17
+docs/analysis/results/paper_baseline_comparison_v1/ours_vs_gru_per_flight.csv,00883e194ac68e67ff18a1a8e6811bce2d2fb2c3,aggregate flight record; role unproven,paper_baseline_comparison_v1,documented_only,17,17
+docs/analysis/results/paper_baseline_comparison_v1/per_flight.csv,288b09cb9eb8aa723583444dab91a53538354561,archived model scores,paper_baseline_comparison_v1,performance,17,17
+docs/analysis/results/paper_control_conditioned_eval_v1/per_flight_all_bins.csv,07254ec61aa60c713f1a52c5dcbfc17f3b220517,aggregate flight record; role unproven,paper_control_conditioned_eval_v1,documented_only,17,17
+docs/analysis/results/paper_control_conditioned_eval_v1/per_flight_high_excitation.csv,be7f04185b30fd58bb8db966634816d34cdb8bc8,aggregate flight record; role unproven,paper_control_conditioned_eval_v1,documented_only,17,17
+docs/analysis/results/paper_dynamics_input_diagnostic_v1/control_group_per_flight.csv,721daf3a34834dc6c65dea5805c5653a09c21641,aggregate flight record; role unproven,paper_dynamics_input_diagnostic_v1,documented_only,17,17
+docs/analysis/results/paper_dynamics_input_diagnostic_v1/per_flight.csv,d8b8c0ba4d7c6dcc5f6b7b5d9b6582d93ccc460e,aggregate flight record; role unproven,paper_dynamics_input_diagnostic_v1,documented_only,17,17
+docs/analysis/results/paper_history_length_ablation_v1/per_flight.csv,2945966d9aa794b3497e3492f670ab5303103666,aggregate flight record; role unproven,paper_history_length_ablation_v1,documented_only,17,17
+docs/analysis/results/paper_history_length_ablation_v1/per_flight_wide.csv,7ecfef08803d7e4a7c4d400ad3ab1074061926e9,archived model scores,paper_history_length_ablation_v1,performance,17,17
+docs/analysis/results/paper_independent_test_v1/per_flight.csv,f69795af0437000a962722423aaa3633722730fb,aggregate flight record; role unproven,paper_independent_test_v1,documented_only,28,28
+docs/analysis/results/paper_independent_test_v1/review_report.md,6acb785,aggregate outcomes narrowed history-length conclusion,Paper Step 7,research_decision,28,28
+docs/analysis/results/paper_mlp_multiseed_comparison_v1/per_flight.csv,705486c75beb47dd402ca42ea6a333095077106a,aggregate flight record; role unproven,paper_mlp_multiseed_comparison_v1,documented_only,17,17
+docs/analysis/results/paper_mlp_multiseed_comparison_v1/per_flight_wide.csv,28a6c4e0289db09b624616b025423d4ca87af575,archived model scores,paper_mlp_multiseed_comparison_v1,performance,17,17
+docs/analysis/results/paper_rollout_horizon_ablation_v1/per_flight.csv,0c77ca054b8bfa51b36c3f86f1cada53a5c9ac13,archived model scores,paper_rollout_horizon_ablation_v1,performance,17,17
+docs/analysis/results/paper_standard_gru_multiseed_v1/per_flight_per_seed.csv,29402256dbb67995030201c3b4fd5bc342c78034,aggregate flight record; role unproven,paper_standard_gru_multiseed_v1,documented_only,17,17
+docs/analysis/results/paper_standard_gru_multiseed_v1/per_flight_wide.csv,d74cd87221e731fa72f6fc7feb721a620a9a71ff,archived model scores,paper_standard_gru_multiseed_v1,performance,17,17
+docs/analysis/results/phase_coupled_mpc_v1/validation_20261104/direction_per_flight.csv,e164cf8ccdf1f511761ddac081e201abb2dc74f8,archived model scores,phase_coupled_mpc_v1,performance,39,39
+docs/analysis/results/phase_coupled_mpc_v1/validation_20261104/gru1s/direction_per_flight.csv,48e3ea7569112756d75c46118428fdaea89bfa0f,archived model scores,phase_coupled_mpc_v1,performance,27,27
+docs/analysis/results/phase_coupled_mpc_v1/validation_20261104/gru1s/error_per_flight.csv,0b71c97a8b8b4a373e55eda9658716bd2f8f39ea,archived model scores,phase_coupled_mpc_v1,performance,27,27
+docs/analysis/results/reference_dynamics_data_v1/pooled_timing/per_log.csv,ee1108140a2e0566ce2c9b56e066438a455165f4,aggregate flight record; role unproven,reference_dynamics_data_v1,documented_only,57,57
+docs/analysis/results/reference_dynamics_data_v1/training_contract/train_mode3.csv,acc876a57ea78548faf77ad7a74b1389412ea609,fitted network on historical Mission training contract,Mission early series,training,5,5
+docs/analysis/results/response_timescale_diagnostic_v1/component_per_flight.csv,fc9178668af759f0d7e2cdd93735dc442f1b23b6,aggregate flight record; role unproven,response_timescale_diagnostic_v1,documented_only,17,17
+docs/analysis/results/response_timescale_diagnostic_v1/control_correlation_per_flight.csv,a939138930a145c053da7671444855616abde5e0,aggregate flight record; role unproven,response_timescale_diagnostic_v1,documented_only,58,58
+docs/analysis/results/response_timescale_diagnostic_v1/excitation_per_flight.csv,b3b5e803f812a0d5ef51d79674c47079d8128f61,aggregate flight record; role unproven,response_timescale_diagnostic_v1,documented_only,58,58
+docs/analysis/results/september_data_sufficiency_v1/excitation_per_flight.csv,e70a2d0982e839bb573613a00214e874e25064e0,aggregate flight record; role unproven,september_data_sufficiency_v1,documented_only,86,86
+docs/analysis/results/slow_fast_separation_ab_v1/A_per_flight.csv,f7562d621e90afef9e72c2c649a5afc5b0263ade,aggregate flight record; role unproven,slow_fast_separation_ab_v1,documented_only,93,93
+docs/analysis/results/slow_fast_separation_ab_v1/B_per_flight.csv,92f7d89044fa0204901e1ba7c1eb092f881411f3,aggregate flight record; role unproven,slow_fast_separation_ab_v1,documented_only,67,67
+docs/analysis/results/trajectory_baselines_v1/summary.json,61a906970272d280892dd28a3b7ebe1887c29788,fitted train transitions,August trajectory baselines,training,6,6
+docs/analysis/results/trajectory_baselines_v1/summary.json,61a906970272d280892dd28a3b7ebe1887c29788,per-log validation,August trajectory baselines,performance,5,5
+docs/analysis/results/trajectory_baselines_v1/validation_per_log_metrics.csv,31231f4b6625c904c81130fd63ab5afbfa06507e,archived model scores,trajectory_baselines_v1,performance,5,5
+docs/analysis/results/trajectory_main_v1/validation_per_log_metrics.csv,3c300f81c9907c5125444f1299df379d6cf407c9,archived model scores,trajectory_main_v1,performance,5,5
+docs/analysis/results/trajectory_main_v2/per_log_improvement_counts.csv,582f9cc55704747ab843f695fc53b4f6e2085134,unresolved schema,trajectory_main_v2,no_identity_column,0,0
+docs/analysis/results/trajectory_main_v2/validation_per_log_metrics.csv,a5090a45c7dd6bae9ee425c4f948cf94a3b02f3b,archived model scores,trajectory_main_v2,performance,5,5
+docs/results/2026-05-08-phase-conditioned-film-no-suspect.md,61a906970272d280892dd28a3b7ebe1887c29788,suspect flight excluded following earlier diagnostics,canonical FiLM screening,research_decision,1,1
+docs/results/2026-05-26-deployable-wrench-correction-v2.md,61a906970272d280892dd28a3b7ebe1887c29788,per-log held-out wrench RMSE table,canonical corrected-wrench models,performance,4,4
+experiments/causal_state_target_contract_v1/results/per_flight.csv,35855e538dc65fab56d1b1e7fc04c9eef241f0eb,aggregate flight record; role unproven,experiments/causal_state_target_contract_v1,documented_only,121,121
+experiments/closed_loop_control_informativity_v1/results/chain_per_flight.csv,acd8bd86b8f01fdd65ef684b1c569dec56cb5c09,aggregate flight record; role unproven,experiments/closed_loop_control_informativity_v1,documented_only,115,115
+experiments/closed_loop_control_informativity_v1/results/conditional_per_flight.csv,8c091df533a6314b9acf588e45afafb10d23daec,aggregate flight record; role unproven,experiments/closed_loop_control_informativity_v1,documented_only,115,115
+experiments/closed_loop_control_informativity_v1/results/coverage_per_flight.csv,bf1cd5a5aed3e05ec789313d59437174b68d630a,aggregate flight record; role unproven,experiments/closed_loop_control_informativity_v1,documented_only,115,115
+experiments/closed_loop_control_informativity_v1/results/temporal_per_flight.csv,cf6d1e057c72d5ee79e89177e765b9a6511cf3eb,aggregate flight record; role unproven,experiments/closed_loop_control_informativity_v1,documented_only,115,115
+experiments/control_conditioned_training_pilot_v1/results/trajectory_paired_per_flight.csv,4c016c457ca1d70745767613bd1281ab84db2ca2,archived model scores,experiments/control_conditioned_training_pilot_v1,performance,46,46
+experiments/control_conditioned_training_pilot_v1/results/trajectory_per_flight.csv,12bb8366467d7552910277e1e36f72cc9356160a,archived model scores,experiments/control_conditioned_training_pilot_v1,performance,46,46
+experiments/control_event_canonicalization_v1/results/integrated/per_flight.csv,4439ade2aa1456fc37d4391c69e859c791f3182c,aggregate flight record; role unproven,experiments/control_event_canonicalization_v1,documented_only,27,27
+experiments/control_event_provenance_merge_v1/results/per_flight.csv,703cf96456df13d9f1cf809d9825d581f4a6feba,aggregate flight record; role unproven,experiments/control_event_provenance_merge_v1,documented_only,27,27
+experiments/control_event_provenance_merge_v1/results/raw_control_per_flight.csv,9b9df2f275a5c0f10fa1c33baf93bb4b3134620b,aggregate flight record; role unproven,experiments/control_event_provenance_merge_v1,documented_only,161,161
+experiments/control_event_provenance_merge_v1/results/training_intervals_per_flight.csv,ea913327b1cb840d0bc287c774a0211ea79457a9,aggregate flight record; role unproven,experiments/control_event_provenance_merge_v1,documented_only,121,121
+experiments/control_identifiability_audit_v1/results/control_coverage_per_flight.csv,235433dac87125c63c7eafcd2019abf937fa6027,aggregate flight record; role unproven,experiments/control_identifiability_audit_v1,documented_only,161,161
+experiments/control_identifiability_audit_v1/results/event_counts_per_flight.csv,ffed5b094d8092d074544cf8e217f7390686d4f6,aggregate flight record; role unproven,experiments/control_identifiability_audit_v1,documented_only,161,161
+experiments/control_identifiability_audit_v1/results/increment_per_flight.csv,7ebf0cd2908b80f025a894d1af70e13c0691d9ae,aggregate flight record; role unproven,experiments/control_identifiability_audit_v1,documented_only,161,161
+experiments/control_target_alignment_v1/results/full_per_flight.csv,d741adcb0bad3acebeaedff128a928792ad1e7c5,aggregate flight record; role unproven,experiments/control_target_alignment_v1,documented_only,121,121
+experiments/control_target_alignment_v1/results/model_label_per_flight.csv,bae58471abdc6557649b3cb4f2086930d9c77d94,archived model scores,experiments/control_target_alignment_v1,performance,46,46
+experiments/local_control_response_scope_v1/results/description/direction_per_flight.csv,803d4fcc4d6000b35cc4af7f5135ab11c55e0d57,aggregate flight record; role unproven,experiments/local_control_response_scope_v1,documented_only,120,120
+experiments/local_control_response_scope_v1/results/train/coverage_per_flight.csv,7bb4396a2a8e1e2c6e995f9a53d22bf5193deebf,aggregate flight record; role unproven,experiments/local_control_response_scope_v1,documented_only,93,93
+experiments/local_control_response_scope_v1/results/validation/coverage_per_flight.csv,0bd4cc7726c8706ae720b3939477c008cebb7ca7,aggregate flight record; role unproven,experiments/local_control_response_scope_v1,documented_only,27,27
+experiments/mission_cross_date/results/identity.csv,14f0f5a53668e615d83b27e4a256f19ca3e828dd,actual train run windows,native GRU64 round1,training,103,103
+experiments/mission_cross_date/results/identity.csv,14f0f5a53668e615d83b27e4a256f19ca3e828dd,actual validation run windows,native GRU64 round1,model_selection,36,36
+experiments/mission_cross_date/results/identity.csv,14f0f5a53668e615d83b27e4a256f19ca3e828dd,protected before telemetry,Mission v9,protected,50,50
+experiments/mission_cross_date/results/metrics_flight.csv.gz,14f0f5a53668e615d83b27e4a256f19ca3e828dd,archived per-flight scores,Mission v9,performance,178,178
+experiments/mission_cross_date/results/metrics_flight.csv.gz,7b97874ab56b0bddb86c083645f0cd22c806a5fa,archived model scores,experiments/mission_cross_date,performance,178,178
+experiments/mission_expanded/logs/D1_M5_S2_17_sampling.csv.gz,df5c14e79485888a71fe848794d52b48112343d8,nonzero training draws,Mission v10,training,73,73
+experiments/mission_expanded/logs/D2_GRU_S0_17_sampling.csv.gz,df5c14e79485888a71fe848794d52b48112343d8,nonzero training draws,Mission v10,training,73,73
+experiments/mission_expanded/results/metrics_flight.csv.gz,b7e8c88b348978a70e51ab2bdf9633c6eac97878,archived model scores,experiments/mission_expanded,performance,44,44
+experiments/mission_expanded/results/metrics_flight.csv.gz,df5c14e79485888a71fe848794d52b48112343d8,archived per-flight scores,Mission v10,performance,44,44
+experiments/mission_expanded/results/metrics_flight.csv.gz,df5c14e79485888a71fe848794d52b48112343d8,model comparison informed recommendation in report_zh.md,Mission v10,research_decision,44,44
+experiments/mission_frequency/results/q_metrics.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v4,performance,4,4
+experiments/mission_frequency_timing/results/q_metrics.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v5,performance,4,4
+experiments/mission_koopman/results/per_flight.csv,94fa6eeea05609e50f85f0698aac05ad24d6eb20,archived model scores,experiments/mission_koopman,performance,4,4
+experiments/mission_koopman/results/per_flight.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v1,performance,4,4
+experiments/mission_koopman_round2/results/supplement_per_flight.csv,412ceb1baad7cbd44f8b4a811ae23d12acacabf2,archived model scores,experiments/mission_koopman_round2,performance,4,4
+experiments/mission_koopman_round2/results/supplement_per_flight.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v2,performance,4,4
+experiments/mission_objective/results/per_flight.csv.gz,26d23eaa215e9507aaed51bb19c32d676c32a67f,archived model scores,experiments/mission_objective,performance,4,4
+experiments/mission_objective/results/per_flight.csv.gz,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v8,performance,4,4
+experiments/mission_phase_augmented/results/per_flight.csv,40c72524c3b57265f614757c10e2b172facc1a9c,archived model scores,experiments/mission_phase_augmented,performance,4,4
+experiments/mission_phase_augmented/results/per_flight.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v6,performance,4,4
+experiments/mission_phase_diagnostic/results/q_metrics.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v3,performance,4,4
+experiments/mission_phase_optimization/results/per_flight.csv,35df5809ef8aff9efcc47196d1f411461e87692c,archived model scores,experiments/mission_phase_optimization,performance,4,4
+experiments/mission_phase_optimization/results/per_flight.csv,acc876a57ea78548faf77ad7a74b1389412ea609,archived per-flight scores,Mission v7,performance,4,4
+experiments/native_rate_target_pilot_v1/results/trajectory_paired_per_flight.csv,cb5cfd5adb85cc8d5c9b68305a2da56f9864904b,archived model scores,experiments/native_rate_target_pilot_v1,performance,46,46
+experiments/native_rate_target_pilot_v1/results/trajectory_per_flight.csv,68aa0c726cb1ee2cd0add90488caf4311c9c87e5,archived model scores,experiments/native_rate_target_pilot_v1,performance,46,46
+experiments/periodic_architecture_v1/results/train_windows.parquet,61a906970272d280892dd28a3b7ebe1887c29788,train common support,periodic architecture I–IV / 105 models,training,93,93
+experiments/periodic_architecture_v1/results/validation_windows.parquet,61a906970272d280892dd28a3b7ebe1887c29788,validation common support,periodic architecture I–IV / 105 models,model_selection,27,27
+experiments/periodic_architecture_v5/results/audit_flights.csv,61a906970272d280892dd28a3b7ebe1887c29788,score rows matched by SHA and admission,Paper Step 7,performance,28,28
+experiments/phase_anchored_coupled_latent_v1/control_effectiveness_a2_v2/validation_flight_scores.csv,89db0a01937408024a05b86ffae4f86c2bf55aae,archived model scores,experiments/phase_anchored_coupled_latent_v1,performance,39,39
+experiments/phase_anchored_coupled_latent_v1/control_effectiveness_a2_v2/validation_supported_flight_scores.csv,0f3954b3e39966961a74c336fa66457b0dd00eed,aggregate flight record; role unproven,experiments/phase_anchored_coupled_latent_v1,documented_only,39,39
+experiments/phase_coupled_mpc_v1/pahbd_readiness_checks/train_coverage_per_flight.csv,b0c3cad2c84634e8361892ea7d0efc23b8e0435c,aggregate flight record; role unproven,experiments/phase_coupled_mpc_v1,documented_only,93,93
+experiments/phase_coupled_mpc_v1/pahbd_readiness_checks/validation_coverage_per_flight.csv,e7fc8e18490b1af7a991a08d288f86afc2057bfe,aggregate flight record; role unproven,experiments/phase_coupled_mpc_v1,documented_only,27,27
+experiments/phase_coupled_mpc_v1/phase_per_flight.csv,e634afd11b22adfe81c0518c9b777e896f7e3acb,aggregate flight record; role unproven,experiments/phase_coupled_mpc_v1,documented_only,161,161
+experiments/px4_b_v1/flight_metrics.csv,b21132051789bc7d8b92bffc5e1ba9da49709ef7,unresolved schema,experiments/px4_b_v1,no_identity_column,0,0
+experiments/state_observation_factorial_v1/results/per_flight.csv,6c5caba00794a7e494e1b2bdda595ddb111404e7,aggregate flight record; role unproven,experiments/state_observation_factorial_v1,documented_only,121,121
+experiments/structured_control_effectiveness_group_holdout_v1/results/trajectory_per_flight.csv,f9685e77de0dca651213cf7190941d66671c4901,archived model scores,experiments/structured_control_effectiveness_group_holdout_v1,performance,46,46
+experiments/structured_control_effectiveness_v1/results/validation_trajectory_per_flight.csv,aa1983eff93ad34ad09e164523210ea4d0e4cd2b,archived model scores,experiments/structured_control_effectiveness_v1,performance,27,27
+experiments/velocity_rate_gru64_horizon_training_v1/native_steps_per_flight.csv,b80863dadeec58e985e7de7e156fcba0137c5ec0,archived model scores,experiments/velocity_rate_gru64_horizon_training_v1,performance,27,27
+experiments/velocity_rate_gru64_horizon_training_v1/per_flight.csv,6cb8be412445da82b483cfecfc096595fa461360,archived model scores,experiments/velocity_rate_gru64_horizon_training_v1,performance,27,27
+experiments/velocity_rate_gru64_long_horizon_v1/native_steps_per_flight.csv,cf3d37ffb14fae9b3f2cab1ca3bae265850321b9,archived model scores,experiments/velocity_rate_gru64_long_horizon_v1,performance,27,27
+experiments/velocity_rate_gru64_long_horizon_v1/observation_per_flight.csv,0719346e4b9a89419c5f2584f1e9763aa4f7adbc,aggregate flight record; role unproven,experiments/velocity_rate_gru64_long_horizon_v1,documented_only,27,27
+experiments/velocity_rate_gru64_long_horizon_v1/per_flight.csv,07985a8fbc3e7965a1d6fd3b642176fc5803d405,archived model scores,experiments/velocity_rate_gru64_long_horizon_v1,performance,27,27
+experiments/velocity_rate_gru64_long_horizon_v1/phase_extrapolation_per_flight.csv,3c2e55ebe2b7f198ced26d33d82d8b82a447ff2f,aggregate flight record; role unproven,experiments/velocity_rate_gru64_long_horizon_v1,documented_only,27,27
+experiments/velocity_rate_gru64_round1/dynamics_vs_oracle_per_flight.csv,a4cd283fd0f7851df027dce5c0cfda1572011aa2,archived model scores,experiments/velocity_rate_gru64_round1,performance,27,27
+experiments/velocity_rate_gru64_round1/native_steps_per_flight.csv,102a5080ce1427a048a0c308fcd165d66471be76,archived model scores,experiments/velocity_rate_gru64_round1,performance,27,27
+experiments/velocity_rate_gru64_round1/observation_per_flight.csv,cab56f0aa92a6f0097618a168e89de73f6ad953d,aggregate flight record; role unproven,experiments/velocity_rate_gru64_round1,documented_only,27,27
+experiments/velocity_rate_gru64_round1/per_flight.csv,49313dafc67d78adf10a46f71619743b73d17c6a,archived model scores,experiments/velocity_rate_gru64_round1,performance,27,27
+flap-trajectory-reconstrction/docs/reports/02_trajectory_reconstruction.md,ac82ec3849ba2d772919039c359fb52225e5432a,fixed segment reconstruction and held-sensor scoring informed feasibility decisions,trajectory reconstruction GPTR,performance,3,3
+research/experiments/study-2074852903a4/baseline/attempt-1/seed-29/output/flight_mse.json,69fe8df431d61a0ef9cb61616453e0d45d7e3d85,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-2074852903a4/exp-a947c45700f0/attempt-1/seed-29/output/flight_mse.json,8b901bb7d7c3eabaa6c5c16fd4fa1ced3dcfc99d,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-2074852903a4/exp-b35bd28e635a/attempt-1/seed-29/output/flight_mse.json,a758203eeb99f856953fc28d7ebd83ebbd3bea9e,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-ad32ba4afa95/baseline/attempt-1/seed-17/output/flight_mse.json,87f597cb932da487dc01e1f91ea9e7fee4761467,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-ad32ba4afa95/exp-1c5b32fe2557/attempt-1/seed-17/output/flight_mse.json,99a166e36d81f29e0d98cdc6038f9d1fb54aadbc,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-ad32ba4afa95/exp-8ddfa23f5ca8/attempt-1/seed-17/output/flight_mse.json,23e6373330f3ca7c085b52e239bfa3def5291179,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-fc047226bd1e/baseline/attempt-1/seed-43/output/flight_mse.json,68de8dedf3a6c181d9eacb20d25d65f3fe7429c5,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-fc047226bd1e/exp-8112c6510745/attempt-1/seed-43/output/flight_mse.json,fb0316f9dc220430baad1f53ab84915de8b71400,archived per-flight MSE,research/experiments,performance,39,39
+research/experiments/study-fc047226bd1e/exp-b61f617fb26d/attempt-1/seed-43/output/flight_mse.json,d21dafa386e3134d1cedf4660562ba624c01085b,archived per-flight MSE,research/experiments,performance,39,39
+research/rounds/periodic-motion-20261125/readout/backbones/incumbent29/final/flight_mse.json,76a040495596c6942fd5fb41eec7c0cf8e9f243f,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/backbones/incumbent43/final/flight_mse.json,ebdd7dafd728e2732ef304b950adf252070e00a4,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/backbones/incumbent43/step49152/flight_mse.json,7e8b7e17bc5b85b8cd4ad699a3c9c1645ab899c9,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/canonical_runs/17/flight_mse.json,c9d6199dc30518bc98295d66ce788b8753a3822f,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/canonical_runs/29/flight_mse.json,4d034fa64a366d2792ca311d537bd6b3c5a3489a,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/canonical_runs/43/flight_mse.json,a34683af035b3f3ed0787ee9e39591c22171dda4,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/canonical_runs/incumbent17/flight_mse.json,cff4664a0241e6fa29af0fb261274a5dfc9d4afc,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/original_runs/incumbent17/flight_mse.json,dedc03c053ce1f58b3d660272860b52e7262e02d,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/original_runs/incumbent29/flight_mse.json,9c408fe2d22ded7194ffda2817af168659954237,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/original_runs/incumbent43/flight_mse.json,8944bc3fb77d1fad033e5a33549aa89e294f7af2,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/original_runs/terminal43/flight_mse.json,66da7da1f31725bc0e71c07e6ffa720318ba9ad9,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/runs/17/flight_mse.json,717bdf84a6c120a6ece477326b99ea21516d6199,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/runs/29/flight_mse.json,d855292969a7e5206604b810f38e2b622581068e,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/runs/43/flight_mse.json,62efba3b173b468be498eb3daca5dc1c42980546,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/readout/runs/incumbent17/flight_mse.json,6a02a4a19d9aa26b338c6aac86c8f533f50aaa74,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed17/matched/flight_mse.json,70be2431962800704386af838a9ab3ae90f137cf,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed17/periodic/flight_mse.json,e1e8afb7e8bdd22827b752bcdb58a24e37dbde01,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed17/strong/flight_mse.json,906724e35184ebd4da53ffeee51fed28f0fb82e8,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed29/matched/flight_mse.json,189a869d15e4e8415ca9ef295f2a3e8bc59c65c6,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed29/periodic/flight_mse.json,73f45757eb1edc21e346449755fd89a8be4513cc,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed43/matched/flight_mse.json,c8d2be1f367c27b75cc5a726df4ed060c65fd8e6,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed43/periodic/flight_mse.json,4e10d22e2653b711906157818e21ae29ffa76287,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/periodic-motion-20261125/scores/seed43/strong/flight_mse.json,933ea36d3859b3fd0cc78709a66be25715541e24,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/phase-module-evidence-20261125/coherence/flight_mse.json,d1520d0c150f95451826f59191f03e73d2c42b57,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/phase-module-evidence-20261125/combined/flight_mse.csv,d4934304d46896b7038598bc8fa034a73469e38d,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/external_baselines/archived_flight_mse.json,0120e199036e8597f01cdacd45134abe1eb5fc69,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/phase-module-evidence-20261125/external_baselines/best_flight_mse.json,b1bd325ff3ebd599ea228ecfac22b416e56b4583,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/phase-module-evidence-20261125/external_baselines/terminal_flight_mse.json,ce60736bc31cbd586dac83f71b2039a60732f076,archived per-flight MSE,research/rounds,performance,39,39
+research/rounds/phase-module-evidence-20261125/ode_baseline/flight_mse.csv,d5cdfd81e02428f05381109a7942def1c7cc4b7e,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/onset/flight_mse.csv,12c998703d6563ffbbba0062cdfba2f76b480f3c,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/onset/native_flight_mse.csv,8942fadb3a45461a93911c0a48eab45e9c7ff4d8,aggregate flight record; role unproven,research/rounds,documented_only,38,38
+research/rounds/phase-module-evidence-20261125/waveform/coherence/flight_mse.csv,f9d9a4d4f445afaa8f06d87366f2e06e55bc94db,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/waveform/coherence/native_flight_mse.csv,3f87224773ec0e9e44aa0e042932696838103e36,aggregate flight record; role unproven,research/rounds,documented_only,38,38
+research/rounds/phase-module-evidence-20261125/waveform/flight_mse.csv,7ed98328acd1654149f09a5971891f047961210e,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/waveform/native_flight_mse.csv,5f91967223454d855527f9dede36971962bd8df8,archived model scores,research/rounds,performance,38,38
+research/rounds/phase-module-evidence-20261125/waveform/order_ablation/flight_mse.csv,658d03ea56256af627845a9649a05e9fc7ec0ebb,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/phase-module-evidence-20261125/waveform/order_ablation/native_flight_mse.csv,76dd6e2d6ec6b7f20ae166891487480966f80f65,aggregate flight record; role unproven,research/rounds,documented_only,38,38
+research/rounds/psloss-flight-20261126/results/flight_mse.csv,dadd282fe9e44959831016a36ddb5bcb049ae399,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/wingbeat-scale-exchange/fit/flight_mse.csv,e40b3537edec5d643bdcb0ac7b5192304c6e1155,aggregate flight record; role unproven,research/rounds,documented_only,39,39
+research/rounds/wingbeat-scale-exchange/gated/flight_mse.csv,84a3f131d677de3443dcaf3f5ec51bb656780212,aggregate flight record; role unproven,research/rounds,documented_only,39,39

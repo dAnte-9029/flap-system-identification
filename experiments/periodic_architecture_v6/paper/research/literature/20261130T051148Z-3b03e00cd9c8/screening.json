@@ -1,0 +1,24 @@
+{
+  "run_id": "20261130T051148Z-3b03e00cd9c8",
+  "snapshot_sha256": "7dff03052a64130db0d6cf71ac10596ca3a32a97d6d7de367cc58f9d8e05ad3f",
+  "provisional_order": [
+    "doi:10.48550/arxiv.2206.12928",
+    "doi:10.48550/arxiv.2210.14816"
+  ],
+  "decisions": [
+    {
+      "id": "doi:10.48550/arxiv.2206.12928",
+      "decision": "shortlist",
+      "basis": "abstract",
+      "reason": "两个辨识基准比较估计器及短段训练，最有机会推翻宽泛的历史与训练交互空白。"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.14816",
+      "decision": "shortlist",
+      "basis": "abstract",
+      "reason": "以过去输入输出估计初态，再优化截断多步损失，核查是否调节原始和滤波历史。"
+    }
+  ],
+  "created_at": "2026-11-30T05:12:40.634072+00:00",
+  "source": "Codex Agent"
+}

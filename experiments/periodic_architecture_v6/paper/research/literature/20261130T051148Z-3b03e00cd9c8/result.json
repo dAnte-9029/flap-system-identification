@@ -1,0 +1,535 @@
+{
+  "coverage_status": "FAILED",
+  "coverage_issues": [
+    {
+      "severity": "partial",
+      "kind": "topic",
+      "path": "q1",
+      "reason": "neural system identification state estimator fitting horizon：HTTP 429，请检查 API 访问权限或额度 (daily_budget)，Retry-After 67704s"
+    },
+    {
+      "severity": "partial",
+      "kind": "alternative",
+      "path": "q2",
+      "reason": "flapping wing system identification wingbeat averaged free flight prediction：OpenAlex 当日额度已耗尽，本次未再发起请求"
+    },
+    {
+      "severity": "partial",
+      "kind": "alternative",
+      "path": "q3",
+      "reason": "raw filtered history multistep loss neural dynamics forecasting：OpenAlex 当日额度已耗尽，本次未再发起请求"
+    },
+    {
+      "severity": "failed",
+      "kind": "semantic",
+      "path": "q4",
+      "reason": "Does the effect of raw versus wingbeat-averaged motion history on a common slow flight-dynamics target change with the multi-step training horizon?：OpenAlex 当日额度已耗尽，本次未再发起请求"
+    },
+    {
+      "severity": "partial",
+      "kind": "known_lookup",
+      "path": "q5",
+      "reason": "Learning neural state-space models: do we need a state estimator?：OpenAlex 当日额度已耗尽，本次未再发起请求"
+    },
+    {
+      "severity": "partial",
+      "kind": "known_lookup",
+      "path": "q7",
+      "reason": "Deep subspace encoders for nonlinear system identification：OpenAlex 当日额度已耗尽，本次未再发起请求"
+    },
+    {
+      "severity": "partial",
+      "kind": "readme",
+      "path": "q10",
+      "reason": "doi:10.48550/arxiv.2206.12928：HTTP 403，请检查 API 访问权限或额度"
+    },
+    {
+      "severity": "partial",
+      "kind": "readme",
+      "path": "q13",
+      "reason": "doi:10.48550/arxiv.2210.14816：HTTP 403，请检查 API 访问权限或额度"
+    },
+    {
+      "severity": "failed",
+      "kind": "topic",
+      "path": null,
+      "reason": "所有主主题/关键词路径失败"
+    }
+  ],
+  "schema_version": 2,
+  "status": "READY_FOR_SCREENING",
+  "plan": {
+    "topic": "neural system identification state estimator fitting horizon",
+    "limit": 5,
+    "question": "Does the effect of raw versus wingbeat-averaged motion history on a common slow flight-dynamics target change with the multi-step training horizon?",
+    "require_open_source": false,
+    "seeds": [],
+    "keywords": [],
+    "routes": [
+      "flapping wing system identification wingbeat averaged free flight prediction",
+      "raw filtered history multistep loss neural dynamics forecasting"
+    ],
+    "expect": [],
+    "lookups": [
+      "Learning neural state-space models: do we need a state estimator?",
+      "Deep subspace encoders for nonlinear system identification"
+    ]
+  },
+  "seeds": [],
+  "trace": [
+    {
+      "id": "q1",
+      "kind": "topic",
+      "label": "主题与关键词",
+      "basis": "neural system identification state estimator fitting horizon",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "per_page": 5,
+        "search.title_abstract_keywords": "neural system identification state estimator fitting horizon"
+      },
+      "status": "error",
+      "error": "HTTP 429，请检查 API 访问权限或额度 (daily_budget)，Retry-After 67704s",
+      "hits": [],
+      "attempted": true
+    },
+    {
+      "id": "q2",
+      "kind": "alternative",
+      "label": "替代方法路线",
+      "basis": "flapping wing system identification wingbeat averaged free flight prediction",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "per_page": 5,
+        "search.title_and_abstract": "flapping wing system identification wingbeat averaged free flight prediction"
+      },
+      "status": "error",
+      "error": "OpenAlex 当日额度已耗尽，本次未再发起请求",
+      "hits": [],
+      "attempted": false
+    },
+    {
+      "id": "q3",
+      "kind": "alternative",
+      "label": "替代方法路线",
+      "basis": "raw filtered history multistep loss neural dynamics forecasting",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "per_page": 5,
+        "search.title_and_abstract": "raw filtered history multistep loss neural dynamics forecasting"
+      },
+      "status": "error",
+      "error": "OpenAlex 当日额度已耗尽，本次未再发起请求",
+      "hits": [],
+      "attempted": false
+    },
+    {
+      "id": "q4",
+      "kind": "semantic",
+      "label": "研究问题语义检索",
+      "basis": "Does the effect of raw versus wingbeat-averaged motion history on a common slow flight-dynamics target change with the multi-step training horizon?",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "per_page": 5,
+        "search.semantic": "Does the effect of raw versus wingbeat-averaged motion history on a common slow flight-dynamics target change with the multi-step training horizon?"
+      },
+      "status": "error",
+      "error": "OpenAlex 当日额度已耗尽，本次未再发起请求",
+      "hits": [],
+      "attempted": false,
+      "api_limits": {
+        "max_chars": 2000,
+        "max_results": 50,
+        "requests_per_second": 1,
+        "input_truncated": false
+      }
+    },
+    {
+      "id": "q5",
+      "kind": "known_lookup",
+      "label": "已知论文回查",
+      "basis": "Learning neural state-space models: do we need a state estimator?",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "search.title": "Learning neural state-space models: do we need a state estimator?",
+        "per_page": 10
+      },
+      "status": "error",
+      "error": "OpenAlex 当日额度已耗尽，本次未再发起请求",
+      "hits": [],
+      "attempted": false,
+      "matched_ids": []
+    },
+    {
+      "id": "q6",
+      "kind": "known_lookup",
+      "label": "DataCite 已知论文回查",
+      "basis": "Learning neural state-space models: do we need a state estimator?",
+      "endpoint": "https://api.datacite.org/dois",
+      "params": {
+        "query": "titles.title:\"learning neural state space models do we need a state estimator\"",
+        "page[size]": 10
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 1,
+      "hits": [
+        "doi:10.48550/arxiv.2206.12928"
+      ],
+      "incomplete": false,
+      "retry_of": "q5",
+      "matched_ids": [
+        "doi:10.48550/arxiv.2206.12928"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "known_lookup",
+      "label": "已知论文回查",
+      "basis": "Deep subspace encoders for nonlinear system identification",
+      "endpoint": "https://api.openalex.org/works",
+      "params": {
+        "search.title": "Deep subspace encoders for nonlinear system identification",
+        "per_page": 10
+      },
+      "status": "error",
+      "error": "OpenAlex 当日额度已耗尽，本次未再发起请求",
+      "hits": [],
+      "attempted": false,
+      "matched_ids": []
+    },
+    {
+      "id": "q8",
+      "kind": "known_lookup",
+      "label": "DataCite 已知论文回查",
+      "basis": "Deep subspace encoders for nonlinear system identification",
+      "endpoint": "https://api.datacite.org/dois",
+      "params": {
+        "query": "titles.title:\"deep subspace encoders for nonlinear system identification\"",
+        "page[size]": 10
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 1,
+      "hits": [
+        "doi:10.48550/arxiv.2210.14816"
+      ],
+      "incomplete": false,
+      "retry_of": "q7",
+      "matched_ids": [
+        "doi:10.48550/arxiv.2210.14816"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2206.12928",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"Learning neural state-space models: do we need a state estimator?\" in:description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 1,
+      "hits": [
+        "https://github.com/forgi86/sysid-neural-estimator"
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "q10",
+      "kind": "readme",
+      "label": "README 归属核查",
+      "basis": "doi:10.48550/arxiv.2206.12928",
+      "endpoint": "https://api.github.com/repos/forgi86/sysid-neural-estimator/readme",
+      "params": {},
+      "hits": [],
+      "status": "error",
+      "attempted": true,
+      "error": "HTTP 403，请检查 API 访问权限或额度"
+    },
+    {
+      "id": "q11",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"Deep Subspace Encoders for Nonlinear System Identification\" in:description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 0,
+      "hits": [],
+      "incomplete": false
+    },
+    {
+      "id": "q12",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"ANN\" in:name,description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 260253,
+      "hits": [
+        "https://github.com/MendelXu/ANN",
+        "https://github.com/jingchenUSTC/ANN",
+        "https://github.com/ralampay/ann",
+        "https://github.com/dreamilk/ANN"
+      ],
+      "incomplete": true
+    },
+    {
+      "id": "q13",
+      "kind": "readme",
+      "label": "README 归属核查",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/repos/MendelXu/ANN/readme",
+      "params": {},
+      "hits": [],
+      "status": "error",
+      "attempted": true,
+      "error": "HTTP 403，请检查 API 访问权限或额度"
+    }
+  ],
+  "limitations": [
+    "q1 主题与关键词失败（HTTP 429，请检查 API 访问权限或额度 (daily_budget)，Retry-After 67704s），此路径覆盖未知。",
+    "q2 替代方法路线失败（OpenAlex 当日额度已耗尽，本次未再发起请求），此路径覆盖未知。",
+    "q3 替代方法路线失败（OpenAlex 当日额度已耗尽，本次未再发起请求），此路径覆盖未知。",
+    "q4 研究问题语义检索失败（OpenAlex 当日额度已耗尽，本次未再发起请求），此路径覆盖未知。",
+    "q5 已知论文回查失败（OpenAlex 当日额度已耗尽，本次未再发起请求），此路径覆盖未知。",
+    "q7 已知论文回查失败（OpenAlex 当日额度已耗尽，本次未再发起请求），此路径覆盖未知。",
+    "q10 README 核查失败（HTTP 403，请检查 API 访问权限或额度）",
+    "q13 README 核查失败（HTTP 403，请检查 API 访问权限或额度）",
+    "未提供种子，施引、参考文献和同作者路径未执行。"
+  ],
+  "checks": [],
+  "candidates": [
+    {
+      "id": "doi:10.48550/arxiv.2206.12928",
+      "doi": "10.48550/arxiv.2206.12928",
+      "title": "Learning neural state-space models: do we need a state estimator?",
+      "url": "https://doi.org/10.48550/arxiv.2206.12928",
+      "year": 2022,
+      "date": null,
+      "type": "Preprint",
+      "authors": [
+        {
+          "id": null,
+          "name": "Forgione, Marco"
+        },
+        {
+          "id": null,
+          "name": "Mejari, Manas"
+        },
+        {
+          "id": null,
+          "name": "Piga, Dario"
+        }
+      ],
+      "abstract": "In recent years, several algorithms for system identification with neural state-space models have been introduced. Most of the proposed approaches are aimed at reducing the computational complexity of the learning problem, by splitting the optimization over short sub-sequences extracted from a longer training dataset. Different sequences are then processed simultaneously within a minibatch, taking advantage of modern parallel hardware for deep learning. An issue arising in these methods is the need to assign an initial state for each of the sub-sequences, which is required to run simulations and thus to evaluate the fitting loss. In this paper, we provide insights for calibration of neural state-space training algorithms based on extensive experimentation and analyses performed on two recognized system identification benchmarks. Particular focus is given to the choice and the role of the initial state estimation. We demonstrate that advanced initial state estimation techniques are really required to achieve high performance on certain classes of dynamical systems, while for asymptotically stable ones basic procedures such as zero or random initialization already yield competitive performance.",
+      "institutions": [],
+      "keywords": [
+        "Machine Learning (cs.LG)",
+        "Artificial Intelligence (cs.AI)",
+        "Systems and Control (eess.SY)",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Electrical engineering, electronic engineering, information engineering"
+      ],
+      "metadata_source": "DataCite",
+      "versions": [
+        {
+          "id": "doi:10.48550/arxiv.2206.12928",
+          "doi": "10.48550/arxiv.2206.12928",
+          "title": "Learning neural state-space models: do we need a state estimator?",
+          "paths": [
+            "q6"
+          ]
+        }
+      ],
+      "paths": [
+        "q6"
+      ],
+      "code": [
+        {
+          "url": "https://github.com/forgi86/sysid-neural-estimator",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/forgi86/sysid-neural-estimator",
+              "path": "q9",
+              "text": "Code accompanying the paper \"Learning neural state-space models: do we need a state estimator?\""
+            }
+          ],
+          "full_name": "forgi86/sysid-neural-estimator",
+          "fork": false,
+          "license": "MIT"
+        }
+      ],
+      "code_scope": "abstract_and_github",
+      "code_status": "unverified",
+      "lookup_status": "query_failed",
+      "scores": {
+        "relevance": 42,
+        "mechanism": 0,
+        "value": 2,
+        "code": 6,
+        "cost": 1
+      },
+      "score": 51,
+      "reasons": [
+        "主题匹配词：estimator、fitting、identification、neural、state",
+        "可核查的机制线索：Machine Learning (cs.LG)、Artificial Intelligence (cs.AI)、Systems and Control (eess.SY)",
+        "比较价值：由DataCite 已知论文回查发现，可作主题对照",
+        "公开实现线索（unverified）：https://github.com/forgi86/sysid-neural-estimator",
+        "复现成本：有仓库线索，需核对归属与实现范围，数据获取条件待核实，算力预算未知"
+      ],
+      "repo_checked": true
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.14816",
+      "doi": "10.48550/arxiv.2210.14816",
+      "title": "Deep Subspace Encoders for Nonlinear System Identification",
+      "url": "https://doi.org/10.48550/arxiv.2210.14816",
+      "year": 2022,
+      "date": null,
+      "type": "Preprint",
+      "authors": [
+        {
+          "id": null,
+          "name": "Beintema, Gerben I."
+        },
+        {
+          "id": null,
+          "name": "Schoukens, Maarten"
+        },
+        {
+          "id": null,
+          "name": "Tóth, Roland"
+        }
+      ],
+      "abstract": "Using Artificial Neural Networks (ANN) for nonlinear system identification has proven to be a promising approach, but despite of all recent research efforts, many practical and theoretical problems still remain open. Specifically, noise handling and models, issues of consistency and reliable estimation under minimisation of the prediction error are the most severe problems. The latter comes with numerous practical challenges such as explosion of the computational cost in terms of the number of data samples and the occurrence of instabilities during optimization. In this paper, we aim to overcome these issues by proposing a method which uses a truncated prediction loss and a subspace encoder for state estimation. The truncated prediction loss is computed by selecting multiple truncated subsections from the time series and computing the average prediction loss. To obtain a computationally efficient estimation method that minimizes the truncated prediction loss, a subspace encoder represented by an artificial neural network is introduced. This encoder aims to approximate the state reconstructability map of the estimated model to provide an initial state for each truncated subsection given past inputs and outputs. By theoretical analysis, we show that, under mild conditions, the proposed method is locally consistent, increases optimization stability, and achieves increased data efficiency by allowing for overlap between the subsections. Lastly, we provide practical insights and user guidelines employing a numerical example and state-of-the-art benchmark results.",
+      "institutions": [],
+      "keywords": [
+        "Systems and Control (eess.SY)",
+        "Machine Learning (cs.LG)",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Electrical engineering, electronic engineering, information engineering",
+        "FOS: Computer and information sciences",
+        "FOS: Computer and information sciences"
+      ],
+      "metadata_source": "DataCite",
+      "versions": [
+        {
+          "id": "doi:10.48550/arxiv.2210.14816",
+          "doi": "10.48550/arxiv.2210.14816",
+          "title": "Deep Subspace Encoders for Nonlinear System Identification",
+          "paths": [
+            "q8"
+          ]
+        }
+      ],
+      "paths": [
+        "q8"
+      ],
+      "code": [
+        {
+          "url": "https://github.com/MendelXu/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/MendelXu/ANN",
+              "path": "q12",
+              "text": "semantic segmentation，pytorch，non-local"
+            }
+          ],
+          "full_name": "MendelXu/ANN",
+          "fork": false,
+          "license": "Apache-2.0"
+        },
+        {
+          "url": "https://github.com/jingchenUSTC/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/jingchenUSTC/ANN",
+              "path": "q12",
+              "text": "BP神经网络分类器"
+            }
+          ],
+          "full_name": "jingchenUSTC/ANN",
+          "fork": false,
+          "license": null
+        },
+        {
+          "url": "https://github.com/ralampay/ann",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/ralampay/ann",
+              "path": "q12",
+              "text": "Artificial Neural Networks implemented in C++"
+            }
+          ],
+          "full_name": "ralampay/ann",
+          "fork": false,
+          "license": null
+        },
+        {
+          "url": "https://github.com/dreamilk/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/dreamilk/ANN",
+              "path": "q12",
+              "text": "An artificial neural network framework based on c++"
+            }
+          ],
+          "full_name": "dreamilk/ANN",
+          "fork": false,
+          "license": null
+        }
+      ],
+      "code_scope": "abstract_and_github",
+      "code_status": "unverified",
+      "lookup_status": "query_failed",
+      "scores": {
+        "relevance": 24,
+        "mechanism": 0,
+        "value": 2,
+        "code": 0,
+        "cost": 0
+      },
+      "score": 26,
+      "reasons": [
+        "主题匹配词：identification、neural、state",
+        "可核查的机制线索：Systems and Control (eess.SY)、Machine Learning (cs.LG)、FOS: Electrical engineering, electronic engineering, information engineering",
+        "比较价值：由DataCite 已知论文回查发现，可作主题对照",
+        "公开实现线索（unverified）：https://github.com/MendelXu/ANN、https://github.com/jingchenUSTC/ANN、https://github.com/ralampay/ann、https://github.com/dreamilk/ANN",
+        "复现成本：实现工作量待核实，数据获取条件待核实，算力预算未知"
+      ],
+      "repo_checked": true
+    }
+  ],
+  "top": [
+    "doi:10.48550/arxiv.2206.12928",
+    "doi:10.48550/arxiv.2210.14816"
+  ],
+  "run_id": "20261130T051148Z-3b03e00cd9c8",
+  "created_at": "2026-11-30T05:11:48.257611+00:00",
+  "tool_version": "0.3.0"
+}

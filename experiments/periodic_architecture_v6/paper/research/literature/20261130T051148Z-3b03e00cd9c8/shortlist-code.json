@@ -1,0 +1,184 @@
+{
+  "run_id": "20261130T051148Z-3b03e00cd9c8",
+  "screening_sha256": "71d3c68805c62580af35475293a3c978abc72903390d774f152e4d46fbb05cc5",
+  "trace": [
+    {
+      "id": "q1",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2206.12928",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"Learning neural state-space models: do we need a state estimator?\" in:description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 1,
+      "hits": [
+        "https://github.com/forgi86/sysid-neural-estimator"
+      ],
+      "incomplete": false
+    },
+    {
+      "id": "q2",
+      "kind": "readme",
+      "label": "README 归属核查",
+      "basis": "doi:10.48550/arxiv.2206.12928",
+      "endpoint": "https://api.github.com/repos/forgi86/sysid-neural-estimator/readme",
+      "params": {},
+      "hits": [
+        "https://github.com/forgi86/sysid-neural-estimator/blob/master/README.md"
+      ],
+      "status": "ok",
+      "total": 1,
+      "incomplete": false
+    },
+    {
+      "id": "q3",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"Deep Subspace Encoders for Nonlinear System Identification\" in:description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 0,
+      "hits": [],
+      "incomplete": false
+    },
+    {
+      "id": "q4",
+      "kind": "repository",
+      "label": "公开实现查询",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/search/repositories",
+      "params": {
+        "q": "\"ANN\" in:name,description",
+        "per_page": 4
+      },
+      "status": "ok",
+      "attempted": true,
+      "total": 260253,
+      "hits": [
+        "https://github.com/MendelXu/ANN",
+        "https://github.com/jingchenUSTC/ANN",
+        "https://github.com/ralampay/ann",
+        "https://github.com/dreamilk/ANN"
+      ],
+      "incomplete": true
+    },
+    {
+      "id": "q5",
+      "kind": "readme",
+      "label": "README 归属核查",
+      "basis": "doi:10.48550/arxiv.2210.14816",
+      "endpoint": "https://api.github.com/repos/MendelXu/ANN/readme",
+      "params": {},
+      "hits": [
+        "https://github.com/MendelXu/ANN/blob/master/README.md"
+      ],
+      "status": "ok",
+      "total": 1,
+      "incomplete": false
+    }
+  ],
+  "papers": {
+    "doi:10.48550/arxiv.2206.12928": {
+      "lookup_status": "leads_found",
+      "code_status": "unverified",
+      "code": [
+        {
+          "url": "https://github.com/forgi86/sysid-neural-estimator",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/forgi86/sysid-neural-estimator",
+              "path": "q1",
+              "text": "Code accompanying the paper \"Learning neural state-space models: do we need a state estimator?\""
+            },
+            {
+              "kind": "citation",
+              "source": "https://github.com/forgi86/sysid-neural-estimator/blob/master/README.md",
+              "sha": "7cbda9860f3f91e1c58592a4421ca93f1b8b565e",
+              "text": "Learning neural state-space models: do we need a state estimator?"
+            }
+          ],
+          "full_name": "forgi86/sysid-neural-estimator",
+          "fork": false,
+          "license": "MIT"
+        }
+      ]
+    },
+    "doi:10.48550/arxiv.2210.14816": {
+      "lookup_status": "leads_found",
+      "code_status": "unverified",
+      "code": [
+        {
+          "url": "https://github.com/MendelXu/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/MendelXu/ANN",
+              "path": "q4",
+              "text": "semantic segmentation，pytorch，non-local"
+            }
+          ],
+          "full_name": "MendelXu/ANN",
+          "fork": false,
+          "license": "Apache-2.0"
+        },
+        {
+          "url": "https://github.com/jingchenUSTC/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/jingchenUSTC/ANN",
+              "path": "q4",
+              "text": "BP神经网络分类器"
+            }
+          ],
+          "full_name": "jingchenUSTC/ANN",
+          "fork": false,
+          "license": null
+        },
+        {
+          "url": "https://github.com/ralampay/ann",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/ralampay/ann",
+              "path": "q4",
+              "text": "Artificial Neural Networks implemented in C++"
+            }
+          ],
+          "full_name": "ralampay/ann",
+          "fork": false,
+          "license": null
+        },
+        {
+          "url": "https://github.com/dreamilk/ANN",
+          "status": "unverified",
+          "evidence": [
+            {
+              "kind": "search",
+              "source": "https://github.com/dreamilk/ANN",
+              "path": "q4",
+              "text": "An artificial neural network framework based on c++"
+            }
+          ],
+          "full_name": "dreamilk/ANN",
+          "fork": false,
+          "license": null
+        }
+      ]
+    }
+  }
+}

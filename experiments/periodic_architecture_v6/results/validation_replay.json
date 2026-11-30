@@ -1,0 +1,31 @@
+{
+  "evaluation": "development_replay",
+  "protocol_lock_sha256": "e2e35864db3a8b92e8eff7e25633bab063ed9b065f1b61779574e4c3ce74acbd",
+  "candidate_flights": 27,
+  "admitted_flights": 27,
+  "windows": 2851,
+  "predictions_matching_sha256": 105,
+  "comparisons": {
+    "windows.parquet": 2851,
+    "periods.parquet": 2851,
+    "predictions.csv": 105,
+    "primary.csv": 140,
+    "claims.csv": 64,
+    "rq1_architecture_pairs.csv": 200,
+    "rq1_descriptive_ranks.csv": 80,
+    "C/flight_mse.parquet": 127926,
+    "C/native_support_by_date.csv": 159,
+    "C/statistics_2026-09-07.parquet": 75510,
+    "C/statistics_2026-09-17.parquet": 75510,
+    "C/statistics_2026-09-26.parquet": 75510,
+    "C/statistics_all.parquet": 75510,
+    "C/support.csv": 1431,
+    "D/flight_mse.parquet": 9450,
+    "D/native_support_by_date.csv": 42,
+    "D/statistics_2026-09-07.parquet": 3276,
+    "D/statistics_2026-09-17.parquet": 3276,
+    "D/statistics_2026-09-26.parquet": 3276,
+    "D/statistics_all.parquet": 3276,
+    "D/support.csv": 378
+  }
+}
