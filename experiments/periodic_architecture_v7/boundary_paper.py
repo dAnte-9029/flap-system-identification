@@ -55,7 +55,7 @@ def main():
             ref=official.set_index(keys)[values].loc[sample.set_index(keys).index]
             np.testing.assert_allclose(sample[values],ref,atol=2e-10,rtol=2e-8)
         ranks(pop)
-        tex.extend([r"\section*{"+NAMES[pop]+"}",r"\includegraphics[width=\linewidth]{"+pop+"_architecture_ranks.pdf}",
+        tex.extend([r"\section*{"+NAMES[pop]+"}",r"\noindent\includegraphics[width=\linewidth]{"+pop+"_architecture_ranks.pdf}",
                     "Color ranks architectures within each column. The number is the six-axis score relative to target-matched persistence. "
                     "C1 raw is scored on raw motion. The other columns share the wingbeat-averaged target."])
         for boundary in (.5,1.):

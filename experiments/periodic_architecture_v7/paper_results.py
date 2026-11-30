@@ -123,7 +123,7 @@ def main():
         tex.append(name)
     main_tex=[r"\documentclass{article}",r"\usepackage[a4paper,margin=14mm]{geometry}",r"\usepackage{graphicx}",r"\begin{document}"]
     for f in tex: main_tex.extend([r"\input{"+f+"}",r"\clearpage"])
-    for f in sorted(PAPER.glob("*_growth.pdf")): main_tex.extend([r"\includegraphics[width=\linewidth]{"+f.name+"}",r"\clearpage"])
+    for f in sorted(PAPER.glob("*_growth.pdf")): main_tex.extend([r"\noindent\includegraphics[width=\linewidth]{"+f.name+"}",r"\clearpage"])
     (PAPER/"results.tex").write_text("\n".join(main_tex+[r"\end{document}"])+"\n")
 
 if __name__=="__main__":main()

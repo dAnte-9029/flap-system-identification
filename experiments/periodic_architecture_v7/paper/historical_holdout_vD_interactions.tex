@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Historical Holdout, RAW-history gain and its long-minus-short change. Down velocity.}
+\begin{tabular}{lrrr}
+\hline
+Model & 0.5 s supervision & 2 s supervision & Change \\
+\hline
+MLP & +0.1983 [+0.1770, +0.2195] & +0.0024 [-0.0029, +0.0075] & -0.1958 [-0.2189, -0.1727] \\
+GRU & +0.0585 [+0.0362, +0.0788] & +0.0053 [+0.0003, +0.0107] & -0.0533 [-0.0727, -0.0300] \\
+LSTM & +0.0842 [+0.0356, +0.1172] & +0.0113 [+0.0045, +0.0187] & -0.0730 [-0.1100, -0.0186] \\
+TCN & -0.1988 [-0.2258, -0.1712] & +0.0063 [-0.0008, +0.0177] & +0.2051 [+0.1857, +0.2261] \\
+TRANSFORMER & +0.5290 [+0.4872, +0.5927] & +0.0010 [-0.0029, +0.0046] & -0.5280 [-0.5941, -0.4846] \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Development, difference between architectures in change in RAW-history gain. Roll rate.}
+\begin{tabular}{lrrrrrr}
+\hline
+First & Second & Difference & 95\% CI & Seed 17 & Seed 29 & Seed 43 \\
+\hline
+MLP & GRU & +0.0006 & [-0.0017, +0.0027] & +0.0047 & -0.0032 & +0.0003 \\
+MLP & LSTM & +0.0024 & [+0.0001, +0.0046] & +0.0056 & +0.0009 & +0.0006 \\
+MLP & TCN & -0.0153 & [-0.0193, -0.0112] & -0.0235 & -0.0068 & -0.0157 \\
+MLP & TRANSFORMER & +0.0149 & [+0.0115, +0.0182] & -0.0626 & +0.0302 & +0.0770 \\
+GRU & LSTM & +0.0018 & [-0.0001, +0.0038] & +0.0009 & +0.0040 & +0.0003 \\
+GRU & TCN & -0.0159 & [-0.0200, -0.0116] & -0.0282 & -0.0036 & -0.0160 \\
+GRU & TRANSFORMER & +0.0143 & [+0.0118, +0.0167] & -0.0673 & +0.0334 & +0.0767 \\
+LSTM & TCN & -0.0177 & [-0.0225, -0.0130] & -0.0291 & -0.0077 & -0.0163 \\
+LSTM & TRANSFORMER & +0.0125 & [+0.0090, +0.0160] & -0.0682 & +0.0294 & +0.0764 \\
+TCN & TRANSFORMER & +0.0302 & [+0.0260, +0.0344] & -0.0391 & +0.0370 & +0.0927 \\
+\hline
+\end{tabular}
+\end{table}

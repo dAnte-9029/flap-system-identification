@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Historical Holdout, RAW-history gain and its long-minus-short change. Pitch rate.}
+\begin{tabular}{lrrr}
+\hline
+Model & 0.5 s supervision & 2 s supervision & Change \\
+\hline
+MLP & +0.0006 [-0.0014, +0.0025] & -0.0008 [-0.0013, -0.0003] & -0.0014 [-0.0032, +0.0005] \\
+GRU & +0.0130 [+0.0089, +0.0167] & +0.0010 [+0.0003, +0.0016] & -0.0120 [-0.0157, -0.0078] \\
+LSTM & +0.0131 [+0.0106, +0.0153] & +0.0009 [+0.0003, +0.0015] & -0.0121 [-0.0147, -0.0095] \\
+TCN & -0.0251 [-0.0308, -0.0195] & -0.0006 [-0.0013, +0.0000] & +0.0244 [+0.0190, +0.0299] \\
+TRANSFORMER & -0.0071 [-0.0135, +0.0010] & +0.0002 [-0.0005, +0.0012] & +0.0073 [+0.0002, +0.0132] \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Development, RAW-history gain and its long-minus-short change. Yaw rate.}
+\begin{tabular}{lrrr}
+\hline
+Model & 0.5 s supervision & 2 s supervision & Change \\
+\hline
+MLP & +0.0275 [+0.0229, +0.0321] & -0.0023 [-0.0032, -0.0013] & -0.0298 [-0.0341, -0.0252] \\
+GRU & +0.0172 [+0.0116, +0.0230] & +0.0026 [+0.0010, +0.0041] & -0.0145 [-0.0208, -0.0085] \\
+LSTM & +0.0340 [+0.0278, +0.0401] & +0.0016 [+0.0002, +0.0029] & -0.0324 [-0.0391, -0.0260] \\
+TCN & -0.0627 [-0.0733, -0.0526] & +0.0005 [-0.0010, +0.0019] & +0.0632 [+0.0533, +0.0740] \\
+TRANSFORMER & +0.1068 [+0.0929, +0.1190] & +0.0005 [-0.0007, +0.0015] & -0.1063 [-0.1181, -0.0931] \\
+\hline
+\end{tabular}
+\end{table}

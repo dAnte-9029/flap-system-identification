@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Historical Holdout, difference between architectures in change in RAW-history gain. Down velocity.}
+\begin{tabular}{lrrrrrr}
+\hline
+First & Second & Difference & 95\% CI & Seed 17 & Seed 29 & Seed 43 \\
+\hline
+MLP & GRU & -0.1425 & [-0.1633, -0.1235] & -0.1317 & -0.1936 & -0.1023 \\
+MLP & LSTM & -0.1229 & [-0.1718, -0.0832] & -0.0648 & -0.1619 & -0.1419 \\
+MLP & TCN & -0.4009 & [-0.4261, -0.3765] & -0.4783 & -0.3756 & -0.3490 \\
+MLP & TRANSFORMER & +0.3322 & [+0.2760, +0.4088] & +0.0109 & +0.3644 & +0.6211 \\
+GRU & LSTM & +0.0197 & [-0.0137, +0.0458] & +0.0670 & +0.0317 & -0.0396 \\
+GRU & TCN & -0.2584 & [-0.2858, -0.2246] & -0.3465 & -0.1820 & -0.2466 \\
+GRU & TRANSFORMER & +0.4747 & [+0.4172, +0.5626] & +0.1426 & +0.5580 & +0.7235 \\
+LSTM & TCN & -0.2781 & [-0.3216, -0.2147] & -0.4135 & -0.2137 & -0.2070 \\
+LSTM & TRANSFORMER & +0.4550 & [+0.3809, +0.5736] & +0.0756 & +0.5263 & +0.7631 \\
+TCN & TRANSFORMER & +0.7331 & [+0.6872, +0.7942] & +0.4891 & +0.7400 & +0.9701 \\
+\hline
+\end{tabular}
+\end{table}

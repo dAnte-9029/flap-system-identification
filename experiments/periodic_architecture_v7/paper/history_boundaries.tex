@@ -1,0 +1,61 @@
+\documentclass{article}
+\usepackage[a4paper,margin=13mm]{geometry}
+\usepackage{graphicx}
+\begin{document}
+\section*{Development}
+\noindent\includegraphics[width=\linewidth]{development_architecture_ranks.pdf}
+Color ranks architectures within each column. The number is the six-axis score relative to target-matched persistence. C1 raw is scored on raw motion. The other columns share the wingbeat-averaged target.
+\subsection*{History gain across 0.5 s}
+Gain is C3 (AVG history) RMSE minus C2 (RAW history) RMSE. Entries give gain in (0.5, 1] minus gain in (0, 0.5] s. Brackets show pointwise 95 percent whole-flight paired bootstrap intervals.
+\begin{center}\small\begin{tabular}{llrrr}\hline
+Model & Train (s) & Velocity (m/s) & Rate (rad/s) & Six-axis score \\ \hline
+GRU & 0.5 & +0.026 [+0.011, +0.038] & +0.014 [+0.008, +0.021] & +0.030 [+0.018, +0.045] \\
+GRU & 2 & -0.006 [-0.013, +0.001] & -0.003 [-0.005, -0.000] & -0.007 [-0.012, -0.001] \\
+LSTM & 0.5 & +0.022 [+0.014, +0.030] & +0.018 [+0.013, +0.023] & +0.030 [+0.022, +0.040] \\
+LSTM & 2 & -0.009 [-0.015, -0.004] & -0.004 [-0.005, -0.002] & -0.009 [-0.013, -0.005] \\
+MLP & 0.5 & -0.025 [-0.035, -0.015] & +0.005 [+0.001, +0.010] & +0.017 [+0.012, +0.023] \\
+MLP & 2 & -0.021 [-0.026, -0.016] & -0.001 [-0.002, +0.000] & -0.002 [-0.004, -0.001] \\
+TCN & 0.5 & -0.024 [-0.040, -0.009] & -0.016 [-0.021, -0.012] & -0.045 [-0.054, -0.036] \\
+TCN & 2 & -0.001 [-0.005, +0.002] & -0.000 [-0.002, +0.001] & -0.001 [-0.004, +0.003] \\
+TRANSFORMER & 0.5 & +0.110 [+0.093, +0.130] & -0.016 [-0.025, -0.008] & +0.035 [+0.019, +0.051] \\
+TRANSFORMER & 2 & -0.009 [-0.013, -0.006] & -0.002 [-0.004, -0.001] & -0.003 [-0.006, +0.000] \\
+\hline\end{tabular}\end{center}
+\subsection*{History gain across 1 s}
+Gain is C3 (AVG history) RMSE minus C2 (RAW history) RMSE. Entries give gain in (1, 2] minus gain in (0, 1] s. Brackets show pointwise 95 percent whole-flight paired bootstrap intervals.
+\begin{center}\small\begin{tabular}{llrrr}\hline
+Model & Train (s) & Velocity (m/s) & Rate (rad/s) & Six-axis score \\ \hline
+GRU & 1 & +0.014 [-0.011, +0.037] & -0.001 [-0.005, +0.003] & +0.007 [+0.001, +0.015] \\
+GRU & 2 & -0.008 [-0.020, +0.004] & +0.000 [-0.001, +0.003] & +0.001 [-0.003, +0.006] \\
+TCN & 1 & +0.022 [+0.012, +0.031] & -0.001 [-0.003, +0.001] & +0.004 [+0.001, +0.008] \\
+TCN & 2 & -0.003 [-0.010, +0.004] & -0.001 [-0.002, +0.001] & -0.001 [-0.003, +0.001] \\
+\hline\end{tabular}\end{center}
+\clearpage
+\section*{Historical holdout (supplemental matrix)}
+\noindent\includegraphics[width=\linewidth]{historical_holdout_architecture_ranks.pdf}
+Color ranks architectures within each column. The number is the six-axis score relative to target-matched persistence. C1 raw is scored on raw motion. The other columns share the wingbeat-averaged target.
+\subsection*{History gain across 0.5 s}
+Gain is C3 (AVG history) RMSE minus C2 (RAW history) RMSE. Entries give gain in (0.5, 1] minus gain in (0, 0.5] s. Brackets show pointwise 95 percent whole-flight paired bootstrap intervals.
+\begin{center}\small\begin{tabular}{llrrr}\hline
+Model & Train (s) & Velocity (m/s) & Rate (rad/s) & Six-axis score \\ \hline
+GRU & 0.5 & +0.027 [+0.019, +0.038] & +0.011 [+0.006, +0.015] & +0.014 [+0.010, +0.019] \\
+GRU & 2 & -0.007 [-0.014, -0.000] & -0.003 [-0.006, +0.000] & -0.008 [-0.012, -0.003] \\
+LSTM & 0.5 & +0.018 [-0.009, +0.037] & +0.016 [+0.010, +0.024] & +0.016 [+0.012, +0.022] \\
+LSTM & 2 & -0.012 [-0.020, -0.004] & -0.003 [-0.005, -0.001] & -0.010 [-0.014, -0.004] \\
+MLP & 0.5 & -0.015 [-0.030, -0.001] & +0.007 [+0.003, +0.012] & +0.014 [+0.009, +0.020] \\
+MLP & 2 & -0.014 [-0.020, -0.008] & -0.001 [-0.004, +0.001] & +0.000 [-0.002, +0.003] \\
+TCN & 0.5 & -0.017 [-0.031, -0.003] & -0.020 [-0.026, -0.014] & -0.038 [-0.046, -0.030] \\
+TCN & 2 & -0.001 [-0.007, +0.005] & +0.002 [-0.001, +0.006] & +0.004 [-0.001, +0.011] \\
+TRANSFORMER & 0.5 & +0.124 [+0.099, +0.146] & -0.018 [-0.026, -0.011] & +0.023 [+0.011, +0.035] \\
+TRANSFORMER & 2 & +0.001 [-0.004, +0.007] & -0.001 [-0.003, +0.001] & -0.001 [-0.004, +0.002] \\
+\hline\end{tabular}\end{center}
+\subsection*{History gain across 1 s}
+Gain is C3 (AVG history) RMSE minus C2 (RAW history) RMSE. Entries give gain in (1, 2] minus gain in (0, 1] s. Brackets show pointwise 95 percent whole-flight paired bootstrap intervals.
+\begin{center}\small\begin{tabular}{llrrr}\hline
+Model & Train (s) & Velocity (m/s) & Rate (rad/s) & Six-axis score \\ \hline
+GRU & 1 & +0.017 [-0.004, +0.039] & -0.004 [-0.006, -0.001] & +0.003 [-0.001, +0.006] \\
+GRU & 2 & -0.010 [-0.021, -0.001] & -0.004 [-0.005, -0.003] & -0.005 [-0.007, -0.004] \\
+TCN & 1 & +0.019 [+0.002, +0.037] & -0.000 [-0.002, +0.001] & +0.003 [-0.001, +0.006] \\
+TCN & 2 & +0.005 [-0.007, +0.018] & +0.001 [-0.001, +0.004] & +0.004 [+0.000, +0.009] \\
+\hline\end{tabular}\end{center}
+\clearpage
+\end{document}

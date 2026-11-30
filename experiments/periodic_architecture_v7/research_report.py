@@ -85,8 +85,10 @@ def main():
              for day in ("2026-09-08","2026-09-19")}
     rows=[]
     for m in MODELS:
-        cells=[cell(d.query("model==@m and kind=='history_horizon' and scope=='full' and horizon==2 and metric=='vD'").iloc[0])
-               for d in by_date.values()]
+        cells=[]
+        for d in by_date.values():
+            row=d.query("model==@m and kind=='history_horizon' and scope=='full' and horizon==2 and metric=='vD'").iloc[0]
+            cells.append(cell(row))
         rows.append([m.upper(),*cells])
     out.append(table(["网络","9 月 8 日 ΔG [95% 区间]","9 月 19 日 ΔG [95% 区间]"],rows))
     out.append("图中实线是 RAW 历史，虚线是 AVG 历史；颜色和同色竖线标明监督时域及其终点。横坐标为 0.1 s 互斥时间段中点，纵坐标使用该段内实际原生测点。累计全窗 RMSE、端点、各段 RMSE 及基线均可追溯至逐架统计。")
@@ -106,5 +108,13 @@ def main():
                 "明细中 rmse 为绝对误差，gain_vs_hold 为相对持续值的收益，long_supervision 是同一路径长监督相对短监督的收益，history 是 C3 减 C2，history_horizon 是历史收益变化，history_horizon_pair 表示本架构的变化减参照架构的变化。architecture_gain 表示参照架构误差减本架构误差。列 lineage 标出仅原成员或涉及新增成员。百分比只对具有明确参照 RMSE 的量计算。相邻等长区间的收益差及架构排序图见[监督边界分项表](paper/history_boundaries.pdf)。每个日期同目录保留独立文件。"])
     for pop in POPS:
         out.append(f"[{pop} 全指标、逐种子及区间](results/{pop}/statistics_all.parquet) · [原模型逐架误差](results/{pop}/original/flight_mse.parquet) · [新增模型逐架误差](results/{pop}/supplement/flight_mse.parquet) · [残余轨迹分段统计](results/{pop}/residual_growth.parquet)")
+    out.insert(1, """**五种架构在短监督下对历史表示的敏感性，主要在超出训练时域后显现。** 在九月留出的前 0.5 s，五种架构的慢 vD 历史收益点估计都在 −0.0031 至 +0.0073 m/s 内。到最后一秒，Transformer 达到 +0.7487 m/s，TCN 为 −0.2820 m/s。将监督延长到 2 s 后，同一最后一秒的收益分别为 +0.0002 和 +0.0108 m/s。开发验证中，短监督的最后一秒也出现相同架构分化。该结果说明评价窗口中有多少时间得到训练监督，会改变对输入表示和架构的判断。
+
+**Experiment I 的排序变化以 Transformer 最为明显。** 两个队列中，短监督递推到 2 s 时，Transformer 在 RAW 和 AVG 自身目标上均排第五。2 s 监督时，其 RAW 排名均升至第二；AVG 为开发第一、历史留出第二。历史留出上长监督 TCN 相对 Transformer 的 AVG 综合分优势仅 +0.0046 [−0.0002, +0.0098]，排名不足以确立两者的优劣。在相同 2 s 评价下，五种架构、三条训练路径的长监督综合分均降低，历史留出改善幅度为 22.5%–72.1%。
+
+**Experiment II 中，缩小的是慢 vD 的架构差异。** 长监督下五架构的留出收益点估计均在 +0.0010 至 +0.0113 m/s，其中仅 GRU 同时满足三个种子同向且区间排除零。LSTM 的区间为正但种子 29 为负。角速度向量表现不同，例如长监督下 MLP 的留出收益为 −0.0021 [−0.0029, −0.0012] rad/s，GRU 为 +0.0050 [+0.0035, +0.0064] rad/s。数据仍允许通道和架构特有的收益或代价。误差增长的时间位置可以由轨迹确定，产生这些差异的网络内部机制仍未识别。
+
+**Experiment III 保留既有结论。** 在完全相同的 AVG 基础历史上提供残余，与将 AVG 历史整体换成 RAW 是两种不同的实验。长监督 TCN 的留出慢 vD 残余收益为 −0.0002 [−0.0107, +0.0070] m/s，而六轴综合分改善 +0.0099 [+0.0069, +0.0128]。""")
+    out.append("27 个成员均在 144 轮、5,904 次更新通过平台判据。按已保存的轨迹独立复算本时域验证损失，与选模日志最大绝对差为 0.000031。两个队列各核对 4,536 行原模型绝对误差统计，最大差低于 6 × 10⁻¹⁵。[训练平台](results/convergence.json) · [选模损失复算](results/validation_selection_check.csv) · [结果核验](results/verification.json)")
     (HERE/"report_zh.md").write_text("\n\n".join(out)+"\n")
 if __name__=="__main__": main()

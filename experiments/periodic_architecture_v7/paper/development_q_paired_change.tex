@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Development, difference between architectures in change in RAW-history gain. Pitch rate.}
+\begin{tabular}{lrrrrrr}
+\hline
+First & Second & Difference & 95\% CI & Seed 17 & Seed 29 & Seed 43 \\
+\hline
+MLP & GRU & +0.0080 & [+0.0055, +0.0105] & +0.0112 & +0.0037 & +0.0090 \\
+MLP & LSTM & +0.0143 & [+0.0117, +0.0171] & +0.0183 & +0.0112 & +0.0134 \\
+MLP & TCN & -0.0297 & [-0.0333, -0.0255] & -0.0495 & -0.0156 & -0.0239 \\
+MLP & TRANSFORMER & -0.0002 & [-0.0049, +0.0051] & +0.0075 & +0.0500 & -0.0580 \\
+GRU & LSTM & +0.0063 & [+0.0038, +0.0092] & +0.0071 & +0.0074 & +0.0044 \\
+GRU & TCN & -0.0376 & [-0.0409, -0.0342] & -0.0607 & -0.0193 & -0.0329 \\
+GRU & TRANSFORMER & -0.0081 & [-0.0142, -0.0018] & -0.0037 & +0.0463 & -0.0670 \\
+LSTM & TCN & -0.0439 & [-0.0472, -0.0406] & -0.0678 & -0.0267 & -0.0373 \\
+LSTM & TRANSFORMER & -0.0145 & [-0.0192, -0.0093] & -0.0108 & +0.0389 & -0.0715 \\
+TCN & TRANSFORMER & +0.0295 & [+0.0239, +0.0353] & +0.0570 & +0.0656 & -0.0341 \\
+\hline
+\end{tabular}
+\end{table}

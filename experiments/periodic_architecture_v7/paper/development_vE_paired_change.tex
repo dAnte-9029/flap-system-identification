@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Development, difference between architectures in change in RAW-history gain. East velocity.}
+\begin{tabular}{lrrrrrr}
+\hline
+First & Second & Difference & 95\% CI & Seed 17 & Seed 29 & Seed 43 \\
+\hline
+MLP & GRU & +0.0324 & [-0.0089, +0.0798] & -0.0682 & +0.0184 & +0.1471 \\
+MLP & LSTM & +0.1303 & [+0.0922, +0.1716] & +0.0316 & +0.1734 & +0.1860 \\
+MLP & TCN & -0.0281 & [-0.0803, +0.0289] & -0.0601 & -0.0941 & +0.0698 \\
+MLP & TRANSFORMER & +0.3141 & [+0.2834, +0.3507] & +0.3593 & +0.4955 & +0.0876 \\
+GRU & LSTM & +0.0979 & [+0.0498, +0.1425] & +0.0997 & +0.1550 & +0.0390 \\
+GRU & TCN & -0.0605 & [-0.1148, -0.0024] & +0.0081 & -0.1125 & -0.0772 \\
+GRU & TRANSFORMER & +0.2817 & [+0.2338, +0.3330] & +0.4275 & +0.4771 & -0.0594 \\
+LSTM & TCN & -0.1584 & [-0.2159, -0.1021] & -0.0916 & -0.2675 & -0.1162 \\
+LSTM & TRANSFORMER & +0.1838 & [+0.1509, +0.2199] & +0.3277 & +0.3221 & -0.0984 \\
+TCN & TRANSFORMER & +0.3423 & [+0.2838, +0.4018] & +0.4194 & +0.5896 & +0.0178 \\
+\hline
+\end{tabular}
+\end{table}

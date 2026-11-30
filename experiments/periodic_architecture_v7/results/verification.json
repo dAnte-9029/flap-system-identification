@@ -1,0 +1,19 @@
+{
+  "supplemental_models": 27,
+  "populations": {
+    "development": {
+      "original_statistics_crosschecked": 4536,
+      "largest_original_difference": 5.329070518200751e-15,
+      "summary_rows": 45702,
+      "supplemental_predictions": 27
+    },
+    "historical_holdout": {
+      "original_statistics_crosschecked": 4536,
+      "largest_original_difference": 2.6645352591003757e-15,
+      "summary_rows": 45702,
+      "supplemental_predictions": 27
+    }
+  },
+  "vector_figures": 14,
+  "compiled_pdf": "88"
+}
