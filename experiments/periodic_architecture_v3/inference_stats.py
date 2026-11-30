@@ -3,6 +3,7 @@ import itertools
 import sys
 import pandas as pd
 from study import *
+sys.path.insert(0,str(V2))
 from summarize import rms_on_draws,metrics,LABELS
 
 def main(stage,epoch):
@@ -10,8 +11,8 @@ def main(stage,epoch):
     flights=sorted(df.flight.unique());nf=len(flights)
     draws=np.random.default_rng(17).multinomial(nf,np.full(nf,1/nf),size=2000)
     weights=np.vstack([np.ones(nf),draws])/nf
-    rows=[];seedrows=[];c=stage=="C"
-    sizes=[25,50,100] if c else [25]
+    rows=[];seedrows=[];c=stage in ("II","C")
+    sizes=[25,50,100] if stage=="C" else [25]
     for (var,scope,l,h),group in df.groupby(["variant","scope","start","horizon"]):
         coords=dict(variant=var,scope=scope,start=l,horizon=h)
         def record(kind,model,name,n,ref,arr):

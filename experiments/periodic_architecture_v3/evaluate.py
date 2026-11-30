@@ -3,7 +3,7 @@ from collections import defaultdict
 import numpy as np
 import pandas as pd
 from study import *
-from predict import pathfile
+from forecast import pathfile
 from score import filtered_prediction, trajectory
 
 MEASURES=[(kind,0.,h) for kind in ("full","endpoint") for h in HORIZONS]
@@ -11,8 +11,8 @@ MEASURES += [("interval",l,h) for l,h in zip([0.,.2,.5,1.],HORIZONS)]
 MEASURES += [("cache_boundary",.4,.6),("cache_boundary",.6,.8)]
 
 def evaluate(stage,epoch):
-    c=stage=="C"
-    pairs=[(m,s,n) for m in MODELS for s in SEEDS for n in ((25,50,100) if c else (25,))]
+    c=stage in ("II","C")
+    pairs=[(m,s,n) for m in MODELS for s in SEEDS for n in ((25,50,100) if stage=="C" else (25,))]
     arms=list(MAPPING) if c else ["D1","D2"]
     paths={arm:np.stack([np.load(pathfile(stage,epoch,m,arm,s,n)) for m,s,n in pairs],axis=2) for arm in arms}
     ids=pd.read_parquet(CACHE/"validation/windows.parquet")

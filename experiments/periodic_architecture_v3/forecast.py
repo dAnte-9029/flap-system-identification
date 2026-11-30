@@ -12,7 +12,8 @@ def predict(stage,epoch):
     import time
     dest=OUT/"predictions"/stage/str(epoch);dest.mkdir(parents=True,exist_ok=True);records=[]
     hashes=pd.read_csv(V2/"results/evaluation_inputs_sha256.csv")
-    for m,arm,s,n in jobs(stage)+(reused() if stage=="C" else []):
+    members=reused() if stage=="II" else jobs(stage)+(reused() if stage=="C" else [])
+    for m,arm,s,n in members:
         t=time.monotonic();file=snapshot(m,arm,s,n,epoch)
         ck=torch.load(file,weights_only=True,map_location="cpu");state=ck["state"]
         gpu=physical_gpu(m,s);torch.cuda.set_device(gpu);device=torch.device("cuda",gpu)
