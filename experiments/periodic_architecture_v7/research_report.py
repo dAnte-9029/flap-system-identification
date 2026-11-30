@@ -80,6 +80,15 @@ def main():
             g=d.query("scope=='full' and horizon==2 and kind=='history_horizon' and model==@m").set_index("metric")
             rows.append([m.upper(),*[direction(g.loc[k]) for k in METRICS]])
         out.append(("开发验证" if pop==POPS[0] else "历史留出")+"\n\n"+table(["模型",*METRICS],rows))
+    out.append("两日留出各自对 2 s 慢 vD 历史收益变化（ΔG）的支持如下。9 月 8 日只有 6 架，9 月 19 日有 22 架；合并列按架次等权。")
+    by_date={day:pd.read_parquet(OUT/"historical_holdout"/f"statistics_{day}.parquet")
+             for day in ("2026-09-08","2026-09-19")}
+    rows=[]
+    for m in MODELS:
+        cells=[cell(d.query("model==@m and kind=='history_horizon' and scope=='full' and horizon==2 and metric=='vD'").iloc[0])
+               for d in by_date.values()]
+        rows.append([m.upper(),*cells])
+    out.append(table(["网络","9 月 8 日 ΔG [95% 区间]","9 月 19 日 ΔG [95% 区间]"],rows))
     out.append("图中实线是 RAW 历史，虚线是 AVG 历史；颜色和同色竖线标明监督时域及其终点。横坐标为 0.1 s 互斥时间段中点，纵坐标使用该段内实际原生测点。累计全窗 RMSE、端点、各段 RMSE 及基线均可追溯至逐架统计。")
     for pop in POPS:
         out.append(("开发" if pop==POPS[0] else "历史留出")+"图 · "+" · ".join(f"[{m.upper()}](paper/{pop}_{m}_growth.pdf)" for m in MODELS))
