@@ -6,13 +6,13 @@ from study import *
 sys.path.insert(0,str(V2))
 from summarize import rms_on_draws,metrics,LABELS
 
-def main(stage,epoch):
-    folder=OUT/f"{stage}_{epoch}";df=pd.read_parquet(folder/"flight_mse.parquet")
+def main(stage,epoch,*,destination=None,training_steps=None):
+    folder=destination or OUT/f"{stage}_{epoch}";df=pd.read_parquet(folder/"flight_mse.parquet")
     flights=sorted(df.flight.unique());nf=len(flights)
     draws=np.random.default_rng(17).multinomial(nf,np.full(nf,1/nf),size=2000)
     weights=np.vstack([np.ones(nf),draws])/nf
     rows=[];seedrows=[];c=stage in ("II","C")
-    sizes=[25,50,100] if stage=="C" else [25]
+    sizes=training_steps if training_steps is not None else ([25,50,100] if stage=="C" else [25])
     for (var,scope,l,h),group in df.groupby(["variant","scope","start","horizon"]):
         coords=dict(variant=var,scope=scope,start=l,horizon=h)
         def record(kind,model,name,n,ref,arr):
@@ -50,10 +50,10 @@ def main(stage,epoch):
                     changes[m]=eff[m,large,name]-eff[m,small,name]
                     record("horizon_interaction",m,name,large,small,changes[m])
                 record("three_way_interaction","TCN_minus_GRU",name,large,small,changes["tcn"]-changes["gru"])
-        if c:
+        if c or stage=="E":
             for small,large in itertools.combinations(sizes,2):
                 for m in MODELS:
-                    for path in ("C1_raw","C1_avg","C2","C3"):
+                    for path in (("C1_raw","C1_avg","C2","C3") if c else ("D1","D2")):
                         if (m,large,path) in table:
                             record("longer_training_gain",m,path,large,small,table[m,small,path]-table[m,large,path])
     stats=pd.DataFrame(rows);seeds=pd.DataFrame(seedrows)

@@ -10,11 +10,12 @@ MEASURES=[(kind,0.,h) for kind in ("full","endpoint") for h in HORIZONS]
 MEASURES += [("interval",l,h) for l,h in zip([0.,.2,.5,1.],HORIZONS)]
 MEASURES += [("cache_boundary",.4,.6),("cache_boundary",.6,.8)]
 
-def evaluate(stage,epoch):
+def evaluate(stage,epoch,*,training_steps=None,prediction_file=pathfile,destination=None,compare_phase_ii_best=True):
     c=stage in ("II","C")
-    pairs=[(m,s,n) for m in MODELS for s in SEEDS for n in ((25,50,100) if stage=="C" else (25,))]
+    sizes=training_steps if training_steps is not None else ((25,50,100) if stage=="C" else (25,))
+    pairs=[(m,s,n) for m in MODELS for s in SEEDS for n in sizes]
     arms=list(MAPPING) if c else ["D1","D2"]
-    paths={arm:np.stack([np.load(pathfile(stage,epoch,m,arm,s,n)) for m,s,n in pairs],axis=2) for arm in arms}
+    paths={arm:np.stack([np.load(prediction_file(stage,epoch,m,arm,s,n)) for m,s,n in pairs],axis=2) for arm in arms}
     ids=pd.read_parquet(CACHE/"validation/windows.parquet")
     info=pd.read_parquet(V2/"results/validation_history_support.parquet")
     np.testing.assert_array_equal(ids.window,info.window);rows=[];support=[];maxerr=0.
@@ -75,10 +76,10 @@ def evaluate(stage,epoch):
             labels=[("persistence",0,0)] if name.endswith("hold") else pairs
             for (m,s,n),v in zip(labels,mse):
                 rows.append(dict(flight=flight,path=name,model=m,seed=s,train_steps=n,variant=var,scope=scope,start=l,horizon=h,**dict(zip(AXES,v))))
-    dest=OUT/f"{stage}_{epoch}";dest.mkdir(exist_ok=True);df=pd.DataFrame(rows)
+    dest=destination or OUT/f"{stage}_{epoch}";dest.mkdir(exist_ok=True);df=pd.DataFrame(rows)
     df.to_parquet(dest/"flight_mse.parquet",index=False);pd.DataFrame(support).to_csv(dest/"support.csv",index=False)
     assert maxerr<2e-6
-    if c and epoch==144:
+    if compare_phase_ii_best and c and epoch==144:
         keys=["flight","model","seed","scope","start","horizon","variant"]
         for path,oldstage,oldpath in [("C1_raw","A","RAW"),("C1_avg","A","RAW_to_AVG"),("C2","B","B1"),("C3","A","AVG")]:
             ref=pd.read_parquet(V2/f"results/{oldstage}/flight_mse.parquet")
