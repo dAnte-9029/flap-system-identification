@@ -7,7 +7,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parent / "periodic_architecture_v3"
-BASE = HERE.parents[3] / "periodic-dynamics-architecture-comparison-v3/experiments/periodic_architecture_v3/results"
+BASE = HERE.parents[2] / "periodic-dynamics-architecture-comparison-v3/experiments/periodic_architecture_v3/results"
 OUTPUT = HERE / "results"
 os.environ.update(FLAP_PERIODIC_RUN_DIR=str(OUTPUT), FLAP_PERIODIC_NATIVE_CACHE=str(BASE / "native"))
 sys.path.insert(0, str(SOURCE))
