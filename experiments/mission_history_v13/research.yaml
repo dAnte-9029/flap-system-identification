@@ -1,0 +1,13 @@
+base: 554b676c5cb2bf6bbb99028aba7f4d2db7b80e09
+archive: ../mission_output/archive
+normalization: D2
+objective: weighted_normalized_L2
+schedule: mission_phase_tcn.fit.schedule
+sampler: mission_expanded.train.sampling_plan
+device: GPU0
+seeds: [17,23,42]
+steps: 8000
+crossfit: {seed: 17, grouping: frozen_train_date_fold}
+primary_scope: new_mission
+secondary_scope: G0
+units: [rad,rad,m/s,m/s,m/s,rad/s,rad/s,rad/s]
