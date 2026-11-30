@@ -83,6 +83,24 @@ def main():
             latex_table(PAPER/name, f"{pop.replace('_',' ').title()}, RAW-history gain and its long-minus-short change. {NAMES[METRICS.index(metric)]}.",
                         ["Model","0.5 s supervision","2 s supervision","Change"],rows)
             tex.append(name)
+        for metric in METRICS:
+            base=s.query("scope=='full' and horizon==2 and metric==@metric")
+            rows=[]
+            for r in base[base.kind=="history_horizon_pair"].itertuples():
+                rows.append([r.model.upper(),r.reference.upper(),f"{r.value:+.4f}",f"[{r.lo:+.4f}, {r.hi:+.4f}]",
+                             f"{r.seed17:+.4f}",f"{r.seed29:+.4f}",f"{r.seed43:+.4f}"])
+            name=f"{pop}_{metric}_paired_change.tex"
+            latex_table(PAPER/name,f"{pop.replace('_',' ').title()}, difference between architectures in change in RAW-history gain. {NAMES[METRICS.index(metric)]}.",
+                        ["First","Second","Difference","95\\% CI","Seed 17","Seed 29","Seed 43"],rows)
+            tex.append(name)
+            rows=[]
+            for r in base[base.kind=="long_supervision"].itertuples():
+                rows.append([r.model.upper(),r.path,f"{r.value:+.4f}",f"[{r.lo:+.4f}, {r.hi:+.4f}]",
+                             f"{r.pct:+.1f}",f"[{r.pct_lo:+.1f}, {r.pct_hi:+.1f}]"])
+            name=f"{pop}_{metric}_long_supervision.tex"
+            latex_table(PAPER/name,f"{pop.replace('_',' ').title()}, benefit of extending supervision to 2 s at fixed 2 s evaluation. {NAMES[METRICS.index(metric)]}.",
+                        ["Model","Path","Gain","95\\% CI","Gain (\\%)","95\\% CI (\\%)"],rows)
+            tex.append(name)
     pd.DataFrame(ranking).to_csv(PAPER/"rankings.csv",index=False)
     # Experiment III is taken directly from the existing 24 residual members.
     v6=HERE.parents[2]/"periodic-dynamics-architecture-comparison-v6/experiments/periodic_architecture_v6"

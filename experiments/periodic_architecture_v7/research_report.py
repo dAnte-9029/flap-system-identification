@@ -42,6 +42,16 @@ def main():
             cells.extend([f"{g.loc[p].value:+.4f} ({g.loc[p].pct:+.1f}%)" for p in ("C1_raw","C2","C3")])
         rows.append([m.upper(),*cells])
     out.append(table(["模型","开发 C1","开发 C2","开发 C3","留出 C1","留出 C2","留出 C3"],rows))
+    out.append("在共同慢目标上比较先预测 RAW 再平均与直接训练 AVG。下表给出 C1→AVG 误差减 C3 误差的六轴综合分，正值表示直接 AVG 较优。相同的六轴分母来自该评价窗的慢持续值。")
+    rows=[]
+    for m in MODELS:
+        cells=[]
+        for pop,d in allstats.items():
+            for n,h in REGIMES:
+                x=d.query("kind=='direct_avg' and model==@m and scope=='full' and steps==@n and horizon==@h and metric=='relative_score'").iloc[0]
+                cells.append(cell(x))
+        rows.append([m.upper(),*cells])
+    out.append(table(["网络","开发 0.5→0.5","开发 0.5→2","开发 2→2","留出 0.5→0.5","留出 0.5→2","留出 2→2"],rows))
     out.extend(["## Experiment II · 历史表示、架构与误差增长",
                 "G 表示同一 AVG 目标上 C3 的 RMSE 减 C2 的 RMSE。正值表示 RAW 历史有益。表中为 2 s 全窗慢垂向速度，单位 m/s。ΔG 表示 2 s 监督收益减 0.5 s 监督收益。"])
     rows=[]
