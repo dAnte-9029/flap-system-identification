@@ -1,0 +1,2 @@
+arm,schedule,model,seed,step,parameters,median_ms,p90_ms
+D2,S0,Transformer,42,4800,19736,2.8205695,3.2835617999999998

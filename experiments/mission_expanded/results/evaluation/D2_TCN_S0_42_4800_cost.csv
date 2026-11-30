@@ -1,0 +1,2 @@
+arm,schedule,model,seed,step,parameters,median_ms,p90_ms
+D2,S0,TCN,42,4800,23768,3.35389,3.7189576

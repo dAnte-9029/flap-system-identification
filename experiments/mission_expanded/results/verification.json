@@ -1,0 +1,12 @@
+{
+  "device": "GPU-3c1b267e-85c0-d179-2a14-4ae44cc6a267",
+  "runs": 42,
+  "resume_max_parameter_diff": 0.0,
+  "matched_affine_initialization_identical": true,
+  "blocked_future_observations_input_equal": true,
+  "g0": {
+    "rows": 336,
+    "g0_max_abs": 1.8254945953755097e-06,
+    "weights": 21
+  }
+}

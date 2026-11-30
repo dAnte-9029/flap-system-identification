@@ -1,0 +1,2 @@
+arm,schedule,model,seed,step,parameters,median_ms,p90_ms
+D2,S0,GRU,17,4800,8408,0.7330369999999999,0.9418287999999999

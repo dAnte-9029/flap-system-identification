@@ -1,0 +1,2 @@
+arm,schedule,model,seed,step,parameters,median_ms,p90_ms
+D2,S0,AngTanh,42,4800,2536,10.852437,12.2345628

@@ -1,0 +1,2 @@
+arm,schedule,model,seed,step,parameters,median_ms,p90_ms
+D1,S0,Transformerphase,23,4800,19864,4.9769905,5.5284851999999995
