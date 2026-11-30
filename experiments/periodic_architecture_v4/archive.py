@@ -1,5 +1,6 @@
 """Verify fitted members, original checkpoints, input provenance and paired development support."""
 import json
+import hashlib
 import subprocess
 import numpy as np
 import pandas as pd
@@ -9,8 +10,41 @@ from build_data import sha
 from study import plateau,rate
 
 
+def check_sample_order(final):
+    """Replay the inherited batching logic and match saved CUDA generator states."""
+    records=[]
+    size=len(pd.read_parquet(CACHE/"train/windows.parquet",columns=["window"]))
+    for seed in SEEDS:
+        gpu=physical_gpu("gru",seed)
+        assert gpu==physical_gpu("tcn",seed)
+        device=torch.device("cuda",gpu)
+        generator=torch.Generator(device=device).manual_seed(seed)
+        digest=hashlib.sha256()
+        checked=0
+        for epoch in range(1,final+1):
+            idx=torch.randperm(size,generator=generator,device=device)
+            full=torch.cat((idx,idx[:41*256-size]))
+            digest.update(full.cpu().numpy().astype("<i8",copy=False).tobytes())
+            if epoch not in {144,final}:continue
+            for m,a,s,n in designs("E",(25,100)):
+                if s!=seed:continue
+                if n==25 and epoch==144:
+                    resume=SOURCE/"results/members"/prior_dir(m,a,s,n).name/"resume.pt"
+                elif epoch==final:
+                    resume=member(m,a,s,n)/"resume.pt"
+                else:continue
+                state=torch.load(resume,map_location="cpu",weights_only=True)
+                assert len(state["rows"])==epoch and state["rows"][-1]["updates"]==41*epoch
+                assert torch.equal(state["generator"],generator.get_state()),resume
+                checked+=1
+            records.append(dict(seed=seed,epoch=epoch,updates=41*epoch,batch_order_sha256=digest.hexdigest(),
+                                checked_generator_states=checked))
+    pd.DataFrame(records).to_csv(OUT/"sampling_order.csv",index=False)
+
+
 def main():
     final=json.loads((OUT/"training_done.json").read_text())["plateau_epoch"]
+    check_sample_order(final)
     rows=[]; hashes=[]; curves=[]
     for epoch in sorted({144,final}):
         for job in designs("E",(25,100)):

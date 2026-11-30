@@ -1,0 +1,16 @@
+{
+  "model": "gru",
+  "arm": "D1",
+  "seed": 43,
+  "gpu": 1,
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "uuid": "8779821a-e3ac-305e-698b-553198b51b1f",
+  "base": "17dc59aeeade1d1740c5ed595d57ed097815f018",
+  "parameters": 32460,
+  "batch": 256,
+  "updates_per_epoch": 41,
+  "rollout_steps": 100,
+  "selection_horizon_s": 2.0,
+  "selection": "minimum flight-equal native own-horizon normalized MSE",
+  "dataset": "velocity_rate_multistep_v1"
+}

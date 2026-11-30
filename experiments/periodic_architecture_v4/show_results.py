@@ -27,6 +27,15 @@ def main():
         parts.extend([f"## {label}，2 s 全窗慢 vD",
           table(["架构","比较","训练时域 s","差分参照 s","均值 [区间]","17","29","43"],rows)])
         a=pd.read_parquet(path/"statistics.parquet")
+        absolute=a.query("kind=='rmse' and variant=='moving'")
+        metrics=["vN","vE","vD","p","q","r","velocity","rate","relative_score"]
+        wide=absolute.pivot(index=["scope","start","horizon","model","name","train_steps"],
+                            columns="metric",values="value")[metrics]
+        wide.to_csv(path/"absolute_rmse.csv")
+        full=wide.reset_index().query("scope=='full' and horizon==2")
+        rows=[[r["model"],r["name"],r["train_steps"]*.02,*[f"{r[k]:.4f}" for k in metrics]] for _,r in full.iterrows()]
+        parts.extend([f"### {label}，2 s 全窗绝对误差与持续值",
+                      table(["架构","路径","训练时域 s",*metrics],rows)])
         b=a.query("kind=='paired_gain' and variant=='moving'")
         for scope in ("full","interval","endpoint"):
             rows=[]
