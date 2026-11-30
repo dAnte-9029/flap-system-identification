@@ -12,6 +12,23 @@ from construct import date_status, source
 from frozen import ROOT, V1, dump
 
 
+def verify_original_parquet(scope: Scope, receipt: Path):
+    if scope.name != HISTORICAL or scope.permission.get("approved") is not True:
+        raise PermissionError("original test container hashing requires route A authorization")
+    manifest = json.loads((scope.dataset / "dataset_manifest.json").read_text())
+    records = []
+    for name, expected in sorted(manifest["artifact_sha256"].items()):
+        if name.endswith(".parquet"):
+            path = scope.dataset / name
+            observed = sha(path)
+            records.append(dict(file=name, bytes=path.stat().st_size, registered_sha256=expected,
+                                observed_sha256=observed, matched=observed == expected))
+    checks = pd.DataFrame(records)
+    checks.to_csv(receipt, index=False)
+    if checks.empty or not checks.matched.all():
+        raise ValueError(f"original Parquet integrity check failed; see {receipt}")
+
+
 def project_tables(scope: Scope, destination: Path, topics):
     if scope.partition == "test" and (scope.name != HISTORICAL or scope.permission.get("approved") is not True):
         raise PermissionError("metadata-only cohort cannot read held-out observations")
@@ -35,6 +52,8 @@ def project_tables(scope: Scope, destination: Path, topics):
 
 
 def prepare(scope: Scope, cache: Path, result: Path):
+    if scope.name == HISTORICAL:
+        verify_original_parquet(scope, result / "original_parquet_sha256.csv")
     scoped, hist, tapes = [cache / name for name in ("source", "history", "control")]
     for directory in (scoped, hist, tapes):
         directory.mkdir()

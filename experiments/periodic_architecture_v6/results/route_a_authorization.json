@@ -1,0 +1,7 @@
+{
+  "evaluation": "historical_holdout",
+  "approved": true,
+  "protocol_lock_sha256": "e2e35864db3a8b92e8eff7e25633bab063ed9b065f1b61779574e4c3ce74acbd",
+  "roster_sha256": "968d8694fe118cbc60c8012027c863f93018ea75f4105be1b56d43ff001b68c5",
+  "user_instruction": "停止扩大数据清查范围，不再考虑八月份及其他历史数据。\n\n本研究沿用此前已经完成质量筛选的9–10月份 velocity_rate_multistep_v1 数据集及原有训练、验证、测试划分。\n\n现授权执行路线 A：使用全部105个冻结模型，对9月8日、9月19日的28个候选飞行片段进行正式留出评价。\n\n补齐原始 Parquet 文件哈希核验，其他数据准入规则、模型权重、归一化尺度、研究问题及统计协议保持不变。\n\n完整报告 RQ1–RQ3 的测试结果，并与开发验证集结果对照。保留所有正向、反向和未定结果。\n\n不新增训练，不重新划分数据，不继续开展数据覆盖调查。完成评价后停止。"
+}
