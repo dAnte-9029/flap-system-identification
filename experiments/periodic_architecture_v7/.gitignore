@@ -1,0 +1,5 @@
+__pycache__/
+paper/*.aux
+paper/*.log
+results/members/*/resume.pt
+results/members/*/best.pt
