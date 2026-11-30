@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/mission-output-driven-improvement-v12/experiments/mission_output/training.py", line 53, in train
+    update()
+  File "/home/zn/flap-system-identification/.worktrees/mission-output-driven-improvement-v12/experiments/mission_output/training.py", line 38, in update
+    prediction=net(h[ix],tape[ix])
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/mission-output-driven-improvement-v12/experiments/mission_output/improvement.py", line 23, in forward
+    signals=h[:,[0,10,20,24]].flatten(1)
+            ~^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: operation not permitted when stream is capturing
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/mission-output-driven-improvement-v12/experiments/mission_output/improvement.py", line 44, in <module>
+    model=train(name,seed,settings('D2')[0],b,r,f'{name}_{seed}')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/mission-output-driven-improvement-v12/experiments/mission_output/training.py", line 52, in train
+    with torch.cuda.graph(graph):
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/torch/cuda/graphs.py", line 186, in __exit__
+    self.cuda_graph.capture_end()
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/torch/cuda/graphs.py", line 84, in capture_end
+    super().capture_end()
+RuntimeError: CUDA error: operation failed due to a previous error during capture
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.

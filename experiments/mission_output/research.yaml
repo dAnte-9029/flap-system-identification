@@ -1,0 +1,9 @@
+base: ac98aca
+device: GPU0
+contract: mission_expanded/results/window_contract.csv.gz
+steps: 8000
+seeds: [17, 23, 42]
+crossfit_seed: 17
+fold_assignment: sorted_train_dates_round_robin
+evaluation: new_mission_date_flight_equal
+residual: observed_minus_predicted_physical_units
