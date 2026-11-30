@@ -1,0 +1,3 @@
+member,resumed_after_epoch,last_observed_best_epoch_before_restart,last_observed_best_loss_before_restart,additional_update_upper_bound,reason
+tcn_C2_17_n50,48,59,0.037046533077955246,656,foreground launcher terminated with SIGTERM; restored optimizer and permutation state
+tcn_C2_29_n50,64,65,0.03631511703133583,656,foreground launcher terminated with SIGTERM; restored optimizer and permutation state

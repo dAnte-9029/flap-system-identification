@@ -27,6 +27,7 @@ def worker(stage,gpu,end):
     logs=OUT/"worker_logs";logs.mkdir(exist_ok=True)
     for m,arm,s,n in todo:
         if physical_gpu(m,s)!=gpu:continue
+        if (member(m,arm,s,n)/f"stage_{end}.json").is_file():continue
         if n==25 and arm in MAPPING:seed_continuation(m,arm,s)
         with (logs/f"{m}_{arm}_{s}_{n}.log").open("a") as f:
             subprocess.run([sys.executable,"-u",str(HERE/"train.py"),m,arm,str(s),str(n),str(gpu),str(end)],check=True,stdout=f,stderr=subprocess.STDOUT)
