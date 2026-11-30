@@ -1,0 +1,18 @@
+base: acc876a57ea78548faf77ad7a74b1389412ea609
+branch: research/mission-cross-date-validation-v9
+train_updates: 0
+checkpoints: {Transformerphase: L2/S0, Transformer: L2/S0, AngTanh: L2event/S2, M5: L2/S2, M6: L2/S2, GRU: L2/S0, TCN: L2/S2}
+step: 3200
+seeds: [17,23,42]
+device: physical_GPU_0
+dt_s: 0.02
+history_rows: 26
+future_rows: 50
+phase_clock: inherited_round5_positive_gain_4_step_delay
+horizons: [wave, 200ms, 500ms, 1s]
+frequency_bands_hz: [0,2,6,11,25]
+grouping: [cohort, task, physical_flight, date, seed]
+protected_metadata: [trajectory_v3_september_expanded, velocity_rate_multistep_v1, trajectory_v1_august_f5_c4, canonical_split_ledgers]
+inputs: [normalized_motion_and_control_history, planned_roll_pitch_thrust, origin_mechanical_phase_frequency]
+inference_norms: per_checkpoint_train_statistics
+g0_absolute_tolerance: 5.e-5

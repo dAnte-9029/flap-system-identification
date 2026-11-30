@@ -1,0 +1,16 @@
+{
+  "base": "acc876a57ea78548faf77ad7a74b1389412ea609",
+  "sha256": {
+    "experiments/mission_cross_date/program.md": "f145131bace910a9d62b8e2768085f4492d601b46bac66ee3d4b67f151044313",
+    "experiments/mission_cross_date/research.yaml": "7bcea35d0148128ce1be2d380027fe394c34ceacd9c6dff53f424cce2fac8b80",
+    "experiments/mission_cross_date/catalog.py": "56be141cf779e5def6ff708ad43054fe8087883794284f5bf641c21a68fd4e87",
+    "experiments/mission_cross_date/screen.py": "a6d631d89ff07b1f7c6f3eab3bf0badb8e4e79ad069d4c9c4126b83c374dc999",
+    "experiments/mission_cross_date/results/inventory.csv": "6e3d06d06aae47d59d60ba489da0f774ce73904c314f823c08d3423831783c10",
+    "experiments/mission_cross_date/results/identity.csv": "8158530d5132a5c0ab7c9056acffcb94c0d00e10660b45fe8e17389382183e2d",
+    "experiments/mission_cross_date/results/windows.csv.gz": "6b24777abaf7c85a226b268539c95bbf10b8c1a0e8c8af3ae74b927a0a91d1c0",
+    "experiments/mission_cross_date/results/checkpoints.csv": "9b3fda441e0de0d293eb26f364a369094da732f2af44d07172418009b2fceecf",
+    "experiments/mission_phase_augmented/models.py": "f2d0c2c427c65763b36b65edf03c562e3dda13a8aa1a33348394faa7b2dd74ec",
+    "experiments/mission_frequency_timing/results/train_delay_profile.csv": "860982c70fdb75204168c6c7335a8f107a0bf20768c6a548fcbe8d9376b37c07"
+  },
+  "windows": 113640
+}
