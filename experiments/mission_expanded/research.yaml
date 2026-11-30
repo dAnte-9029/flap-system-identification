@@ -1,0 +1,13 @@
+parent: 14f0f5a53668e615d83b27e4a256f19ca3e828dd
+branch: research/mission-expanded-training-v10
+device: physical_GPU0
+date_split: results/split.json
+identity: results/identity.csv
+window_contract: results/window_contract.csv.gz
+seeds: [17, 23, 42]
+time_grid: {dt_s: 0.02, history: 26, forecast: 50, stride: 10}
+loss: {physical: L2_train_centered_common_horizontal, latent_if_supported: 0.1}
+sampling: {primary: window_uniform, extra_M5: equal_date_then_equal_flight}
+budget: {paired: 3200, mission_long: 4800, mixed_long: 5600, batch_before: 32, batch_after: 128}
+phase: {frequency_model: positive_gain_pure_delay_first_order, delays_train_only: [0,25], integration: trapezoid}
+development: {checkpoint_selection: fixed, aggregation: [flight_equal,date_equal], historical_G0_separate: true}
