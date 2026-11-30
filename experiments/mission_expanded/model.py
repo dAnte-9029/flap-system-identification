@@ -42,8 +42,7 @@ class MixedTransformer(SequenceBaseline):
 
 def make(model,mixed=False):
     if model=='M5plain':
-        from models import Model
-        net=Model('koopman',16)
+        net=original('M5')  # Match all 2,256 parameters; its four phase inputs are held at zero.
     elif mixed and model=='Transformerphase':
         net=MixedTransformer(model)
     else:net=original(model)
@@ -78,6 +77,7 @@ def tapes(b,stat,clock,model,mixed=False):
     if mixed:
         extra=(b['extra']-s['em'])/s['es'];components.append(extra)
         if model=='Transformerphase':tape.append(extra[:,26:])
+    if model=='M5plain':tape.append(np.zeros((len(un),50,4),dtype='f4'))
     if model in PHASE:
         _,phi=predict(b['u'][:,:,2],b['phase'][:,25],clock)
         tape.append(np.stack([np.cos(phi),np.sin(phi),np.cos(2*phi),np.sin(2*phi)],-1).astype('f4'))

@@ -32,6 +32,7 @@ class Deploy(nn.Module):
         if self.mixed:
             ex=(extra-self.em)/self.es;history.append(ex[:,:26])
             if self.name=='Transformerphase':plan.append(ex[:,26:])
+        if self.name=='M5plain':plan.append(un.new_zeros((len(u),50,4)))
         if self.name in PHASE:
             demand=u[:,26-self.delay:76-self.delay,2].double()
             hz=origin[:,1:2].double()*self.free+(self.bias+self.gain*demand)@self.kernel.T
