@@ -1,0 +1,4 @@
+results/native/
+results/predictions/
+results/members/*/resume.pt
+results/worker_logs/

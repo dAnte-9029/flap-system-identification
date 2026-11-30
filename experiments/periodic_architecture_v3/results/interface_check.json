@@ -1,0 +1,52 @@
+[
+  {
+    "model": "gru",
+    "arm": "C1",
+    "params": 31272
+  },
+  {
+    "model": "gru",
+    "arm": "C2",
+    "params": 31272
+  },
+  {
+    "model": "gru",
+    "arm": "C3",
+    "params": 31272
+  },
+  {
+    "model": "gru",
+    "arm": "D1",
+    "params": 32460
+  },
+  {
+    "model": "gru",
+    "arm": "D2",
+    "params": 32460
+  },
+  {
+    "model": "tcn",
+    "arm": "C1",
+    "params": 33564
+  },
+  {
+    "model": "tcn",
+    "arm": "C2",
+    "params": 33564
+  },
+  {
+    "model": "tcn",
+    "arm": "C3",
+    "params": 33564
+  },
+  {
+    "model": "tcn",
+    "arm": "D1",
+    "params": 33870
+  },
+  {
+    "model": "tcn",
+    "arm": "D2",
+    "params": 33870
+  }
+]

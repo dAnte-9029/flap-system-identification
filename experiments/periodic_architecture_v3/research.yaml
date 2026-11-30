@@ -1,0 +1,17 @@
+base: bdbb9a29be70214b5b4bf4355be425492653fb69
+dataset: velocity_rate_multistep_v1
+partitions: [train, validation]
+windows: {train: 10383, validation: 2851}
+models: [gru, tcn]
+seeds: [17,29,43]
+history_s: 0.4
+dt_s: 0.02
+C: {arms: [C1,C2,C3], train_s: [0.5,1,2], reused: 18, new: 36}
+D: {arms: [D1,D2], train_s: [0.5], new: 12}
+completion: {fixed_comparison_epoch: 144, extension_epochs: 16, plateau: Phase_II, selection: own_horizon_flight_equal_native_validation}
+sampling: Phase_II_identical_seed_permutation_GPU_batch256
+residual_scaling: uncentered_train_only_RMS_floor_0.05_zero_preserving
+bootstrap: {draws: 2000, seed: 17, unit: paired_flight, training_seeds: fixed}
+primary: 2s_full_slow_vD
+nonoverlap_s: [[0,0.2],[0.2,0.5],[0.5,1],[1,2]]
+TCN_boundary_s: [[0.4,0.6],[0.6,0.8]]
