@@ -1,0 +1,15 @@
+{
+  "flight_horizon_rows": 14208,
+  "new_runs": 96,
+  "new_checkpoints": 696,
+  "new_optimizer_updates": 278400,
+  "archived_original_model_seed_runs": 15,
+  "full_initialization_runs": 78,
+  "paired_schedule_continuations": 18,
+  "matched_early_L2_prefix_checkpoints": 36,
+  "archive_recomputed_metric_max": 5.493164056957767e-08,
+  "train_flights": 5,
+  "development_flights": 4,
+  "train_windows": 1076,
+  "development_windows": 1521
+}

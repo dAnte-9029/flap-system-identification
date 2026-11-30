@@ -1,0 +1,13 @@
+{
+  "model": "M6",
+  "seed": 17,
+  "steps": [
+    2000,
+    2400,
+    2800,
+    3200
+  ],
+  "metric_rows": 64,
+  "max_metric_difference": 0.0,
+  "exact_network_optimizer_rng": true
+}

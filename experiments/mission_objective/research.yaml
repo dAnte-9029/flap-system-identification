@@ -1,0 +1,44 @@
+base: 788452211059ae71160d7e3f25156268d7db9bbc
+branch: research/mission-objective-optimization-v8
+contract: reference_dynamics_data_v1/training_contract
+manifests: [train_mode3.csv, validation_mode3.csv]
+history: {rows: 26, duration_s: 0.5, inputs: v7_standardized_history_13, frame: origin_heading_local}
+prediction: {steps: 50, dt_s: 0.02, outputs: [roll, pitch, forward, right, vD, p, q, r]}
+controls: [roll_reference, pitch_reference, thrust_reference]
+phase: v5_positive_delay4_frequency_origin_and_planned_thrust
+training:
+  completion: {updates: 3200, checkpoint_every: 400, seeds: [17, 23, 42]}
+  batch: 32
+  optimizer: Adam_defaults
+  gradient_clip: 1
+  schedule_before_1601: v2_rate
+  continuations: {S0: cosine_5e-4_to_1e-4, S1: constant_1e-4, S2: cosine_1e-4_to_1e-5}
+  terms: {main_consistency: 0.1, baseline_consistency: 0, physical_weight_sum: 8}
+  horizontal_raw_weights: {L0: 1, L1: 10, L2: original_scale_squared_over_centered_pooled_horizontal_variance}
+  event_ablation: AngTanh_L2event_S2_p_spike_weight_2_normalized_by_train_prevalence
+  main_candidates: [M5, M6, AngTanh]
+  external_baselines: [GRU, GRUphase, TCN, TCNphase, Transformer, Transformerphase]
+  baseline_inputs: same_GRU16_history_origin_context_and_causal_control_prefix
+  tcn: {width: 32, kernel: 3, dilation: [1, 2, 4, 8, 16], activation: gelu}
+  transformer: {width: 32, heads: 4, depth: 2, feedforward: 64, dropout: 0, position: sinusoidal, causal_mask: true}
+  combined: {loss: L2, schedule: S2}
+sampling:
+  raw_topic: vehicle_angular_velocity
+  offline_interpolation_hz: 200
+  welch_segment_s: 1
+  window: Hann
+  grid_hz: 50
+  filter: 151_tap_Kaiser_beta6.5_centered_22.5Hz_at_200Hz
+  fold_probe: 151_tap_highpass_centered_27.5Hz_pass_from_30Hz
+events:
+  thresholds_file: ../mission_phase_optimization/results/p_thresholds.json
+  horizons_steps: [[1, 10], [11, 25], [26, 50]]
+  classifier: L2_logistic_C0.1
+  negative_training_quantile: 0.95
+  hidden_source: frozen_v7_AngTanh_3200_each_seed
+evaluation:
+  checks: [same_flight_support, prefix_causality, optimizer_and_sampler_restore, clock_alignment]
+  selection: v7_lofo_both_rules_against_archived_M5_3200
+  metrics: [eight_axis_rmse, horizontal_rmse, velocity_vector_rmse, angular_vector_rmse, integrated_position_rmse]
+  horizons: [wave, 200ms, 500ms, 1s]
+  inference_timing: cpu_single_thread_100_single_origins_median_and_p90
