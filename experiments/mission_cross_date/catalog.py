@@ -92,6 +92,20 @@ def ledger():
                         series_role=current.get(original,''),historical='|'.join(other) or 'no_matching_record',
                         protected=state=='protected',historical_trajectory=old))
     df=pd.DataFrame(out)
+    # Older archives lack a hash ledger. Equal file size identifies candidates for an
+    # exact-identity check; only unprotected candidate payloads can be hashed here.
+    allowed=df.index[df.status=='candidate']
+    sizes=pd.Series({i:(RAW/df.at[i,'log']).stat().st_size for i in allowed})
+    for _,matches in sizes.groupby(sizes):
+        if len(matches)<2:continue
+        seen={}
+        for i in matches.index:
+            path=df.at[i,'log']
+            hx=df.at[i,'identity'] or digest(RAW/path)
+            df.at[i,'identity']=hx
+            if hx in seen:
+                df.loc[i,['status','canonical']]=['alias',seen[hx]]
+            else:seen[hx]=path
     assert all(p in set(df.loc[df.status=='candidate','log']) for p in current)
     assert not df.query("status=='candidate'").date.isin(protected_dates).any()
     return df

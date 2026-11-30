@@ -134,7 +134,7 @@ def main():
         ref=pd.read_csv(CONTRACT/f'{role}_mode3.csv')
         assert set(zip(x.log,x.t_us))==set(zip(ref.log_id,ref.origin_timestamp_us))
     inv.to_csv(RESULT/'inventory.csv',index=False)
-    df.to_csv(RESULT/'windows.csv.gz',index=False)
+    df.to_csv(RESULT/'windows.csv.gz',index=False,compression={'method':'gzip','mtime':0})
     print(df.groupby('cohort').agg(windows=('idx','size'),flights=('flight','nunique'),dates=('date','nunique')),flush=True)
 
 
