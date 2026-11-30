@@ -14,3 +14,5 @@ if __name__=="__main__":
         subprocess.run([sys.executable,"interactions.py",pop],env=env,cwd=HERE,check=True)
     subprocess.run([sys.executable,"paper_results.py"],env=env,cwd=HERE,check=True)
     subprocess.run(["pdflatex","-interaction=nonstopmode","-halt-on-error","results.tex"],cwd=HERE/"paper",check=True)
+    subprocess.run([sys.executable,"research_report.py"],env=env,cwd=HERE,check=True)
+    subprocess.run([sys.executable,"verify_results.py"],env=env,cwd=HERE,check=True)

@@ -99,7 +99,8 @@ def score(pop, group):
         pd.DataFrame(hashes,columns=["id","weight_sha256","prediction_sha256"]).to_csv(dest/"predictions.csv",index=False)
     else:
         rows=pd.read_csv(HERE.parent/"periodic_architecture_v5/results/frozen_models.csv")
-        rows=rows[rows.arm.str.startswith("C")]
+        family="D" if group=="original_residual" else "C"
+        rows=rows[rows.arm.str.startswith(family)]
         receipt=pd.read_csv(official/"predictions.csv").set_index("id")
         for row in rows.itertuples():
             assert digest(archives/(row.id+".npy"))==receipt.loc[row.id,"prediction_sha256"]
@@ -107,17 +108,18 @@ def score(pop, group):
     def forecast(stage,epoch,model,arm,seed,n):
         return archives/f"{model}_{arm}_{seed}_n{n}.npy"
     native.MEASURES += [("growth",i/10,(i+1)/10) for i in range(20)]
-    native.evaluate("C",144,member_pairs=pairs,prediction_file=forecast,native_dir=data,
+    family="D" if group=="original_residual" else "C"
+    native.evaluate(family,144,member_pairs=pairs,prediction_file=forecast,native_dir=data,
                     period_file=official/"periods.parquet",destination=dest,compare_phase_ii_best=False)
-    if group=="original":
+    if group.startswith("original"):
         new=pd.read_parquet(dest/"flight_mse.parquet").query("scope!='growth'")
-        ref=pd.read_parquet(official/"C/flight_mse.parquet")
+        ref=pd.read_parquet(official/family/"flight_mse.parquet")
         keys=[k for k in ref if k not in AXES]
         pd.testing.assert_frame_equal(ref.set_index(keys).sort_index(),new.set_index(keys).sort_index(),atol=2e-10,rtol=2e-8)
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("population",choices=["development","historical_holdout"])
-    parser.add_argument("group",choices=["original","supplement"])
+    parser.add_argument("group",choices=["original","original_residual","supplement"])
     args=parser.parse_args()
     score(args.population,args.group)
