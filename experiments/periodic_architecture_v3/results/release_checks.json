@@ -1,0 +1,21 @@
+{
+  "new_training": 48,
+  "reused": 18,
+  "common_epoch": 144,
+  "final_epoch": {
+    "C": 144,
+    "D": 144
+  },
+  "independent_primary_model_horizon_contrasts": 20,
+  "identical_native_support": true,
+  "verified_input_hashes": 394,
+  "validation_timing_table": "experiments/periodic_architecture_v2/results/validation_history_support.parquet",
+  "validation_timing_sha256": "f097ede3ec38b191c6ded306c38dbffaf09b160f0f3be433c5a649e137c404d3",
+  "archived_weight_files": 438,
+  "seed_order": [
+    17,
+    29,
+    43
+  ],
+  "frozen_prefix_max_error": 0.0
+}
