@@ -1,0 +1,8 @@
+base: df5c14e79485888a71fe848794d52b48112343d8
+contract: ../mission_expanded/results/window_contract.csv.gz
+settings: ../mission_expanded/results/stats.json
+clock: ../mission_expanded/results/clocks.json
+device: physical_GPU0
+seeds: [17, 23, 42]
+training: {completion: fixed_budget, schedule: S0, loss: L2, initial_steps: 4800, extended_steps: 8000, batch_sizes: [32, 128], continuation: cosine_0.0001_to_0.00001}
+features: {P0: zeros, P1: controlled_F1_F2, P2: controlled_F1, P3: controlled_F2, P4: hold_frequency_F1_F2}
