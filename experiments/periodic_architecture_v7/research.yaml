@@ -1,0 +1,25 @@
+phase: VII
+base: 556be5a68245d44d32bc732c754466e8dbdebcc7
+dataset: velocity_rate_multistep_v1
+training:
+  models: [mlp, lstm, transformer]
+  arms: [C1, C2, C3]
+  seeds: [17, 29, 43]
+  history_steps: 21
+  forecast_steps: 100
+  step_s: 0.02
+  common_epochs: 144
+  common_updates: 5904
+  batch: 256
+  implementation: ../periodic_architecture_v3/train.py
+  validation_selection: own_horizon_flight_equal_native_normalized_mse
+  continuation: joint_blocks_of_16_if_common_plateau_not_reached
+comparison:
+  standard_training_steps: [25, 100]
+  retained_intermediate_training_steps: {gru: 50, tcn: 50}
+  focused_pairs_train_predict_s: [[0.5, 0.5], [0.5, 2.0], [2.0, 2.0]]
+  endpoints_s: [0.2, 0.5, 1.0, 2.0]
+  growth_bin_s: 0.1
+  metrics: [vN, vE, vD, p, q, r, velocity, rate, relative_score]
+  bootstrap: {unit: flight, paired: true, replicates: 2000, seed: 17}
+  historical_holdout: {dates: [2026-09-08, 2026-09-19], frozen_flights: 28, additional_models: supplemental}
