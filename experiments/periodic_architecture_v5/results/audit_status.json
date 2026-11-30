@@ -1,0 +1,13 @@
+{
+  "clearance": "not_passed",
+  "criterion": "project-level previously unused primary six-axis flights",
+  "registered": 33,
+  "main_candidates": 28,
+  "prior_performance": 28,
+  "unexposed_main": 0,
+  "test_windows": "unknown",
+  "refs": 201,
+  "distinct_ref_commits": 125,
+  "screened_document_blobs": 859,
+  "matching_blobs": 44
+}

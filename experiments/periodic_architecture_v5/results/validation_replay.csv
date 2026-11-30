@@ -1,0 +1,21 @@
+check,rows,values,maximum_absolute_difference
+II_A flight MSE,36126,216756,0.0
+II_A RMSE and paired intervals,6012,18036,0.0
+II_A seed 17,1710,1710,0.0
+II_A seed 29,1710,1710,0.0
+II_A seed 43,1710,1710,0.0
+II_B flight MSE,8370,50220,0.0
+II_B RMSE and paired intervals,1440,4320,0.0
+II_B seed 17,450,450,0.0
+II_B seed 29,450,450,0.0
+II_B seed 43,450,450,0.0
+III_C flight MSE,85887,515322,0.0
+III_C RMSE and paired intervals,45045,135135,4.0245584642661925e-16
+III_C seed 17,44442,44442,0.0
+III_C seed 29,44442,44442,0.0
+III_C seed 43,44442,44442,0.0
+IV_E flight MSE,9450,56700,0.0
+IV_E RMSE and paired intervals,3276,9828,0.0
+IV_E seed 17,3150,3150,0.0
+IV_E seed 29,3150,3150,0.0
+IV_E seed 43,3150,3150,0.0

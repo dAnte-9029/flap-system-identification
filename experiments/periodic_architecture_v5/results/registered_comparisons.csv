@@ -1,0 +1,17 @@
+claim,rq,family,model,kind,name,train_steps,reference_steps,scope,variant,horizon,metric,expected_sign
+A_short_rate_mlp,RQ1,C,mlp,gain,direct_AVG_gain,25,0,full,moving,0.5,rate,1
+A_short_rate_gru,RQ1,C,gru,gain,direct_AVG_gain,25,0,full,moving,0.5,rate,1
+A_short_rate_lstm,RQ1,C,lstm,gain,direct_AVG_gain,25,0,full,moving,0.5,rate,1
+A_short_rate_tcn,RQ1,C,tcn,gain,direct_AVG_gain,25,0,full,moving,0.5,rate,1
+A_short_rate_transformer,RQ1,C,transformer,gain,direct_AVG_gain,25,0,full,moving,0.5,rate,1
+B_short_history_gru,RQ2,C,gru,gain,RAW_history_gain,25,0,full,moving,2.0,vD,1
+B_change_gru,RQ2,C,gru,horizon_interaction,RAW_history_gain,100,25,full,moving,2.0,vD,-1
+B_short_history_tcn,RQ2,C,tcn,gain,RAW_history_gain,25,0,full,moving,2.0,vD,-1
+B_change_tcn,RQ2,C,tcn,horizon_interaction,RAW_history_gain,100,25,full,moving,2.0,vD,1
+B_architecture_by_horizon,RQ2,C,TCN_minus_GRU,three_way_interaction,RAW_history_gain,100,25,full,moving,2.0,vD,1
+C_contraction_gru,RQ3,D,gru,horizon_interaction,residual_gain,100,25,full,moving,2.0,vD,-1
+C_contraction_tcn,RQ3,D,tcn,horizon_interaction,residual_gain,100,25,full,moving,2.0,vD,-1
+C_long_residual_tcn_vD,RQ3,D,tcn,gain,residual_gain,100,0,full,moving,2.0,vD,1
+C_long_residual_tcn_velocity,RQ3,D,tcn,gain,residual_gain,100,0,full,moving,2.0,velocity,1
+C_long_residual_tcn_rate,RQ3,D,tcn,gain,residual_gain,100,0,full,moving,2.0,rate,1
+C_long_residual_tcn_relative_score,RQ3,D,tcn,gain,residual_gain,100,0,full,moving,2.0,relative_score,1

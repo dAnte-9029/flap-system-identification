@@ -210,10 +210,11 @@ def targets(samples,w,main):
     return dict(y=y,t=times,valid=ok,beat=weights)
 
 
-def prepare(root, split, out, registry):
+def prepare(root, split, out, registry, *, allow_test=False):
+    if split not in ('train','validation') and not (split=='test' and allow_test):
+        raise ValueError('unauthorized partition')
     manifest = json.loads((root/'dataset_manifest.json').read_text())
     assert manifest['dataset_id']==registry['default_dataset_id']=='velocity_rate_multistep_v1'
-    assert split in ('train','validation')
     wtab = pd.read_parquet(root/f'windows_{split}.parquet',filters=[('history_us','==',500000),('horizon_us','==',2000000)])
     wtab = wtab.loc[wtab.firmware_verified & ~wtab.review & ~wtab.provenance_review & wtab.complete_state_sequence]
     sample_cols = ['flight_id','sample_in_flight','state_measurement_us','target_attitude_measurement_us',
@@ -240,7 +241,7 @@ def prepare(root, split, out, registry):
                 raise ValueError(f'nonfinite {key} in {fid}')
             data.setdefault(key,[]).append(val.astype(bool if key=='valid' else np.float32))
         identities.append(w[['flight_id','window_id','sampling_group','decision_us']])
-    ids = pd.concat(identities,ignore_index=True)
+    ids = pd.concat(identities,ignore_index=True) if identities else wtab[["flight_id","window_id","sampling_group","decision_us"]].iloc[:0].copy()
     ids.to_parquet(out/f'{split}_windows.parquet',index=False)
     for key,parts in data.items():
         np.save(out/f'{split}_{key}.npy',np.concatenate(parts))

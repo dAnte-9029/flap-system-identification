@@ -53,6 +53,10 @@ def pack(clock, u, origins, stops):
 
 def prepare(root,cache,out,split):
     ids = pd.read_parquet(cache/f'{split}_windows.parquet')
+    if ids.empty:
+        ids[["window_id"]].to_parquet(out/f'{split}_ids.parquet',index=False)
+        np.save(out/f'{split}_commands.npy',np.empty((0,STEPS,0,5),dtype=np.float32))
+        return
     win = pd.read_parquet(root/f'windows_{split}.parquet',columns=['window_id','support_end_us'],
                           filters=[('history_us','==',500000),('horizon_us','==',2000000)])
     ids = ids.join(win.set_index('window_id'),on='window_id',validate='one_to_one')
@@ -87,6 +91,10 @@ def prepare(root,cache,out,split):
         tape = pack(clock,u,origins,stops)
         np.testing.assert_allclose(tape[:,0,0,:4],history[w.index,-1,9:13],rtol=0,atol=2e-7)
         parts.append((w.index.to_numpy(),tape))
+    if not parts:
+        ids.iloc[:0][["window_id"]].to_parquet(out/f'{split}_ids.parquet',index=False)
+        np.save(out/f'{split}_commands.npy',np.empty((0,STEPS,0,5),dtype=np.float32))
+        return
     width = max(x.shape[2] for _,x in parts)
     selected = np.sort(np.concatenate([ix for ix,_ in parts]))
     target = np.lib.format.open_memmap(out/f'{split}_commands.npy',mode='w+',dtype='float32',

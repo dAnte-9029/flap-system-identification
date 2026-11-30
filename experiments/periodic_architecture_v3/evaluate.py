@@ -10,19 +10,21 @@ MEASURES=[(kind,0.,h) for kind in ("full","endpoint") for h in HORIZONS]
 MEASURES += [("interval",l,h) for l,h in zip([0.,.2,.5,1.],HORIZONS)]
 MEASURES += [("cache_boundary",.4,.6),("cache_boundary",.6,.8)]
 
-def evaluate(stage,epoch,*,training_steps=None,prediction_file=pathfile,destination=None,compare_phase_ii_best=True):
+def evaluate(stage,epoch,*,training_steps=None,prediction_file=pathfile,destination=None,compare_phase_ii_best=True,
+             member_pairs=None,native_dir=None,period_file=None):
     c=stage in ("II","C")
     sizes=training_steps if training_steps is not None else ((25,50,100) if stage=="C" else (25,))
-    pairs=[(m,s,n) for m in MODELS for s in SEEDS for n in sizes]
+    pairs=member_pairs if member_pairs is not None else [(m,s,n) for m in MODELS for s in SEEDS for n in sizes]
     arms=list(MAPPING) if c else ["D1","D2"]
     paths={arm:np.stack([np.load(prediction_file(stage,epoch,m,arm,s,n)) for m,s,n in pairs],axis=2) for arm in arms}
-    ids=pd.read_parquet(CACHE/"validation/windows.parquet")
-    info=pd.read_parquet(V2/"results/validation_history_support.parquet")
+    native_dir=native_dir or CACHE/"validation"
+    ids=pd.read_parquet(native_dir/"windows.parquet")
+    info=pd.read_parquet(period_file or V2/"results/validation_history_support.parquet")
     np.testing.assert_array_equal(ids.window,info.window);rows=[];support=[];maxerr=0.
     for flight,frame in ids.groupby("flight"):
         sums={};counts=defaultdict(lambda:np.zeros(2,int));points=defaultdict(lambda:np.zeros(2,int))
         for trace,group in frame.groupby("trace"):
-            with np.load(CACHE/"validation"/(trace+".npz")) as z:data={k:z[k] for k in z.files}
+            with np.load(native_dir/(trace+".npz")) as z:data={k:z[k] for k in z.files}
             for row in group.itertuples():
                 i=row.Index;dec=row.decision_us*1e-6
                 for j,ch in enumerate("vw"):

@@ -42,27 +42,31 @@ def native(t,pub,x,clock,segment_left):
     phi = 2*np.pi*np.interp(t,et,rev)
     return dict(t=t,pub=pub,raw=x,avg=avg,left=left,phi=phi,good=good)
 
-def split_data(split,root,meta):
+def split_data(split,root,meta,*,history_dir=HISTORY,tape_dir=TAPES,cache_dir=None,output_dir=None,track_exclusions=False):
     samples=pd.read_parquet(root/f"samples_{split}.parquet",columns=SAMPLE)
     gyro=pd.read_parquet(root/f"native_vehicle_angular_velocity_{split}.parquet")
     encoder=pd.read_parquet(root/f"native_encoder_count_{split}.parquet")
-    historic=pd.read_parquet(HISTORY/f"{split}_windows.parquet").set_index("window_id")
-    ids=pd.read_parquet(TAPES/f"{split}_ids.parquet")
+    historic=pd.read_parquet(history_dir/f"{split}_windows.parquet").set_index("window_id")
+    ids=pd.read_parquet(tape_dir/f"{split}_ids.parquet")
     windows=ids.join(historic,on="window_id",validate="one_to_one")
     assert windows.flight_id.notna().all() and windows.window_id.is_unique
     win_contract=pd.read_parquet(root/f"windows_{split}.parquet",columns=["window_id","flight_id","decision_us","segment_id","support_end_us","review"],filters=[("history_us","==",500000),("horizon_us","==",2000000)])
     windows=windows.merge(win_contract,on=["window_id","flight_id","decision_us"],how="left",validate="one_to_one")
     assert windows.segment_id.notna().all()
     motors,servos=[pd.read_parquet(root/f"native_actuator_{k}_{split}.parquet").groupby("flight_id") for k in ("motors","servos")]
-    target=CACHE/split
+    target=(cache_dir or CACHE)/split
     target.mkdir(parents=True,exist_ok=True)
     data=collections.defaultdict(list)
-    coverage=[]; identities=[]; traces=[]; qis=[]
+    coverage=[]; identities=[]; traces=[]; qis=[]; decisions={}
     gy=gyro.groupby("flight_id"); enc=encoder.groupby("flight_id")
     for flight,s in samples.groupby("flight_id",sort=False):
         m=meta[flight]; group=m["sampling_group"]
         wf=windows[windows.flight_id==flight]
         eligible=wf.loc[~wf.review].iloc[::5]
+        if track_exclusions:
+            decisions.update({i:"review_or_fixed_stride" for i in wf.index})
+            reason="firmware" if not m["firmware_verified"] else ("sampling_group" if group!="main_50hz" else "continuous_native_support")
+            decisions.update({i:reason for i in eligible.index})
         info=dict(flight=flight,split=split,group=group,cache_windows=len(wf),candidates=len(eligible),admitted=0,segments=0,valid_v=0,valid_w=0,native_v=0,native_w=0)
         coverage.append(info)
         if not m["firmware_verified"] or wf.empty: continue
@@ -105,7 +109,9 @@ def split_data(split,root,meta):
                         accepted=0
                         for row in window_group.itertuples():
                             dec=row.decision_us*1e-6
-                            if row.support_end_us<row.decision_us+2000000-12000:continue
+                            if row.support_end_us<row.decision_us+2000000-12000:
+                                if track_exclusions:decisions[row.Index]="future_support"
+                                continue
                             hist_t=dec+np.arange(-20,1)*.02
                             hi=[]; train=[]; valid=True
                             for ch in (V,W):
@@ -123,9 +129,13 @@ def split_data(split,root,meta):
                                 if not valid:break
                                 iy=np.arange(last+1,t.searchsorted(dec+.5,"right"))
                                 train.append((t[iy]-dec,ch["raw"][iy],ch["avg"][iy]))
-                            if not valid:continue
+                            if not valid:
+                                if track_exclusions:decisions[row.Index]="native_history_average_or_endpoint"
+                                continue
                             ci=sp.searchsorted(hist_t+1e-12,"right")-1
-                            if ci[0]<si[0] or ci[-1]>si[-1]:continue
+                            if ci[0]<si[0] or ci[-1]>si[-1]:
+                                if track_exclusions:decisions[row.Index]="attitude_control_history"
+                                continue
                             att=Rotation.from_quat(orientation[ci][:,[1,2,3,0]]).as_matrix()[:,:,[0,2]].reshape(21,6)
                             for task in TASKS:
                                 h=np.column_stack([ch[task.lower()][ix] for ch,ix in zip((V,W),hi)]+[ctrl[ci],att])
@@ -137,6 +147,7 @@ def split_data(split,root,meta):
                             data["u"].append(commands.astype("f"))
                             qis.append(train)
                             identities.append(dict(flight=flight,window=row.window_id,trace=key,decision_us=row.decision_us,source_row=row.Index))
+                            if track_exclusions:decisions[row.Index]="admitted"
                             accepted+=1
                         if accepted:
                             arrays={k+suffix:v for ch,suffix in ((V,"v"),(W,"w")) for k,v in ch.items()}
@@ -144,6 +155,15 @@ def split_data(split,root,meta):
                             traces.append(key);info["segments"]+=1;info["admitted"]+=accepted
         if len(coverage)%15==0:print(split,len(coverage),len(identities),flush=True)
     n=len(identities)
+    destination=output_dir or OUT
+    pd.DataFrame(coverage).to_csv(destination/f"coverage_{split}.csv",index=False)
+    if track_exclusions:
+        status=windows[["flight_id","window_id"]].assign(disposition=pd.Series(decisions,dtype="object"))
+        assert status.disposition.notna().all()
+        status.to_parquet(destination/f"window_disposition_{split}.parquet",index=False)
+    if not n:
+        pd.DataFrame(columns=["flight","window","trace","decision_us","source_row"]).to_parquet(target/"windows.parquet",index=False)
+        return
     for i,suffix in enumerate("vw"):
         size=max(len(q[i][0]) for q in qis)
         time=np.zeros((n,size),"f"); mask=np.zeros_like(time,dtype=bool)
@@ -153,7 +173,6 @@ def split_data(split,root,meta):
         data.update({"t"+suffix:time,"m"+suffix:mask,"RAW"+suffix:raw,"AVG"+suffix:avg})
     for k,x in data.items():np.save(target/(k+".npy"),np.asarray(x))
     pd.DataFrame(identities).to_parquet(target/"windows.parquet",index=False)
-    pd.DataFrame(coverage).to_csv(OUT/f"coverage_{split}.csv",index=False)
     print(split,n,len(traces),flush=True)
 
 def main():

@@ -1,0 +1,6 @@
+{
+  "base": "45404893ca00472c2905fc939486148225a211ce",
+  "count": 105,
+  "manifest_sha256": "e84e5357befdbdc23bd0d90c3119ef20f2f7d4eca234c891d6be8430f3ab6cd5",
+  "selection": "own-horizon minimum validation loss through epoch 144"
+}

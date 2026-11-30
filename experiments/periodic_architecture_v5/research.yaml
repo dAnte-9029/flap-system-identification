@@ -1,0 +1,17 @@
+phase: V-A
+base: 45404893ca00472c2905fc939486148225a211ce
+dataset: velocity_rate_multistep_v1
+models: {Phase_II: 45, Phase_III_long: 36, Phase_III_short_residual: 12, Phase_IV_long_residual: 12}
+selection: minimum_development_native_loss_at_own_training_horizon_through_epoch_144
+new_training_runs: 0
+conditions: {history_seconds: 0.4, step_seconds: 0.02, max_seconds: 2, stride_in_control_windows: 5, sampling_group: main_50hz}
+reported_horizons_seconds: [0.2, 0.5, 1, 2]
+nonoverlapping_intervals_seconds: [[0, 0.2], [0.2, 0.5], [0.5, 1], [1, 2]]
+development_roles: [train, validation]
+primary_native_test_dates: ['2026-09-08', '2026-09-19']
+registered_sparse_date: '2026-10-13'
+seeds: [17, 29, 43]
+bootstrap: {draws: 2000, seed: 17, unit: registered_flight, pooled_weight: equal_flight, date_estimates: separate_within_date, interval: percentile_95}
+primary: {RQ1: direct_AVG_gain_short_rate, RQ2: RAW_history_gain_slow_vD_2s, RQ3: residual_gain_change_slow_vD_and_long_TCN_vector_scores}
+decision: interval_excludes_zero_and_three_fixed_seeds_agree
+test_access: explicit_future_authorization_after_passed_independence_audit

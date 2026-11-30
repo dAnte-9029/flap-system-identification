@@ -1,0 +1,6 @@
+{
+  "evaluable": true,
+  "models": 105,
+  "windows": 2851,
+  "weight_selection": "own-horizon minimum validation loss through epoch 144"
+}
