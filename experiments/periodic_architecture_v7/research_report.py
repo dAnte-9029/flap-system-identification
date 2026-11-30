@@ -103,7 +103,7 @@ def main():
     out.append("两种架构的垂向残余收益在长监督下均收窄。TCN 在历史留出上的长监督垂向收益接近零，但速度、角速度和综合分仍有正收益。残余同时包含快速非周期运动、拍内振荡和测量噪声。本实验只识别这些观测联合提供的预测价值。[开发残余增长图](paper/development_tcn_residual_growth.pdf) · [留出残余增长图](paper/historical_holdout_tcn_residual_growth.pdf)")
     out.extend(["## 完整结果与证据范围",
                 "主表、补充表与矢量图汇编见[论文结果 PDF](paper/results.pdf) 和 [LaTeX 入口](paper/results.tex)。[各排序与区间](paper/rankings.csv) · [新增权重与归一化身份](results/supplemental_models.csv)。",
-                "明细中 rmse 为绝对误差，gain_vs_hold 为相对持续值的收益，long_supervision 是同一路径长监督相对短监督的收益，history 是 C3 减 C2，history_horizon 是历史收益变化，history_horizon_pair 表示本架构的变化减参照架构的变化。architecture_gain 表示参照架构误差减本架构误差。列 lineage 标出仅原成员或涉及新增成员。百分比只对具有明确参照 RMSE 的量计算。每个日期同目录保留独立文件。"])
+                "明细中 rmse 为绝对误差，gain_vs_hold 为相对持续值的收益，long_supervision 是同一路径长监督相对短监督的收益，history 是 C3 减 C2，history_horizon 是历史收益变化，history_horizon_pair 表示本架构的变化减参照架构的变化。architecture_gain 表示参照架构误差减本架构误差。列 lineage 标出仅原成员或涉及新增成员。百分比只对具有明确参照 RMSE 的量计算。相邻等长区间的收益差及架构排序图见[监督边界分项表](paper/history_boundaries.pdf)。每个日期同目录保留独立文件。"])
     for pop in POPS:
         out.append(f"[{pop} 全指标、逐种子及区间](results/{pop}/statistics_all.parquet) · [原模型逐架误差](results/{pop}/original/flight_mse.parquet) · [新增模型逐架误差](results/{pop}/supplement/flight_mse.parquet) · [残余轨迹分段统计](results/{pop}/residual_growth.parquet)")
     (HERE/"report_zh.md").write_text("\n\n".join(out)+"\n")
