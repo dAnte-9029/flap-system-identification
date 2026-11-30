@@ -49,6 +49,8 @@ def fit(name,seed,end,b,r,bv,rv,args):
         target=(tensor(b['y'][:,26:])-model.ym)/model.ys
     plans,rng=sampling_plan(r,seed,end,False)
     counts=np.zeros(len(r),np.int64)
+    if end==8000 and not checkpoint(name,seed,4800).is_file():
+        raise FileNotFoundError(f'Missing 4800-step parent for {name} seed {seed}')
     remaining=[3200,4800] if end==4800 else [5600,6400,7200,8000]
     start=1
     elapsed=0.

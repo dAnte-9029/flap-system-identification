@@ -8,7 +8,11 @@ V10 = HOME_DIR.parent / 'mission_expanded'
 sys.path.insert(0, str(V10))
 from scoring import Deploy, settings, input_args, scope, evaluate_model
 from model import gpu, torch, np, pd, tensor, nn, make, rate
-from train import sampling_plan
+import importlib.util
+spec = importlib.util.spec_from_file_location("expanded_training", V10 / "train.py")
+expanded_training = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(expanded_training)
+sampling_plan = expanded_training.sampling_plan
 from paths import AXES, SEEDS
 import data
 
@@ -49,6 +53,7 @@ class Predictor(Deploy):
         return h, un[:,26:]
 
     def angles(self,u,origin,hold=False):
+        # Thrust plan begins at column 26. Each output uses the previous interval's plan.
         if hold or self.variant=='P4':
             return origin[:,:1].double()+2*np.pi*origin[:,1:2].double()*self.time_grid
         demand=u[:,26-self.delay:76-self.delay,2].double()

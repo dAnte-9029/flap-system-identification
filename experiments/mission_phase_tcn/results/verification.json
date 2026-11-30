@@ -1,0 +1,9 @@
+{
+  "gpu": "GPU-3c1b267e-85c0-d179-2a14-4ae44cc6a267",
+  "archived_TCN_rows": 936,
+  "P0_archive_max_difference": 1.9939047490868944e-07,
+  "checkpoint_count": 66,
+  "max_prefix": 0.0,
+  "max_phase_disagreement": 2.979940805225567e-08,
+  "future_label_inputs_equal": true
+}

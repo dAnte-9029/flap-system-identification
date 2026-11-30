@@ -1,0 +1,10 @@
+{
+  "selected": "P2",
+  "harmonics_gate": true,
+  "development_dates": 5,
+  "budget": 8000,
+  "external": [
+    "TransformerD2",
+    "TransformerD1"
+  ]
+}
