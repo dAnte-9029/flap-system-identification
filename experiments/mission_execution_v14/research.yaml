@@ -1,0 +1,6 @@
+base: 53208634d2595ba40d0626370e7722753dafc2c7
+baseline: HistorySkip V1
+data: ../mission_output/archive
+device: physical GPU0
+seeds: [17, 23, 42]
+training: {steps: 8000, schedule: inherited, normalization: D2, loss: L2}
