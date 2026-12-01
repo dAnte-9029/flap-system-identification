@@ -1,0 +1,19 @@
+17 joint_direct
+17 joint_prop
+17 frozen_insample_direct
+17 frozen_insample_prop
+17 frozen_oof_direct
+17 frozen_oof_prop
+23 joint_direct
+23 joint_prop
+23 frozen_insample_direct
+23 frozen_insample_prop
+23 frozen_oof_direct
+23 frozen_oof_prop
+42 joint_direct
+42 joint_prop
+42 frozen_insample_direct
+42 frozen_insample_prop
+42 frozen_oof_direct
+42 frozen_oof_prop
+train-only scale [0.36735216 0.36735216 0.31112057] windows 32086

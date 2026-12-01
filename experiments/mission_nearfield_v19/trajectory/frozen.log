@@ -1,0 +1,19 @@
+17 V2
+17 direct
+17 propagation
+17 rate_direct
+17 rate_propagation
+17 causal
+23 V2
+23 direct
+23 propagation
+23 rate_direct
+23 rate_propagation
+23 causal
+42 V2
+42 direct
+42 propagation
+42 rate_direct
+42 rate_propagation
+42 causal
+train-only scale [0.36735216 0.36735216 0.31112057] windows 32086

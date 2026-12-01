@@ -1,0 +1,36 @@
+parent: ca1ac0ad86d2b746184e7940ce45d0a98084bb02
+baseline: HistorySkipDenseHeadPhase
+dataset: Mission-only train and new_mission development
+history: 26
+future: 50
+dt: 0.02
+normalization: D2
+loss: original weighted L2
+seeds: [17, 23, 42]
+steps: 8000
+gpu: 0
+sampler: mission_phase_tcn.fit.sampling_plan
+schedule: mission_phase_tcn.fit.schedule
+selected: joint_direct
+history_skip: A
+clock: C, single predicted fundamental
+old_B: replaced by one eight-axis local readout
+head:
+  steps: 10
+  gate: [1, 1, 1, 1, 1, 0.8333333333, 0.6666666667, 0.5, 0.3333333333, 0.1666666667]
+  context_width: 32
+  history_columns: 13
+  local_columns: [base_y_8, projected_TCN_8, normalized_reference_3, masked_phase_4]
+  direct: one GRU update per lead from a shared history state
+  propagation: ten consecutive GRU updates
+  linear_ablation: DenseEight
+training:
+  primary: from_scratch
+  frozen: [same_base_in_sample, out_of_fold_base_to_full]
+  completion: 8000 Adam updates per trained model
+  position_auxiliary: {seed: 17, weight: 0.125, stop_reason: velocity_regression}
+held_date:
+  seed: 17
+  folds: [0, 1, 2]
+  arms: [joint_direct, joint_prop, frozen_insample_direct]
+selection_scope: development

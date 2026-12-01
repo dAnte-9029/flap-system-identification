@@ -1,0 +1,4 @@
+17 joint_direct
+17 joint_prop
+17 joint_prop_pos
+train-only scale [0.36735216 0.36735216 0.31112057] windows 32086

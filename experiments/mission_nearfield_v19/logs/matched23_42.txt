@@ -1,0 +1,96 @@
+joint_direct_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34539  0.47125   0.19784
+      near   0.13835  0.37405   0.05802
+      near2  0.17351  0.41567   0.07493
+joint_prop_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34538  0.47146   0.19795
+      near   0.13989  0.37330   0.05802
+      near2  0.17293  0.41940   0.07493
+frozen_insample_direct_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34679  0.47056   0.19843
+      near   0.13233  0.37523   0.05801
+      near2  0.16846  0.41415   0.07486
+frozen_insample_prop_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34675  0.47073   0.19824
+      near   0.13289  0.37271   0.05797
+      near2  0.16736  0.41831   0.07472
+frozen_oof_direct_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34909  0.47241   0.19947
+      near   0.15974  0.39143   0.05845
+      near2  0.19040  0.42009   0.07617
+frozen_oof_prop_23                speed     rate  position
+arm   band
+V2    all    0.35157  0.47555   0.19952
+      near   0.19273  0.41887   0.05821
+      near2  0.20477  0.42901   0.07569
+model all    0.34899  0.47307   0.19952
+      near   0.15932  0.39280   0.05846
+      near2  0.18915  0.42616   0.07617
+joint_direct_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34759  0.47258   0.19750
+      near   0.13954  0.37242   0.05800
+      near2  0.17234  0.41589   0.07477
+joint_prop_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34758  0.47283   0.19743
+      near   0.13745  0.37342   0.05798
+      near2  0.17069  0.41742   0.07464
+frozen_insample_direct_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34672  0.47227   0.19762
+      near   0.13192  0.37149   0.05800
+      near2  0.16554  0.41264   0.07469
+frozen_insample_prop_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34656  0.47294   0.19748
+      near   0.12985  0.37360   0.05794
+      near2  0.16385  0.41836   0.07453
+frozen_oof_direct_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34832  0.47466   0.19809
+      near   0.15345  0.39177   0.05833
+      near2  0.17960  0.42110   0.07550
+frozen_oof_prop_42                speed     rate  position
+arm   band
+V2    all    0.35146  0.47786   0.19820
+      near   0.19440  0.41867   0.05832
+      near2  0.19901  0.43131   0.07539
+model all    0.34840  0.47514   0.19814
+      near   0.15502  0.39307   0.05836
+      near2  0.17958  0.42545   0.07559

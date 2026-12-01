@@ -1,0 +1,24 @@
+joint_direct_17_fold0                speed     rate  position
+arm   band
+V2    all    0.40702  0.63715   0.18705
+      near   0.23021  0.56186   0.05876
+      near2  0.24699  0.56668   0.07713
+model all    0.40041  0.63168   0.18481
+      near   0.17508  0.51759   0.05828
+      near2  0.21208  0.55180   0.07528
+joint_prop_17_fold0                speed     rate  position
+arm   band
+V2    all    0.40702  0.63715   0.18705
+      near   0.23021  0.56186   0.05876
+      near2  0.24699  0.56668   0.07713
+model all    0.40057  0.63181   0.18469
+      near   0.17392  0.51298   0.05824
+      near2  0.21209  0.55425   0.07511
+frozen_insample_direct_17_fold0                speed     rate  position
+arm   band
+V2    all    0.40702  0.63715   0.18705
+      near   0.23021  0.56186   0.05876
+      near2  0.24699  0.56668   0.07713
+model all    0.40130  0.63270   0.18441
+      near   0.16128  0.52494   0.05821
+      near2  0.20759  0.55124   0.07510

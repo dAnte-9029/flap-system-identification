@@ -1,0 +1,33 @@
+{
+  "tag": "joint_direct_17_fold1",
+  "windows": 7756,
+  "parameters": 60451,
+  "head_parameters": 36240,
+  "unified_head_calls": 1,
+  "archive_max_abs": 9.5367431640625e-06,
+  "prefix_max_abs": 0.0,
+  "median_ms": 0.728861,
+  "p90_ms": 0.7591674,
+  "stamp": [
+    [
+      261180,
+      1796127980931932359
+    ],
+    [
+      12409728,
+      1796127980983933163
+    ]
+  ],
+  "seed": 17,
+  "fold": 1,
+  "days": 4,
+  "flights": 19,
+  "cpu_id": 0,
+  "cpu_threads": 1,
+  "batch": 1,
+  "warmup": 12,
+  "repeats": 80,
+  "machine": "x86_64",
+  "torch": "2.7.0+cu128",
+  "script": "50b9e598adab7f400e264bb528dd8d6536ea69eadc3b62e7b61beb02c8bcbf8e"
+}

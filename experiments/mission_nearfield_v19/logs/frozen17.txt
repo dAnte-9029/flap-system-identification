@@ -1,0 +1,24 @@
+frozen_insample_prop_17                speed     rate  position
+arm   band
+V2    all    0.35411  0.47716   0.19929
+      near   0.19428  0.41687   0.05821
+      near2  0.20334  0.43273   0.07551
+model all    0.34923  0.47238   0.19817
+      near   0.13154  0.37449   0.05790
+      near2  0.16694  0.41881   0.07445
+frozen_oof_direct_17                speed     rate  position
+arm   band
+V2    all    0.35411  0.47716   0.19929
+      near   0.19428  0.41687   0.05821
+      near2  0.20334  0.43273   0.07551
+model all    0.34992  0.47335   0.19836
+      near   0.13934  0.38759   0.05801
+      near2  0.17472  0.41770   0.07472
+frozen_oof_prop_17                speed     rate  position
+arm   band
+V2    all    0.35411  0.47716   0.19929
+      near   0.19428  0.41687   0.05821
+      near2  0.20334  0.43273   0.07551
+model all    0.34974  0.47380   0.19829
+      near   0.13799  0.38631   0.05797
+      near2  0.17228  0.42391   0.07458
