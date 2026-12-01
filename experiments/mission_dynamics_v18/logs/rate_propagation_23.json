@@ -1,0 +1,14 @@
+{
+  "parameter_count": 47905,
+  "sample_sha": "73b028b1782cdb690c5e856ad6e9d092c92e898a204f302a52df353eef409a73",
+  "clock": {
+    "delay": 5,
+    "p": 0.3547013118755462,
+    "bias": 0.9203915439159862,
+    "gain": 4.242369722713098,
+    "train_mse": 0.026353508757431428
+  },
+  "prefix_max_difference": 0.0,
+  "gpu": "GPU-3c1b267e-85c0-d179-2a14-4ae44cc6a267",
+  "updates": 8000
+}

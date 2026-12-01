@@ -1,0 +1,22 @@
+base: e5ba846ffbcdbfb32a189cea974e97bdfd07d943
+baseline: HistorySkipDenseHeadPhase
+dataset: mission_output/archive (train, dev new_mission)
+history: 26
+horizon: 50
+dt: 0.02
+normalization: D2
+loss: original weighted L2
+training:
+  sampler: mission_phase_tcn.fit.sampling_plan
+  learning_rate: mission_phase_tcn.fit.schedule
+  completion: 8000 Adam updates
+  seeds: [17, 23, 42]
+  device: physical GPU0
+aggregation: window and time MSE within flight, RMSE then equal flight/date/seed
+candidate: history-initialized 32D GRU driven by the causal V2 TCN
+matched_direct_ablation: reset same GRU to same history state at every lead
+preserved: [A, B, C, origin anchor, immediate TCN token]
+conditional_factorial:
+  state: [reset_at_each_lead, propagate]
+  horizontal_readout: [origin_displacement, elapsed_seconds_times_mean_acceleration]
+  seeds: [17, 23, 42]
