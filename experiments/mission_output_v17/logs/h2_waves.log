@@ -1,0 +1,3 @@
+near corr(measured,pred roll increment) 0.3321857948840486 corr(measured, p residual) 0.35282801527061264 corr(pred, p residual) -0.027136135660917465 roll increment RMS ratio 0.9672183917372228
+mid corr(measured,pred roll increment) 0.3478156904758599 corr(measured, p residual) 0.41793788281421507 corr(pred, p residual) -0.05597899621957857 roll increment RMS ratio 0.8614710816013148
+late corr(measured,pred roll increment) 0.3007101106442716 corr(measured, p residual) 0.4737129434692464 corr(pred, p residual) -0.06289217790490564 roll increment RMS ratio 0.7796633637337382

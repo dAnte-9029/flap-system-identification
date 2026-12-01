@@ -1,0 +1,32 @@
+base: 381ecdd906ca869423b842ed5fad8cf55b7fdabf
+baseline: HistorySkipDenseHeadPhase
+history: 26
+future: 50
+dt_seconds: 0.02
+seeds: [17, 23, 42]
+steps: 8000
+device: GPU0
+outer_probe: fixed fold model; three unseen dates fit and fourth date evaluate
+evaluation: five new development dates
+hold_decomposition:
+  donors: 2741
+  neighbors: 32
+  donor_seed: 17
+  future_reference_change_strata: training donor terciles of mean D2-scaled command change
+  reference_change_only_model: weights/hold_control_response.npz
+cross_channel:
+  per_lead: true
+  matched_ridge_effective_df: 12
+  strong_control_ridge_per_sample: 0.05
+  oracle_target_axis_excluded: p
+phase:
+  unshared_calibrator_parameters: 600
+  smooth_calibrator_parameters: 36
+  first_smooth_correction_after_ms: 200
+loss_candidate:
+  changed_axis: p
+  changed_ranges_ms: [[220,500],[520,1000]]
+  amplitude_mse_multiplier: 2
+cache:
+  native_grid_env: MISSION_V9_CACHE
+  v14_training_aux_env: MISSION_V14_TRAIN_CACHE

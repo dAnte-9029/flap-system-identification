@@ -1,4 +1,6 @@
 """Compare cross-date conditional neighbors against the same genuinely out-of-date V2."""
+import os
+
 from v16 import *
 from inputs import physical, angles, rotate
 from scipy.spatial.distance import cdist
@@ -13,11 +15,21 @@ def disjoint(r):
                 keep.append(row.Index)
                 last=row.t_us
     return np.sort(keep)
+
+
+def cache_path(variable, local):
+    path = Path(os.environ.get(variable, HERE.parent / local)).expanduser()
+    if not path.exists():
+        raise FileNotFoundError(f"Set {variable} to the cache path: {path}")
+    return path
+
+
 @torch.inference_mode()
 def innovation(m,r):
+    grid = cache_path("MISSION_V9_CACHE", "mission_cross_date/.cache")
     out=np.empty((len(r),26,3,8),'f4')
     for key,ii in r.groupby('key').indices.items():
-        with np.load(GRID_CACHE/(key+'.npz')) as f:
+        with np.load(grid/(key+'.npz')) as f:
             g={k:f[k] for k in ('q','rates','vel','ref','phase')}
         for group in np.array_split(ii,(len(ii)+11)//12):
             t=r.iloc[group].idx.to_numpy()
@@ -132,7 +144,7 @@ def analyze_day(fold,r,day,raw,extras,out,ctx,innov):
 def main():
     fit.gpu()
     b,frame=data('train')
-    cache14=HERE.parents[2]/'mission-execution-aware-v14/experiments/mission_execution_v14/cache/train.npz'
+    cache14 = cache_path("MISSION_V14_TRAIN_CACHE", "mission_execution_v14/cache/train.npz")
     aux=np.load(cache14)
     records=[];waves=[]
     for fold in range(3):

@@ -1,0 +1,3 @@
+17 8000 steps, seed-matched sample hash, scores complete
+23 8000 steps, seed-matched sample hash, scores complete
+42 8000 steps, seed-matched sample hash, scores complete
