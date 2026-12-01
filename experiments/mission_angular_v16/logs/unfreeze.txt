@@ -1,0 +1,9 @@
+control16 17
+control24 17
+limited24 17
+control16 23
+control24 23
+limited24 23
+control16 42
+control24 42
+limited24 42

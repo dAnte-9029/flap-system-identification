@@ -1,0 +1,37 @@
+base: a0bd81a62c1cbf7c00dfcbf27eb8627a654bdde7
+model: HistorySkipDenseHeadPhase
+device: GPU0
+seeds: [17,23,42]
+diagnostic_seed: 17
+steps: 8000
+dataset: ../mission_output/archive
+folds: train.csv.gz fold
+history: 26
+future: 50
+dt: 0.02
+normalization: D2
+loss: original weighted L2
+development_scope: new_mission
+outer_fit_dates: 8
+outer_held_dates: 4
+outer_folds: 3
+controls: [logged_reference_prefix, issue_time_hold]
+neighbors:
+  disjoint_origin_gap_steps: 112
+  k: [1, 4, 8]
+  donor_radius_quantiles: [0.5, 0.9]
+  extended_k: [16, 32]
+held_command_memory:
+  donors: 2741
+  donor_residual_seed: 17
+  k: 32
+  axis: p
+  first_corrected_step: 11
+  evaluation_seeds: [17, 23, 42]
+phase_variants: [native, constant, oracle, shift+45, shift-45, mask0, mask200, mask500, mask800]
+rank_candidate: 6
+unfreeze:
+  base_steps: 8000
+  head_only_steps: 8000
+  limited_steps: 8000
+  matched_control_total_steps: 24000

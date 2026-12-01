@@ -1,0 +1,1 @@
+single CPU BLAS thread, 200 warmed single-origin lookups, ms median/p95 [0.46398677 0.49020299]
