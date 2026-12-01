@@ -1,0 +1,4 @@
+Explicit flight-indicator WLS and partial correlations agree on observed data.
+Four cluster-bootstrap draws match explicit WLS refits; 2000-draw interval reproduced.
+development unique windows/axes, native amplitude identity and feature finiteness passed.
+historical_holdout unique windows/axes, native amplitude identity and feature finiteness passed.

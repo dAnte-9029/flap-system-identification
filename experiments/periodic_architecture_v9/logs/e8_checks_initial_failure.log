@@ -1,0 +1,29 @@
+PASS: paired differences cancel flight and seed offsets exactly
+Traceback (most recent call last):
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 2606, in pandas._libs.hashtable.Int64HashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 2630, in pandas._libs.hashtable.Int64HashTable.get_item
+KeyError: 0
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v9/experiments/periodic_architecture_v9/check_e8.py", line 39, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v9/experiments/periodic_architecture_v9/check_e8.py", line 33, in main
+    np.testing.assert_array_equal(np.concatenate(expired["values"]),0)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/series.py", line 1133, in __getitem__
+    return self._get_value(key)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/series.py", line 1249, in _get_value
+    loc = self.index.get_loc(label)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 0

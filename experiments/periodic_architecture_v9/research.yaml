@@ -1,0 +1,34 @@
+study: periodic-dynamics-architecture-comparison-v9
+base: 92bce44523b616f7cf7fc8dac3e36dcba4404b0c
+data: velocity_rate_multistep_v1
+development: {flights: 27, windows: 2851}
+historical_holdout: {flights: 28, windows: 3382, evidence: supplementary}
+seeds: [17, 29, 43]
+statistical_unit: flight
+bootstrap: {resamples: 2000, paired: true, flight_weight: equal, ci: percentile_95}
+model_step_s: 0.02
+native_clocks: [velocity, angular_rate]
+training: false
+E6:
+  primary: C1_N100_Transformer_minus_TCN_q
+  within_flight: true
+  scale_source: development
+  metrics: [mse_gap, relative, log_ratio]
+  difficulty_proxy: remaining_three_architectures
+E7:
+  primary: complete_beats_C1_N100
+  order_A_B: 3
+  sensitivity_order: 2
+  maximum_condition: 30
+  minimum_native_and_model_nodes_per_beat: 2k+4
+  cross_terms: all_ten
+E8:
+  models: [gru, tcn]
+  arms: [C1, C2, C3]
+  supervision_steps: [25, 50, 100]
+  new_diagnostics: 18
+  reused_diagnostics: 36
+  primary_endpoint: 100
+  own_supervision_endpoints: [25, 50, 100]
+  changes: [1s_minus_0.5s, 2s_minus_1s]
+E5: deferred

@@ -1,0 +1,27 @@
+PASS e6/q_coefficients.tex
+PASS e7/development/q_components.tex
+PASS e7/historical_holdout/q_components.tex
+PASS e8/development_q.tex
+PASS e8/historical_holdout_q.tex
+PASS vector PDF e6/q_adjusted_coefficients.pdf 1 page(s)
+PASS vector PDF e6/q_feature_correlations.pdf 1 page(s)
+PASS vector PDF e6/q_relative_performance.pdf 1 page(s)
+PASS vector PDF e7/development/component_advantages.pdf 1 page(s)
+PASS vector PDF e7/development/v_waveform.pdf 1 page(s)
+PASS vector PDF e7/development/w_waveform.pdf 1 page(s)
+PASS vector PDF e7/historical_holdout/component_advantages.pdf 1 page(s)
+PASS vector PDF e7/historical_holdout/v_waveform.pdf 1 page(s)
+PASS vector PDF e7/historical_holdout/w_waveform.pdf 1 page(s)
+PASS vector PDF e8/development_adjacent_contrasts.pdf 1 page(s)
+PASS vector PDF e8/development_growth.pdf 1 page(s)
+PASS vector PDF e8/development_history.pdf 1 page(s)
+PASS vector PDF e8/development_intervention.pdf 1 page(s)
+PASS vector PDF e8/development_propagation.pdf 1 page(s)
+PASS vector PDF e8/development_representation.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_adjacent_contrasts.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_growth.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_history.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_intervention.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_propagation.pdf 1 page(s)
+PASS vector PDF e8/historical_holdout_representation.pdf 1 page(s)
+Audited 246 result files 555562889 bytes

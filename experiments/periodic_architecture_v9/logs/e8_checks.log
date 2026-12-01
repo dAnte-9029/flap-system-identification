@@ -1,0 +1,3 @@
+PASS: paired differences cancel flight and seed offsets exactly
+development complete 54-member matched matrix, checked native gap, full history support and finite statistics
+historical_holdout complete 54-member matched matrix, checked native gap, full history support and finite statistics

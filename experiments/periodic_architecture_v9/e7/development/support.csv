@@ -1,0 +1,7 @@
+population,variant,channel,flights,windows,beat_occurrences,distinct_trace_cycles,native_points,min_order,max_order
+development,primary,v,27,2851,18287,10990,244038,3,9
+development,primary,w,27,2851,18381,11007,490005,3,11
+development,low2,v,27,2851,18287,10990,244038,3,9
+development,low2,w,27,2851,18381,11007,490005,3,11
+development,high_support,v,27,2728,15844,9393,216029,4,9
+development,high_support,w,27,2759,16971,10216,458938,4,11

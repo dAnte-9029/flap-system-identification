@@ -1,0 +1,60 @@
+development cuda:0 run 18 additional members
+development gru_C1_17_n50
+development gru_C2_17_n50
+development gru_C3_17_n50
+development tcn_C1_17_n50
+development tcn_C2_17_n50
+development tcn_C3_17_n50
+development gru_C1_29_n50
+development gru_C2_29_n50
+development gru_C3_29_n50
+development tcn_C1_29_n50
+development tcn_C2_29_n50
+development tcn_C3_29_n50
+development gru_C1_43_n50
+development gru_C2_43_n50
+development gru_C3_43_n50
+development tcn_C1_43_n50
+development tcn_C2_43_n50
+development tcn_C3_43_n50
+PASS development run
+development cuda:0 native_run 18 additional members
+gru_C1_17_n50
+gru_C2_17_n50
+gru_C3_17_n50
+tcn_C1_17_n50
+tcn_C2_17_n50
+tcn_C3_17_n50
+gru_C1_29_n50
+gru_C2_29_n50
+gru_C3_29_n50
+tcn_C1_29_n50
+tcn_C2_29_n50
+tcn_C3_29_n50
+gru_C1_43_n50
+gru_C2_43_n50
+gru_C3_43_n50
+tcn_C1_43_n50
+tcn_C2_43_n50
+tcn_C3_43_n50
+PASS development native_run
+development cuda:0 full_history 18 additional members
+gru_C1_17_n50
+gru_C2_17_n50
+gru_C3_17_n50
+tcn_C1_17_n50
+tcn_C2_17_n50
+tcn_C3_17_n50
+gru_C1_29_n50
+gru_C2_29_n50
+gru_C3_29_n50
+tcn_C1_29_n50
+tcn_C2_29_n50
+tcn_C3_29_n50
+gru_C1_43_n50
+gru_C2_43_n50
+gru_C3_43_n50
+tcn_C1_43_n50
+tcn_C2_43_n50
+tcn_C3_43_n50
+PASS development full_history

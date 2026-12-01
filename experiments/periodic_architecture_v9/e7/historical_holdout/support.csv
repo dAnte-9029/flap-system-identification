@@ -1,0 +1,7 @@
+population,variant,channel,flights,windows,beat_occurrences,distinct_trace_cycles,native_points,min_order,max_order
+historical_holdout,primary,v,28,3382,21850,11791,288991,3,10
+historical_holdout,primary,w,28,3382,21971,11808,580425,3,12
+historical_holdout,low2,v,28,3382,21850,11791,288991,3,10
+historical_holdout,low2,w,28,3382,21971,11808,580425,3,12
+historical_holdout,high_support,v,28,3122,17185,9077,236043,4,10
+historical_holdout,high_support,w,28,3213,18865,10256,511348,4,12

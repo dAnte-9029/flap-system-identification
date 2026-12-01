@@ -1,0 +1,13 @@
+PASS e6/q_coefficients.tex
+PASS e7/development/q_components.tex
+PASS e7/historical_holdout/q_components.tex
+PASS e8/development_q.tex
+PASS e8/historical_holdout_q.tex
+PASS vector PDF e6/q_adjusted_coefficients.pdf 1 page(s)
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v9/experiments/periodic_architecture_v9/release.py", line 55, in <module>
+    inventory()
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v9/experiments/periodic_architecture_v9/release.py", line 47, in inventory
+    assert not images, f"Embedded raster in {p}"
+           ^^^^^^^^^^
+AssertionError: Embedded raster in /home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v9/experiments/periodic_architecture_v9/e6/q_feature_correlations.pdf
