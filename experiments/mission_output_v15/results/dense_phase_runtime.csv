@@ -1,0 +1,4 @@
+model,seed,parameters,median_ms,p90_ms
+HistorySkipDenseHeadPhase,17,30721,0.6512815000000001,0.6844522
+HistorySkipDenseHeadPhase,23,30721,0.6626620000000001,0.6873347000000001
+HistorySkipDenseHeadPhase,42,30721,0.6573905,0.6785926999999999

@@ -1,0 +1,37 @@
+base: dba56ec456e22f4cfa71713d3627229e60458e31
+branch: research/mission-output-residual-v15
+baseline: HistorySkip V1
+data:
+  archive: ../mission_output/archive
+  strict_train_folds: ../mission_history_v13/weights/full_17_fold{0,1,2}.pt
+  development: new_mission
+  historical_comparison: G0
+  sealed_test_access: false
+  history_points: 26
+  future_points: 50
+  cadence_ms: 20
+  angular_fixed_leads_ms: [20, 100, 200]
+  innovation_history_points: 26
+  matched_raw_history_points: 61
+probes:
+  validation: one of four unseen dates within each frozen fold
+  seed: 17
+  ridge_lambda_per_sample: 0.05
+  nonlinear_width: 48
+  nonlinear_steps: 600
+  nonlinear_batch: 128
+  nonlinear_optimizer: AdamW
+  nonlinear_lr: 0.001
+  nonlinear_weight_decay: 0.01
+  short_angular_steps: 10
+training:
+  device: physical GPU0
+  seeds: [17, 23, 42]
+  steps: 8000
+  normalization: D2
+  loss: original weighted L2
+  schedule: ../mission_phase_tcn/fit.py
+  sampler: ../mission_expanded/train.py
+  phase: P2 single fundamental
+  dense_leads: 10
+  dense_control_taps: [0, 10, 20, 24, 25]
