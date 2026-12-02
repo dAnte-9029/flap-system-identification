@@ -1,0 +1,13 @@
+arm,train_roster,train_windows,train_dates,effective_history_points,future_points,dt_ms,observations,reference,phase,outputs,scale,loss,parameters,steps,optimizer,lr_schedule,seeds
+hold,,0,0,1,50,20,motion,none,none,roll pitch vx vy vD p q r,physical,,0,0,,,deterministic
+linear,,0,0,6,50,20,motion,none,none,roll pitch vx vy vD p q r,physical,,0,0,,,deterministic
+MLP,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,none,roll pitch vx vy vD p q r,D2,weighted L2,38792,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+GRUcontext,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,none,roll pitch vx vy vD p q r,D2,weighted L2,8408,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+LSTM,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,none,roll pitch vx vy vD p q r,D2,weighted L2,9512,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+Base,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,none,roll pitch vx vy vD p q r,D2,weighted L2,23896,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+Transformer,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,none,roll pitch vx vy vD p q r,D2,weighted L2,19736,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+TransformerD2,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,F1+F2,roll pitch vx vy vD p q r,D2,weighted L2,19864,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+C,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,F1,roll pitch vx vy vD p q r,D2,weighted L2,23896,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+M5,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,F1+F2,roll pitch vx vy vD p q r,D2,weighted L2,2256,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+wide,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,F1,roll pitch vx vy vD p q r,D2,weighted L2,61171,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42
+Full,mission_output/archive/train.csv.gz,32086,12,26,50,20,"motion,relative heading,reference history",logged prefix,F1,roll pitch vx vy vD p q r,D2,weighted L2,60451,8000,Adam,mission_phase_tcn/fit.schedule,17/23/42

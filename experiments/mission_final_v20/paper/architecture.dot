@@ -1,0 +1,17 @@
+digraph V20 {
+ graph [rankdir=LR, bgcolor=white, nodesep=.25, ranksep=.4];
+ node [shape=box,style="rounded,filled",fillcolor="#edf2f5",color="#496478",fontname="Helvetica",fontsize=10];
+ edge [color="#526675",arrowsize=.65];
+ history [label="26 observed samples\nmotion, heading, controls"];
+ plan [label="Reference prefix\nand origin phase"];
+ clock [label="C  •  Fundamental phase\nfixed frequency predictor"];
+ tcn [label="History encoder + causal TCN\n5 dilated blocks, 50 steps"];
+ skip [label="A  •  Four historical taps\nlead-dependent velocity skip"];
+ base [label="Eight-axis base forecast"];
+ head [label="B′  •  Direct near-field head\nhistory-conditioned GRU update\n10 lead-specific readouts"];
+ tail [label="Terminal correction taper\n220–280 ms, zero at 300 ms"];
+ output [label="50 × 8 physical forecast", fillcolor="#d6eadf"];
+ history -> tcn; history -> skip; plan -> clock; clock -> tcn; plan -> tcn;
+ tcn -> base; skip -> base; history -> head; tcn -> head; base -> head; clock -> head; plan -> head;
+ base -> output; head -> output; head -> tail; tail -> output;
+}

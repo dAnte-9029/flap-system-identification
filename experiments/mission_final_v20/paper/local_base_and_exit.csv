@@ -1,0 +1,545 @@
+model,ms,axis,value
+measured,20,roll,-0.14919503
+measured,40,roll,-0.1436619
+measured,60,roll,-0.13939215
+measured,80,roll,-0.13562304
+measured,100,roll,-0.13129604
+measured,120,roll,-0.13129604
+measured,140,roll,-0.137559
+measured,160,roll,-0.14585254
+measured,180,roll,-0.15299796
+measured,200,roll,-0.16144176
+measured,220,roll,-0.1655459
+measured,240,roll,-0.16518186
+measured,260,roll,-0.16215093
+measured,280,roll,-0.16580886
+measured,300,roll,-0.16910037
+measured,320,roll,-0.1738806
+measured,340,roll,-0.18182063
+base path,20,roll,-0.10599834
+base path,40,roll,-0.10650213
+base path,60,roll,-0.09967645
+base path,80,roll,-0.10180366
+base path,100,roll,-0.13374227
+base path,120,roll,-0.1356329
+base path,140,roll,-0.13109583
+base path,160,roll,-0.13299826
+base path,180,roll,-0.1355394
+base path,200,roll,-0.13566248
+base path,220,roll,-0.1324755
+base path,240,roll,-0.13669552
+base path,260,roll,-0.13763581
+base path,280,roll,-0.14098895
+base path,300,roll,-0.1417289
+base path,320,roll,-0.13571325
+base path,340,roll,-0.12815835
+hard exit,20,roll,-0.14278308
+hard exit,40,roll,-0.13841061
+hard exit,60,roll,-0.13162328
+hard exit,80,roll,-0.12356424
+hard exit,100,roll,-0.115558214
+hard exit,120,roll,-0.11294253
+hard exit,140,roll,-0.112118155
+hard exit,160,roll,-0.11617961
+hard exit,180,roll,-0.12081235
+hard exit,200,roll,-0.12161039
+hard exit,220,roll,-0.1324755
+hard exit,240,roll,-0.13669552
+hard exit,260,roll,-0.13763581
+hard exit,280,roll,-0.14098895
+hard exit,300,roll,-0.1417289
+hard exit,320,roll,-0.13571325
+hard exit,340,roll,-0.12815835
+smooth exit,20,roll,-0.1427831
+smooth exit,40,roll,-0.13841061
+smooth exit,60,roll,-0.13162324
+smooth exit,80,roll,-0.123564206
+smooth exit,100,roll,-0.115558125
+smooth exit,120,roll,-0.11294242
+smooth exit,140,roll,-0.11211805
+smooth exit,160,roll,-0.11617957
+smooth exit,180,roll,-0.12081224
+smooth exit,200,roll,-0.12161031
+smooth exit,220,roll,-0.11988476
+smooth exit,240,roll,-0.12758978
+smooth exit,260,roll,-0.1326894
+smooth exit,280,roll,-0.13952745
+smooth exit,300,roll,-0.14172883
+smooth exit,320,roll,-0.1357132
+smooth exit,340,roll,-0.12815829
+measured,20,pitch,0.22557938
+measured,40,pitch,0.22290428
+measured,60,pitch,0.22942798
+measured,80,pitch,0.23327623
+measured,100,pitch,0.2259227
+measured,120,pitch,0.2259227
+measured,140,pitch,0.2320174
+measured,160,pitch,0.24576941
+measured,180,pitch,0.25813156
+measured,200,pitch,0.2655042
+measured,220,pitch,0.26333556
+measured,240,pitch,0.25245082
+measured,260,pitch,0.24010137
+measured,280,pitch,0.2293143
+measured,300,pitch,0.22317651
+measured,320,pitch,0.22334288
+measured,340,pitch,0.2302855
+base path,20,pitch,0.24633785
+base path,40,pitch,0.24014981
+base path,60,pitch,0.22879061
+base path,80,pitch,0.22962153
+base path,100,pitch,0.227711
+base path,120,pitch,0.23871042
+base path,140,pitch,0.2393043
+base path,160,pitch,0.25349513
+base path,180,pitch,0.27167568
+base path,200,pitch,0.26521048
+base path,220,pitch,0.25572422
+base path,240,pitch,0.24396785
+base path,260,pitch,0.23663683
+base path,280,pitch,0.23327224
+base path,300,pitch,0.23892102
+base path,320,pitch,0.24570803
+base path,340,pitch,0.24967672
+hard exit,20,pitch,0.22480868
+hard exit,40,pitch,0.22420482
+hard exit,60,pitch,0.23057917
+hard exit,80,pitch,0.24059474
+hard exit,100,pitch,0.2398878
+hard exit,120,pitch,0.23435333
+hard exit,140,pitch,0.2373568
+hard exit,160,pitch,0.24611948
+hard exit,180,pitch,0.26094288
+hard exit,200,pitch,0.2638776
+hard exit,220,pitch,0.25572422
+hard exit,240,pitch,0.24396785
+hard exit,260,pitch,0.23663683
+hard exit,280,pitch,0.23327224
+hard exit,300,pitch,0.23892102
+hard exit,320,pitch,0.24570803
+hard exit,340,pitch,0.24967672
+smooth exit,20,pitch,0.22480863
+smooth exit,40,pitch,0.2242048
+smooth exit,60,pitch,0.23057912
+smooth exit,80,pitch,0.2405947
+smooth exit,100,pitch,0.23988774
+smooth exit,120,pitch,0.23435336
+smooth exit,140,pitch,0.2373568
+smooth exit,160,pitch,0.24611942
+smooth exit,180,pitch,0.26094282
+smooth exit,200,pitch,0.26387754
+smooth exit,220,pitch,0.25452983
+smooth exit,240,pitch,0.24310404
+smooth exit,260,pitch,0.23616755
+smooth exit,280,pitch,0.23313352
+smooth exit,300,pitch,0.23892091
+smooth exit,320,pitch,0.24570799
+smooth exit,340,pitch,0.24967666
+measured,20,v_frame_x,6.983548
+measured,40,v_frame_x,6.924754
+measured,60,v_frame_x,6.844056
+measured,80,v_frame_x,6.8344626
+measured,100,v_frame_x,6.91038
+measured,120,v_frame_x,6.91038
+measured,140,v_frame_x,7.045483
+measured,160,v_frame_x,7.0687904
+measured,180,v_frame_x,7.029213
+measured,200,v_frame_x,7.0092907
+measured,220,v_frame_x,6.9775643
+measured,240,v_frame_x,6.9861073
+measured,260,v_frame_x,7.004749
+measured,280,v_frame_x,6.9894156
+measured,300,v_frame_x,6.960246
+measured,320,v_frame_x,6.8964257
+measured,340,v_frame_x,6.8112297
+base path,20,v_frame_x,6.963337
+base path,40,v_frame_x,6.8873014
+base path,60,v_frame_x,7.031831
+base path,80,v_frame_x,7.011828
+base path,100,v_frame_x,7.106163
+base path,120,v_frame_x,7.1498404
+base path,140,v_frame_x,7.1285863
+base path,160,v_frame_x,7.0579605
+base path,180,v_frame_x,7.0285034
+base path,200,v_frame_x,7.042049
+base path,220,v_frame_x,7.027443
+base path,240,v_frame_x,7.041172
+base path,260,v_frame_x,7.0565014
+base path,280,v_frame_x,7.061843
+base path,300,v_frame_x,6.998682
+base path,320,v_frame_x,6.9245563
+base path,340,v_frame_x,6.808544
+hard exit,20,v_frame_x,6.926365
+hard exit,40,v_frame_x,6.877359
+hard exit,60,v_frame_x,6.816726
+hard exit,80,v_frame_x,6.7846003
+hard exit,100,v_frame_x,6.8591638
+hard exit,120,v_frame_x,6.951505
+hard exit,140,v_frame_x,7.0326653
+hard exit,160,v_frame_x,7.0368147
+hard exit,180,v_frame_x,7.0520744
+hard exit,200,v_frame_x,7.000319
+hard exit,220,v_frame_x,7.027443
+hard exit,240,v_frame_x,7.041172
+hard exit,260,v_frame_x,7.0565014
+hard exit,280,v_frame_x,7.061843
+hard exit,300,v_frame_x,6.998682
+hard exit,320,v_frame_x,6.9245563
+hard exit,340,v_frame_x,6.808544
+smooth exit,20,v_frame_x,6.9263654
+smooth exit,40,v_frame_x,6.8773584
+smooth exit,60,v_frame_x,6.816726
+smooth exit,80,v_frame_x,6.7846003
+smooth exit,100,v_frame_x,6.8591638
+smooth exit,120,v_frame_x,6.9515047
+smooth exit,140,v_frame_x,7.0326657
+smooth exit,160,v_frame_x,7.036815
+smooth exit,180,v_frame_x,7.052075
+smooth exit,200,v_frame_x,7.0003204
+smooth exit,220,v_frame_x,6.990054
+smooth exit,240,v_frame_x,7.014132
+smooth exit,260,v_frame_x,7.041813
+smooth exit,280,v_frame_x,7.0575037
+smooth exit,300,v_frame_x,6.9986825
+smooth exit,320,v_frame_x,6.9245567
+smooth exit,340,v_frame_x,6.8085446
+measured,20,v_frame_y,0.36632124
+measured,40,v_frame_y,0.33312702
+measured,60,v_frame_y,0.28700015
+measured,80,v_frame_y,0.22151943
+measured,100,v_frame_y,0.1375945
+measured,120,v_frame_y,0.1375945
+measured,140,v_frame_y,0.07024479
+measured,160,v_frame_y,0.053010356
+measured,180,v_frame_y,0.026282651
+measured,200,v_frame_y,0.017869772
+measured,220,v_frame_y,0.006868664
+measured,240,v_frame_y,0.0043016137
+measured,260,v_frame_y,0.012768368
+measured,280,v_frame_y,0.013434152
+measured,300,v_frame_y,-0.02195394
+measured,320,v_frame_y,-0.058606252
+measured,340,v_frame_y,-0.12065116
+base path,20,v_frame_y,0.41170788
+base path,40,v_frame_y,0.34984505
+base path,60,v_frame_y,0.4495621
+base path,80,v_frame_y,0.43827254
+base path,100,v_frame_y,0.32908753
+base path,120,v_frame_y,0.2922802
+base path,140,v_frame_y,0.23535089
+base path,160,v_frame_y,0.15718167
+base path,180,v_frame_y,0.01968725
+base path,200,v_frame_y,0.06289798
+base path,220,v_frame_y,0.09100123
+base path,240,v_frame_y,0.11924714
+base path,260,v_frame_y,0.121019244
+base path,280,v_frame_y,0.10440019
+base path,300,v_frame_y,0.073362604
+base path,320,v_frame_y,0.029307976
+base path,340,v_frame_y,-0.12535067
+hard exit,20,v_frame_y,0.37167138
+hard exit,40,v_frame_y,0.36641225
+hard exit,60,v_frame_y,0.35014728
+hard exit,80,v_frame_y,0.3044544
+hard exit,100,v_frame_y,0.2517759
+hard exit,120,v_frame_y,0.21787849
+hard exit,140,v_frame_y,0.17659664
+hard exit,160,v_frame_y,0.14177418
+hard exit,180,v_frame_y,0.08967431
+hard exit,200,v_frame_y,0.09647669
+hard exit,220,v_frame_y,0.09100123
+hard exit,240,v_frame_y,0.11924714
+hard exit,260,v_frame_y,0.121019244
+hard exit,280,v_frame_y,0.10440019
+hard exit,300,v_frame_y,0.073362604
+hard exit,320,v_frame_y,0.029307976
+hard exit,340,v_frame_y,-0.12535067
+smooth exit,20,v_frame_y,0.37167233
+smooth exit,40,v_frame_y,0.3664134
+smooth exit,60,v_frame_y,0.3501479
+smooth exit,80,v_frame_y,0.304455
+smooth exit,100,v_frame_y,0.25177673
+smooth exit,120,v_frame_y,0.21787924
+smooth exit,140,v_frame_y,0.17659795
+smooth exit,160,v_frame_y,0.14177546
+smooth exit,180,v_frame_y,0.089674905
+smooth exit,200,v_frame_y,0.09647712
+smooth exit,220,v_frame_y,0.12108907
+smooth exit,240,v_frame_y,0.14100742
+smooth exit,260,v_frame_y,0.13283989
+smooth exit,280,v_frame_y,0.10789259
+smooth exit,300,v_frame_y,0.073363245
+smooth exit,320,v_frame_y,0.02931033
+smooth exit,340,v_frame_y,-0.1253496
+measured,20,vD,0.52356637
+measured,40,vD,0.5100753
+measured,60,vD,0.36741176
+measured,80,vD,0.16243812
+measured,100,vD,-0.25901383
+measured,120,vD,-0.25901383
+measured,140,vD,-0.4962527
+measured,160,vD,-0.5328144
+measured,180,vD,-0.48709986
+measured,200,vD,-0.3277349
+measured,220,vD,-0.080308616
+measured,240,vD,0.20794508
+measured,260,vD,0.37898245
+measured,280,vD,0.48531985
+measured,300,vD,0.5323594
+measured,320,vD,0.5108503
+measured,340,vD,0.37600937
+base path,20,vD,0.4586157
+base path,40,vD,0.49299634
+base path,60,vD,0.39084098
+base path,80,vD,0.27479148
+base path,100,vD,-0.057088435
+base path,120,vD,-0.29501328
+base path,140,vD,-0.2750885
+base path,160,vD,-0.38801032
+base path,180,vD,-0.49231085
+base path,200,vD,-0.18765494
+base path,220,vD,0.062218696
+base path,240,vD,0.3067806
+base path,260,vD,0.45256156
+base path,280,vD,0.5099993
+base path,300,vD,0.54967785
+base path,320,vD,0.52650744
+base path,340,vD,0.2832653
+hard exit,20,vD,0.5174745
+hard exit,40,vD,0.52891475
+hard exit,60,vD,0.42916787
+hard exit,80,vD,0.1710805
+hard exit,100,vD,-0.122260675
+hard exit,120,vD,-0.39161375
+hard exit,140,vD,-0.4908656
+hard exit,160,vD,-0.54360193
+hard exit,180,vD,-0.50235903
+hard exit,200,vD,-0.20845576
+hard exit,220,vD,0.062218696
+hard exit,240,vD,0.3067806
+hard exit,260,vD,0.45256156
+hard exit,280,vD,0.5099993
+hard exit,300,vD,0.54967785
+hard exit,320,vD,0.52650744
+hard exit,340,vD,0.2832653
+smooth exit,20,vD,0.5174748
+smooth exit,40,vD,0.5289152
+smooth exit,60,vD,0.42916852
+smooth exit,80,vD,0.17108083
+smooth exit,100,vD,-0.12225996
+smooth exit,120,vD,-0.39161232
+smooth exit,140,vD,-0.49086457
+smooth exit,160,vD,-0.54360175
+smooth exit,180,vD,-0.5023582
+smooth exit,200,vD,-0.20845497
+smooth exit,220,vD,0.043582827
+smooth exit,240,vD,0.29330313
+smooth exit,260,vD,0.4452412
+smooth exit,280,vD,0.507837
+smooth exit,300,vD,0.549679
+smooth exit,320,vD,0.5265084
+smooth exit,340,vD,0.2832657
+measured,20,p,0.34902564
+measured,40,p,0.32477182
+measured,60,p,0.23244292
+measured,80,p,0.19569395
+measured,100,p,0.11447724
+measured,120,p,-0.20322818
+measured,140,p,-0.31827924
+measured,160,p,-0.20603539
+measured,180,p,-0.48186573
+measured,200,p,-0.14740945
+measured,220,p,-0.108264916
+measured,240,p,0.3068672
+measured,260,p,-0.23630795
+measured,280,p,-0.03946062
+measured,300,p,-0.21831167
+measured,320,p,-0.35385388
+measured,340,p,-0.3076003
+base path,20,p,-0.054556876
+base path,40,p,0.016483903
+base path,60,p,0.106440455
+base path,80,p,0.13305148
+base path,100,p,0.11472027
+base path,120,p,0.06696029
+base path,140,p,-0.027539853
+base path,160,p,-0.11115681
+base path,180,p,0.02904889
+base path,200,p,0.04149893
+base path,220,p,-0.08123741
+base path,240,p,-0.046864085
+base path,260,p,0.05993888
+base path,280,p,0.14112104
+base path,300,p,0.19532493
+base path,320,p,0.19721656
+base path,340,p,0.10937214
+hard exit,20,p,0.3219687
+hard exit,40,p,0.31608054
+hard exit,60,p,0.39157322
+hard exit,80,p,0.43332395
+hard exit,100,p,0.32938394
+hard exit,120,p,0.12650597
+hard exit,140,p,-0.066611506
+hard exit,160,p,-0.13458179
+hard exit,180,p,-0.07899741
+hard exit,200,p,-0.07850496
+hard exit,220,p,-0.08123741
+hard exit,240,p,-0.046864085
+hard exit,260,p,0.05993888
+hard exit,280,p,0.14112104
+hard exit,300,p,0.19532493
+hard exit,320,p,0.19721656
+hard exit,340,p,0.10937214
+smooth exit,20,p,0.32196873
+smooth exit,40,p,0.31608063
+smooth exit,60,p,0.39157322
+smooth exit,80,p,0.43332377
+smooth exit,100,p,0.32938412
+smooth exit,120,p,0.12650615
+smooth exit,140,p,-0.06661109
+smooth exit,160,p,-0.13458385
+smooth exit,180,p,-0.07899773
+smooth exit,200,p,-0.07850583
+smooth exit,220,p,-0.18876173
+smooth exit,240,p,-0.12462725
+smooth exit,260,p,0.017697323
+smooth exit,280,p,0.12864016
+smooth exit,300,p,0.19532482
+smooth exit,320,p,0.19721553
+smooth exit,340,p,0.1093715
+measured,20,q,-0.19467689
+measured,40,q,0.24904306
+measured,60,q,0.37587056
+measured,80,q,-0.17188503
+measured,100,q,-0.11660232
+measured,120,q,0.21708268
+measured,140,q,0.72893727
+measured,160,q,0.7289819
+measured,180,q,0.5195399
+measured,200,q,0.070804454
+measured,220,q,-0.45524865
+measured,240,q,-0.6124354
+measured,260,q,-0.5701266
+measured,280,q,-0.3550862
+measured,300,q,-0.016633369
+measured,320,q,0.32215
+measured,340,q,0.28736368
+base path,20,q,-0.22774287
+base path,40,q,-0.15043381
+base path,60,q,-0.11091259
+base path,80,q,-0.16730206
+base path,100,q,-0.15253508
+base path,120,q,-0.050916817
+base path,140,q,0.18074861
+base path,160,q,0.39317694
+base path,180,q,0.34751886
+base path,200,q,-0.10275671
+base path,220,q,-0.37990338
+base path,240,q,-0.5298573
+base path,260,q,-0.3630508
+base path,280,q,-0.08078545
+base path,300,q,0.19952631
+base path,320,q,0.5355903
+base path,340,q,0.38142794
+hard exit,20,q,-0.1739957
+hard exit,40,q,0.2524429
+hard exit,60,q,0.42745176
+hard exit,80,q,0.042961344
+hard exit,100,q,-0.26256612
+hard exit,120,q,-0.005588725
+hard exit,140,q,0.45348594
+hard exit,160,q,0.6144804
+hard exit,180,q,0.48887634
+hard exit,200,q,-0.006929744
+hard exit,220,q,-0.37990338
+hard exit,240,q,-0.5298573
+hard exit,260,q,-0.3630508
+hard exit,280,q,-0.08078545
+hard exit,300,q,0.19952631
+hard exit,320,q,0.5355903
+hard exit,340,q,0.38142794
+smooth exit,20,q,-0.17399581
+smooth exit,40,q,0.2524432
+smooth exit,60,q,0.427454
+smooth exit,80,q,0.042962033
+smooth exit,100,q,-0.26256514
+smooth exit,120,q,-0.0055874363
+smooth exit,140,q,0.45348525
+smooth exit,160,q,0.6144805
+smooth exit,180,q,0.4888773
+smooth exit,200,q,-0.0069288723
+smooth exit,220,q,-0.2940423
+smooth exit,240,q,-0.46776137
+smooth exit,260,q,-0.32932016
+smooth exit,280,q,-0.070819914
+smooth exit,300,q,0.19952595
+smooth exit,320,q,0.53559005
+smooth exit,340,q,0.38142747
+measured,20,r,-0.31798416
+measured,40,r,-0.31590328
+measured,60,r,-0.2540091
+measured,80,r,-0.23763874
+measured,100,r,-0.2719337
+measured,120,r,-0.35754183
+measured,140,r,-0.38143906
+measured,160,r,-0.32366458
+measured,180,r,-0.34112117
+measured,200,r,-0.379635
+measured,220,r,-0.26515356
+measured,240,r,-0.27606642
+measured,260,r,-0.18864477
+measured,280,r,-0.090313494
+measured,300,r,-0.062424704
+measured,320,r,-0.05630137
+measured,340,r,-0.019693434
+base path,20,r,-0.2632281
+base path,40,r,-0.2584967
+base path,60,r,-0.22076422
+base path,80,r,-0.2211259
+base path,100,r,-0.10664737
+base path,120,r,-0.1442335
+base path,140,r,-0.16562307
+base path,160,r,-0.18639562
+base path,180,r,-0.14475271
+base path,200,r,-0.14126483
+base path,220,r,-0.1375679
+base path,240,r,-0.11811378
+base path,260,r,-0.06446956
+base path,280,r,-0.05666711
+base path,300,r,-0.060790244
+base path,320,r,-0.06538624
+base path,340,r,-0.0013466305
+hard exit,20,r,-0.24977496
+hard exit,40,r,-0.22359258
+hard exit,60,r,-0.19100161
+hard exit,80,r,-0.1804189
+hard exit,100,r,-0.23192751
+hard exit,120,r,-0.29755506
+hard exit,140,r,-0.32863578
+hard exit,160,r,-0.34401494
+hard exit,180,r,-0.32679823
+hard exit,200,r,-0.27396873
+hard exit,220,r,-0.1375679
+hard exit,240,r,-0.11811378
+hard exit,260,r,-0.06446956
+hard exit,280,r,-0.05666711
+hard exit,300,r,-0.060790244
+hard exit,320,r,-0.06538624
+hard exit,340,r,-0.0013466305
+smooth exit,20,r,-0.24977481
+smooth exit,40,r,-0.22359239
+smooth exit,60,r,-0.19100134
+smooth exit,80,r,-0.18041897
+smooth exit,100,r,-0.23192732
+smooth exit,120,r,-0.297555
+smooth exit,140,r,-0.32863632
+smooth exit,160,r,-0.34401506
+smooth exit,180,r,-0.32679814
+smooth exit,200,r,-0.27396882
+smooth exit,220,r,-0.2564707
+smooth exit,240,r,-0.20410596
+smooth exit,260,r,-0.11118128
+smooth exit,280,r,-0.07046837
+smooth exit,300,r,-0.06079016
+smooth exit,320,r,-0.065386176
+smooth exit,340,r,-0.0013465276
