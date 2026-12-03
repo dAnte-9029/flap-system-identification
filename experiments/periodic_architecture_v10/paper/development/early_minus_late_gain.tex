@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Development, early minus late gain in normalized score at fixed 2 s. Paired flight 95\% intervals.}
+\begin{tabular}{lrrrrr}
+\hline
+Model & Path & Reference & From (s) & To (s) & Estimate [95\% CI] \\
+\hline
+GRU & C1\_avg & C1\_avg & 0.5 & 2 & +0.0842 [+0.0704, +0.1001] \\
+GRU & C1\_raw & C1\_raw & 0.5 & 2 & +0.0830 [+0.0687, +0.0984] \\
+GRU & C2 & C2 & 0.5 & 2 & +0.1337 [+0.1259, +0.1424] \\
+GRU & C3 & C3 & 0.5 & 2 & +0.1734 [+0.1660, +0.1824] \\
+LSTM & C1\_avg & C1\_avg & 0.5 & 2 & +0.1232 [+0.1089, +0.1383] \\
+LSTM & C1\_raw & C1\_raw & 0.5 & 2 & +0.1032 [+0.0889, +0.1176] \\
+LSTM & C2 & C2 & 0.5 & 2 & +0.1478 [+0.1363, +0.1627] \\
+LSTM & C3 & C3 & 0.5 & 2 & +0.1765 [+0.1581, +0.1986] \\
+MLP & C1\_avg & C1\_avg & 0.5 & 2 & +0.0660 [+0.0580, +0.0741] \\
+MLP & C1\_raw & C1\_raw & 0.5 & 2 & +0.0811 [+0.0734, +0.0879] \\
+MLP & C2 & C2 & 0.5 & 2 & +0.1152 [+0.1063, +0.1254] \\
+MLP & C3 & C3 & 0.5 & 2 & +0.1694 [+0.1579, +0.1839] \\
+TCN & C1\_avg & C1\_avg & 0.5 & 2 & +0.1696 [+0.1552, +0.1874] \\
+TCN & C1\_raw & C1\_raw & 0.5 & 2 & +0.1664 [+0.1530, +0.1815] \\
+TCN & C2 & C2 & 0.5 & 2 & +0.4700 [+0.4405, +0.5087] \\
+TCN & C3 & C3 & 0.5 & 2 & +0.3260 [+0.3038, +0.3526] \\
+TRANSFORMER & C1\_avg & C1\_avg & 0.5 & 2 & -0.2123 [-0.2882, -0.1416] \\
+TRANSFORMER & C1\_raw & C1\_raw & 0.5 & 2 & +0.0176 [-0.0120, +0.0484] \\
+TRANSFORMER & C2 & C2 & 0.5 & 2 & -0.0343 [-0.0736, +0.0061] \\
+TRANSFORMER & C3 & C3 & 0.5 & 2 & +0.1586 [+0.1187, +0.2032] \\
+\hline
+\end{tabular}
+\end{table}

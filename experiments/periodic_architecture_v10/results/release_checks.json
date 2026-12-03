@@ -1,0 +1,29 @@
+{
+  "models": 135,
+  "new": 27,
+  "populations": {
+    "development": {
+      "flights": 27,
+      "windows": 2851,
+      "rows": 108216,
+      "raw_to_avg_identity": 8.646416915780719e-13,
+      "predictions": 27,
+      "performance_rows": 17280,
+      "paired_statistics_rows": 53280,
+      "vector_figures": 6,
+      "historical_agreement": "1728 historical rows, six fields, maximum absolute difference 0"
+    },
+    "historical_holdout": {
+      "flights": 28,
+      "windows": 3382,
+      "rows": 112224,
+      "raw_to_avg_identity": 8.908429549592256e-13,
+      "predictions": 27,
+      "performance_rows": 17280,
+      "paired_statistics_rows": 53280,
+      "vector_figures": 6,
+      "historical_agreement": "1728 historical rows, six fields, maximum absolute difference 0"
+    }
+  },
+  "compiled_pages": 38
+}

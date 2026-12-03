@@ -1,0 +1,25 @@
+phase: X
+base: 434378d2818db258b390bce27b413836ec50291d
+dataset: velocity_rate_multistep_v1
+training:
+  models: [mlp, lstm, transformer]
+  configurations: [C1, C2, C3]
+  seeds: [17, 29, 43]
+  history_nodes: 21
+  training_steps: 50
+  prediction_step_s: 0.02
+  optimizer: AdamW
+  weight_decay: 0.0001
+  batch: 256
+  common_epochs: 144
+  common_updates: 5904
+  lr_by_epoch_end: {48: 0.001, 80: 0.0003, 112: 0.0001, 144: 0.00003}
+  extension: inherit Phase VII joint 16-epoch checks with 0.00001 learning rate
+  selection: minimum flight-equal native own-horizon normalized validation MSE within 144 epochs
+evaluation:
+  training_steps: [25, 50, 100]
+  prediction_horizons_s: [0.2, 0.5, 1, 2]
+  paths: [C1_raw, C1_avg, C2, C3]
+  bootstrap: {unit: flight, paired: true, replicates: 2000, seed: 17}
+  primary: development
+  supplementary: historical_holdout_28_previously_admitted_flights

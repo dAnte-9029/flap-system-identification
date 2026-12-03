@@ -1,0 +1,16 @@
+{
+  "model": "transformer",
+  "arm": "C1",
+  "seed": 29,
+  "gpu": 1,
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "uuid": "8779821a-e3ac-305e-698b-553198b51b1f",
+  "base": "434378d2818db258b390bce27b413836ec50291d",
+  "parameters": 34222,
+  "batch": 256,
+  "updates_per_epoch": 41,
+  "rollout_steps": 50,
+  "selection_horizon_s": 1.0,
+  "selection": "minimum flight-equal native own-horizon normalized MSE",
+  "dataset": "velocity_rate_multistep_v1"
+}

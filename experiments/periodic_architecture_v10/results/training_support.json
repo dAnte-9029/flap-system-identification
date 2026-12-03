@@ -1,0 +1,10 @@
+{
+  "train": {
+    "windows": 10383,
+    "flights": 93
+  },
+  "validation": {
+    "windows": 2851,
+    "flights": 27
+  }
+}
