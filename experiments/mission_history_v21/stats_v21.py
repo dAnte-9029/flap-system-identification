@@ -45,7 +45,6 @@ def bootstrap(index):
 def summarize():
     from analyze_v21 import V20
     scores=[pd.read_parquet(p) for p in sorted((OUT/'scores').glob('*.parquet'))]
-    scores.append(pd.read_parquet(V20/'scores/dev_AB.parquet').assign(arm='GRU-AB'))
     f=pd.concat(scores,ignore_index=True)
     cols=METRICS+['integrated_velocity_error']
     dest=OUT/'tables'

@@ -68,6 +68,9 @@ GRU-ABC-b100,42,,3,train
 GRU-ABC-b200,17,,3,train
 GRU-ABC-b200,23,,3,train
 GRU-ABC-b200,42,,3,train
+GRU-AB,17,,2,reuse_scores_and_verify
+GRU-AB,23,,2,reuse_scores_and_verify
+GRU-AB,42,,2,reuse_scores_and_verify
 GRU-ABC,17,0,3,reuse_scores_and_verify
 GRU-ABC,23,0,3,reuse_scores_and_verify
 GRU-ABC,42,0,3,reuse_scores_and_verify

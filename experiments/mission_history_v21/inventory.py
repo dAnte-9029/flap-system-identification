@@ -8,9 +8,9 @@ DEV += ['GRU-ABC-'+v for v in ('origin','velocity','acontext','nodense','ctxinit
 OOF=[f'{e}-{m}' for e in ENC for m in ('ABC','BC')]+['GRU-ABC-nodense','GRU-ABC-cap','GRU-AB']
 def jobs():
     for fold in (None,0,1,2):
-        for arm in DEV if fold is None else OOF:
+        for arm in DEV+['GRU-AB'] if fold is None else OOF:
             for seed in (17,23,42):
-                reused=arm=='GRU-ABC' or (fold is None and arm in ('GRU-C','GRU-AC','GRU-BC'))
+                reused=arm=='GRU-ABC' or (fold is None and arm in ('GRU-C','GRU-AC','GRU-BC','GRU-AB'))
                 phase=1 if arm.split('-')[0]!='GRU' or arm.split('-')[-1] in ('origin','velocity','acontext') else 2
                 if fold is not None or arm.endswith(('100','200','300')): phase=3
                 yield arm,seed,fold,phase,'reuse_scores_and_verify' if reused else 'train'

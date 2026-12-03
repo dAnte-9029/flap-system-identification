@@ -9,7 +9,7 @@ from inventory import jobs
 from evaluation import BANDS,METRICS,evaluate,predictions,arrays,args,checkpoint,wrapper
 from final_model import build_arm
 
-ALIAS={'GRU-C':'C','GRU-AC':'AC','GRU-BC':'BC','GRU-ABC':'Full'}
+ALIAS={'GRU-AB':'AB','GRU-C':'C','GRU-AC':'AC','GRU-BC':'BC','GRU-ABC':'Full'}
 AXES=METRICS[:8]
 def tag(arm,seed,fold):
     return f'{arm}_{seed}'+('' if fold is None else f'_fold{fold}')

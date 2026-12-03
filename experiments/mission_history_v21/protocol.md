@@ -15,3 +15,9 @@
 experiment_manifest.csv 每行对应一个种子与支持集。开发集的 GRU-C、AC、BC、ABC 及三折 GRU-ABC 从 V20 归档复用并回放；AB 的开发评分和谐波亦直接取 V20。C-only 的 MLP 时间投影共享于每个通道，将 26 点投影到 6 个时间系数，联合 78 个系数输出 16 维。TCN 历史编码采用宽 10、核 3、扩张 1/2/4/8、左填充及 GELU，最终时刻感受野 31 点。公共预测 TCN 宽 32、五个核 3 的因果块，感受野 63 个提前量。两者的时序轴不同。
 
 主指标先按架次 RMSE，再在日内、日间、种子间等权。报告改善量为对照减候选。置信区间先平均配对种子，再对日期及日期内架次重抽 2000 次。输入梯度与扰动在每架次中间窗口评价，扰动幅度为训练尺度的 0.02、0.10、0.25。数值贡献为物理量支路输出，重新训练比较评价可达预测精度。梯度和扰动只描述冻结函数在给定输入附近的响应。
+
+## 复现与归档
+
+在本目录使用指定环境 /home/zn/anaconda3/envs/flap-train-gpu/bin/python。训练顺序为 train_v21.py --phase 1、--phase 2、--phase 3 --dense-windows。E3 开发三种子中，保留原始初始化时去密集直连使前 100 ms 速度退化 0.02653 m/s，故执行预定密集窗口。最后的训练配置对应 Git 提交 59fbb4b 中的 mechanism_v21.py 和 train_v21.py。大体积逐窗原始预测保存在本工作树 predictions/，远端提交保留训练权重、逐架评分、检查和图表；新检出可用 replay_v21.py --seed 17 --write-missing 从权重恢复，另外两个种子及三个折分别传 --seed 和 --fold。CPU/GPU 浮点回放以文中实测容差比较。已存在的本地预测不会被覆盖。
+
+analyze_v21.py 计算逐架评分并核对每个模型的 64 个均匀分布起报，扰动严格晚于 1/5/10/14/25/49 步切点的参考。stats_v21.py 与 paired_details.py 分别生成区间和日期/架次明细。diagnostics_v21.py heads sensitivity harmonics、cost_v21.py、paper_v21.py 生成分解、热图、CPU/GPU 延迟及论文表图。validate_v21.py 检查等价前向、编码器梯度与整日划分；fold_contract.py 从训练日期重新拟合时钟与运动/控制归一化；source_rank.py 检查特征矩阵秩。finalize_inventory.py 将训练状态和采样身份与逐成员验证绑定。折外评分中的 train 指训练日期内的留出架次。

@@ -67,7 +67,12 @@ def harmonics():
     rec=[]
     for fold in range(3):
         split,f=support(fold)
-        phase=v16.grid_phase(f)[:,26:,0].astype(float)
+        witness=OUT/'tables'/f'held_phase_fold{fold}.npz'
+        if not witness.exists():
+            np.savez_compressed(witness,rows=f.index,phase=v16.grid_phase(f)[:,26:,0])
+        with np.load(witness) as z:
+            np.testing.assert_array_equal(z['rows'],f.index)
+            phase=z['phase'].astype(float)
         design=np.stack([np.ones_like(phase),np.broadcast_to(np.linspace(-1,1,50),phase.shape),np.cos(phase),np.sin(phase),np.cos(2*phase),np.sin(2*phase)],-1)
         inv=np.linalg.pinv(design)
         obs=inv@v16.array('train_y')[f.index,26:,4:7]
