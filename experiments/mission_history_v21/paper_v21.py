@@ -41,6 +41,47 @@ def tables(d,c):
     b=pd.read_parquet(T/'path_contributions.parquet')
     export(b.groupby(['arm','lead','axis','date','seed'])[['skip_rms','correction_rms','residual_cosine']].mean().groupby(['arm','lead','axis']).mean().reset_index(),'path_decomposition')
 
+def render_table(frame,name,title):
+    export(frame,name)
+    display=frame.copy()
+    for col in frame.select_dtypes('float'):
+        display[col]=frame[col].map(lambda x:f'{x:.4f}')
+    fig,ax=plt.subplots(figsize=(max(7,1.1*len(frame.columns)),.8+.33*(len(frame)+1)))
+    ax.axis('off')
+    ax.set_title(title,loc='left',fontweight='bold',fontsize=11)
+    t=ax.table(cellText=display.to_numpy(),colLabels=display.columns,loc='center',cellLoc='right')
+    t.auto_set_font_size(False)
+    t.set_fontsize(8)
+    t.scale(1,1.35)
+    for (row,col),cell in t.get_celld().items():
+        cell.set_linewidth(.4)
+        cell.set_edgecolor('#cccccc')
+        if row==0:
+            cell.set_facecolor('#eaf1f3')
+            cell.get_text().set_fontweight('bold')
+        if col==0: cell.get_text().set_ha('left')
+    save(fig,name)
+
+def main_tables(d,c):
+    means=d.set_index(['split','arm','band'])
+    def values(a,sp='dev'):
+        return [means.at[(sp,a,b),m] for b,m in [('20-100','speed'),('20-100','rate'),('all','speed'),('all','rate'),('all','position')]]
+    cols=['Model','Near V','Near rate','All V','All rate','Position']
+    enc=[e+'-'+m for m in ('C','ABC') for e in ENC]
+    render_table(pd.DataFrame([[a,*values(a)] for a in enc],columns=cols),'encoder_summary','Historical encoder comparison on five development dates')
+    heads=['GRU-ABC']+['GRU-ABC-'+v for v in ('nodense','ctxinit','ctxonly','cap')]
+    labels=['Full','NoDense','ContextInit','ContextOnly','Capacity']
+    render_table(pd.DataFrame([[l,*values(a)] for a,l in zip(heads,labels)],columns=cols),'head_summary','Near-field history access on five development dates')
+    sel=c[(c.contrast=='cap>Full')&(c.band=='20-100')&c.metric.isin(['speed','rate'])]
+    sel=sel[['split','metric','gain','lo','hi','dates_positive','flights_positive','seeds_positive']].copy()
+    sel['split']=sel.split.map({'train':'Held dates','dev':'Development'})
+    sel.columns=['Dates','Metric','Gain','CI low','CI high','Days +','Flights +','Seeds +']
+    render_table(sel,'capacity_summary','Matched-capacity comparison at 20–100 ms')
+    cost=pd.read_csv(P/'compute.csv')
+    cost=cost[cost.arm.isin(enc)][['arm','encoder_params','parameters','median_ms cpu','median_ms cuda']]
+    cost.columns=['Model','Encoder params','Total params','CPU ms','GPU ms']
+    render_table(cost,'timing_summary','Single-window physical-unit inference')
+
 def interaction(c):
     fig,axes=plt.subplots(1,3,figsize=(10,3))
     rows=[]
@@ -69,7 +110,9 @@ def coverage(d):
                 points=[(n,x,gd.at[n,metric]) for n,x in zip(names,spans) if n in gd.index]
                 ax.plot([p[1] for p in points],[p[2] for p in points],'o-',color=COLORS[k],label=band+' ms')
                 rows.extend((route,n,x,metric,band,y) for n,x,y in points)
-            ax.set(xlabel=f'{route} history span (ms)',ylabel=metric+' RMSE',xticks=spans)
+            zero='current' if route=='A' else 'off'
+            unit='m/s' if metric=='speed' else 'rad/s'
+            ax.set(xlabel=f'{route} history span (ms)',ylabel=f'{metric} RMSE ({unit})',xticks=spans,xticklabels=[zero,*spans[1:]])
             ax.legend(frameon=False)
     save(fig,'history_span')
     export(pd.DataFrame(rows,columns='route arm span metric band rmse'.split()),'history_span')
@@ -124,6 +167,27 @@ def held(d):
     save(fig,'held_date_effects')
     export(pd.DataFrame(rows,columns='date seed reference candidate band metric gain'.split()),'held_date_effects')
 
+def phase_curve(d,c):
+    selected=c[(c.contrast=='AB>Full')&(c.metric=='q')&c.band.str.isnumeric()].copy()
+    selected['lead_ms']=selected.band.astype(int)
+    mean=d[d.arm.isin(['GRU-ABC','GRU-AB'])&d.band.str.isnumeric()].pivot(index=['split','band'],columns='arm',values='q')
+    selected=selected.merge(mean.reset_index(),on=['split','band'])
+    export(selected.sort_values(['split','lead_ms']),'phase_q_leads')
+    fig,axs=plt.subplots(1,2,figsize=(8,3.3))
+    for col,(split,g) in zip(COLORS,selected.groupby('split')):
+        g=g.sort_values('lead_ms')
+        name='Development' if split=='dev' else 'Held dates'
+        x=g.lead_ms.to_numpy()
+        axs[0].plot(x,g['GRU-ABC'],color=col,label=name+' Full')
+        axs[0].plot(x,g['GRU-AB'],color=col,ls='--',label=name+' AB')
+        axs[1].plot(x,g.gain,color=col,label=name)
+        axs[1].fill_between(x,g.lo.to_numpy(),g.hi.to_numpy(),color=col,alpha=.16)
+    axs[0].set(ylabel='q RMSE (rad/s)',xlabel='Lead (ms)')
+    axs[1].axhline(0,color='.55',lw=.7)
+    axs[1].set(ylabel='q RMSE reduction (rad/s)',xlabel='Lead (ms)')
+    for ax in axs: ax.legend(frameon=False,fontsize=8)
+    save(fig,'phase_q_leads')
+
 def harmonic_table():
     h=pd.read_csv(T/'held_harmonics.csv.gz')
     rows=[]
@@ -140,4 +204,4 @@ def harmonic_table():
 if __name__=='__main__':
     P.mkdir(exist_ok=True)
     d=pd.read_csv(T/'means.csv'); c=pd.read_csv(T/'contrasts.csv.gz')
-    tables(d,c); interaction(c); coverage(d); heat(); wave(); held(d); harmonic_table()
+    tables(d,c); main_tables(d,c); interaction(c); coverage(d); heat(); wave(); held(d); phase_curve(d,c); harmonic_table()

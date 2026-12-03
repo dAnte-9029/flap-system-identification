@@ -26,7 +26,7 @@ def sources(arm,seed,fold,action):
         pred=src/'predictions'/f'HistorySkipPhase_{seed}.npy'
     else:
         src=V20
-    return src/'weights'/f'{key}.pt',pred,src/'logs'/f'{key}.csv'
+    return src/'weights'/f'{key}.pt',pred,src/'logs'/(key.removesuffix('_8000')+'.csv')
 
 def main():
     out=[]

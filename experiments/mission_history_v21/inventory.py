@@ -11,9 +11,9 @@ def jobs():
         for arm in DEV+['GRU-AB'] if fold is None else OOF:
             for seed in (17,23,42):
                 reused=arm=='GRU-ABC' or (fold is None and arm in ('GRU-C','GRU-AC','GRU-BC','GRU-AB'))
-                phase=1 if arm.split('-')[0]!='GRU' or arm.split('-')[-1] in ('origin','velocity','acontext') else 2
-                if fold is not None or arm.endswith(('100','200','300')): phase=3
+                phase=2 if arm.split('-')[-1] in ('nodense','ctxinit','ctxonly','cap') else 1
+                if fold is not None or arm=='GRU-AB' or arm.endswith(('100','200','300')): phase=3
                 yield arm,seed,fold,phase,'reuse_scores_and_verify' if reused else 'train'
 if __name__=='__main__':
     with (OUT/'experiment_manifest.csv').open('w') as f:
-        w=csv.writer(f); w.writerow(['arm','seed','held_fold','phase','action']);w.writerows(jobs())
+        w=csv.writer(f,lineterminator='\n'); w.writerow(['arm','seed','held_fold','phase','action']);w.writerows(jobs())

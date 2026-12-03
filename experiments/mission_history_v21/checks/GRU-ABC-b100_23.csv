@@ -1,0 +1,2 @@
+arm,seed,fold,windows,replay_max,prefix_max
+GRU-ABC-b100,23,,15727,7.18235969543457e-06,0.0
