@@ -1,0 +1,17 @@
+split,step,c,observational_pairs
+train,5,0,148
+train,5,1,132
+train,5,2,159
+train,5,3,120
+train,10,0,127
+train,10,1,116
+train,10,2,144
+train,10,3,109
+validation,5,0,11
+validation,5,1,9
+validation,5,2,5
+validation,5,3,4
+validation,10,0,7
+validation,10,1,9
+validation,10,2,6
+validation,10,3,5
