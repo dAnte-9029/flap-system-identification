@@ -1,0 +1,21 @@
+{
+  "mean": 0.05877988809319436,
+  "sample_sd": 0.047976511096256544,
+  "positive": 19,
+  "tied": 0,
+  "negative": 1,
+  "removed_r": 5,
+  "without_max": 0.05292703411527815,
+  "stable_increase": true,
+  "P": 0.0052299663265546244,
+  "F": 0.06400985441974896,
+  "population_P": 0.0,
+  "population_F": 0.03520567158229017,
+  "population_delta": 0.03520567158229017,
+  "P_segment_log_diff": -0.13428306193597822,
+  "P_segment_loss_diff": 0.05877988809319436,
+  "P_segment_reversal": 18,
+  "F_step_log_diff": -0.11850959470270073,
+  "F_step_loss_diff": 0.0633675397254169,
+  "F_step_reversal": 19
+}

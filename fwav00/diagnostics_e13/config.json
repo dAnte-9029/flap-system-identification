@@ -1,0 +1,134 @@
+{
+  "dt_s": 0.2,
+  "steps": 10,
+  "V": 6.5,
+  "c": 1.5092307692307694,
+  "initial_phi": [
+    -6,
+    6
+  ],
+  "initial_omega": "c*phi + 3*z0",
+  "phi_next": [
+    0.6,
+    0.4,
+    1.5
+  ],
+  "omega_next": [
+    0.55,
+    0.6791538461538462,
+    2.0
+  ],
+  "psi0": 0.0,
+  "intent": "8 + 5*zm",
+  "feedback": "m + 3*zu - .8*(phi-phi_nom) - .35*(omega-omega_nom)",
+  "donor_P": "(i+1)%16",
+  "donor_I": "(i+1+t)%16",
+  "starts": 32,
+  "copies": 16,
+  "evaluation": 256,
+  "plans": {
+    "A": [
+      10.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "B": [
+      18.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "C": [
+      10.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "D": [
+      18.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ]
+  },
+  "goals": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "tolerance": 1e-09,
+  "rng": "NumPy PCG64",
+  "numpy": "1.26.0",
+  "seed_sequence": [
+    130013,
+    "r",
+    "stream"
+  ],
+  "r": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "streams": [
+    "train",
+    "log",
+    "intervention",
+    "truth_check"
+  ],
+  "draw_order": [
+    "phi0 uniform",
+    "z0",
+    "zm",
+    "zu",
+    "zphi",
+    "zomega"
+  ],
+  "layout": "Row-major separate arrays. Intervention omits zm and zu. Truth check has one start.",
+  "ols": "float64 lstsq rcond=None with intercept"
+}
