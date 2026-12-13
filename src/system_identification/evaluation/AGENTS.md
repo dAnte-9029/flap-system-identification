@@ -1,7 +1,9 @@
 # Evaluation
 
-Evaluate an explicit model/checkpoint against an explicit split; do not use sealed test data to tune weights, normalizers, hyperparameters, selection criteria, or reporting examples.
+Evaluate an identified checkpoint on an explicit split. Keep sealed data out of tuning, normalization, example selection and reporting decisions.
 
-Preserve per-flight and aggregate results, sample identity, and the definition of each metric. Distinguish autonomous closed-loop rollout from teacher forcing, oracle inputs, and factual versus changed-control/counterfactual comparisons. Do not present trajectory accuracy alone as evidence of control-response accuracy.
+Specify how states and controls enter the rollout. A model can propagate its own state under recorded controls. Call it closed-loop only when a controller recomputes commands from feedback. Identify teacher forcing, oracle inputs and changed-control probes separately.
 
-Generate diagnostics that answer the requested question. Do not automatically add test matrices, plotting variants, or verification reports unrelated to a claim. New evaluation designs may change existing methods when that is the research task.
+Preserve per-flight and aggregate metrics, sample identity and metric definitions. For paired comparisons, align flight, segment and origin time and report coverage differences. Trajectory error alone cannot establish control-response accuracy. A simulated intervention describes the model's response. Claims about the aircraft require independent evidence.
+
+Keep diagnostics focused on the requested question. Change the evaluation design when requested and make any break in comparability explicit.
