@@ -1,0 +1,42 @@
+study: periodic_architecture_v11
+base: d330d931f6cf9d70b7a2ad243c773d7757b56e39
+ancestor: 434378d2818db258b390bce27b413836ec50291d
+dataset: velocity_rate_multistep_v1
+populations:
+  development: [27, 2851]
+  historical_holdout: [28, 3382]
+historical_roster_sha256: 968d8694fe118cbc60c8012027c863f93018ea75f4105be1b56d43ff001b68c5
+training: false
+sealed_access: false
+arm: C1
+history_initial_target: [RAW, RAW, RAW]
+models: [mlp, gru, lstm, tcn, transformer]
+seeds: [17, 29, 43]
+axes: [vN, vE, vD, p, q, r]
+history_steps: 21
+train_steps: 100
+forecast_steps: 100
+dt: 0.02
+device: archived_cuda
+batch: 256
+bootstrap: {seed: 17, draws: 2000, unit: flight, ci: 0.95, simultaneous: max_abs_centered_sd}
+E9: {vN: slow, vE: slow, q: fixed, vD: fixed}
+E10:
+  axes: [q, vD, vN, vE]
+  doses: [0.25, 0.10]
+  shifts: [-7, -3, 3, 7]
+  ends: [0.2, 0.5, 1.0, 2.0]
+  primary: q_to_q_full_0.25
+  family: [L_R, L_R_minus_MLP, K_R_minus_MLP]
+E11:
+  modes: [L, S, A]
+  primary:
+    q: [gru, lstm]
+    vN: [mlp]
+    vE: [mlp]
+  compared: [tcn, transformer]
+  range: population_native_observed_min_max_per_axis
+tolerance:
+  forecast: [0.0002, 0.0001]
+  native: [0.00002, 0.0005]
+  identity: 1.0e-10

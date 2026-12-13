@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/inputs.py", line 91, in tapes
+    native,link,models,provenance=resolve(pop)
+                                  ^^^^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/inputs.py", line 61, in resolve
+    assert r.history==r.initial==r.target=='RAW'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+15 (2851, 11) 103

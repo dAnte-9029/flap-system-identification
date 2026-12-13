@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "closure": 4.440892098500626e-16,
+    "rows": 2430,
+    "v7_rmse": 1.6653345369377348e-16,
+    "v8_native": 9.415662693967874e-13
+  },
+  "inputs": {
+    "experiments/periodic_architecture_v7/paper/rankings.csv": "85201337f81dc4616b79917162b39289d6e3c924f4169a35b4f99ca9012edf64",
+    "experiments/periodic_architecture_v8/development_components.parquet": "d0c60c9d3b7fa254d1855a868d64ff9c986e57d7aeed4768a859d1a980dc6171",
+    "experiments/periodic_architecture_v8/development_windows.parquet": "1054f9b60b3612754eb2e9b354b8192d82293161e8d85b572874df004330cdaf",
+    "experiments/periodic_architecture_v8/native/development/gru_C1_17_n100.parquet": "de85dbe7868edfd5bf72651f0fe828440508c7d232695192da4b6a63272a82bf",
+    "experiments/periodic_architecture_v8/native/development/gru_C1_29_n100.parquet": "56c9cdc8d824a512003c4e98bba7cb899825e9d00f3ba00f52d272fbe6510441",
+    "experiments/periodic_architecture_v8/native/development/gru_C1_43_n100.parquet": "210c81b0e06dac1f5f0175f81399bb7f1cce4f65e57289b055b48c9e7a68db0c",
+    "experiments/periodic_architecture_v8/native/development/lstm_C1_17_n100.parquet": "075a75124b4d07b8f85e5885645d965883bf14fbfebc7afe99d7787b95496933",
+    "experiments/periodic_architecture_v8/native/development/lstm_C1_29_n100.parquet": "ce77ea74f5e458dbd95a381f394b5d457da8884536463748d98680f2bbc8c9f5",
+    "experiments/periodic_architecture_v8/native/development/lstm_C1_43_n100.parquet": "03492b4ea32516cc9419a4037e55bf7773c2bc4b14aed4541bb2b91d4b813c3f",
+    "experiments/periodic_architecture_v8/native/development/mlp_C1_17_n100.parquet": "8a18c82f38344827fcdf6b90c835c766e2e89862f33b3e0b2673cd3f86a4814c",
+    "experiments/periodic_architecture_v8/native/development/mlp_C1_29_n100.parquet": "f598d25379dee91a0554bc7c84ea200d2b24a75585ea5afcfb73ec03c7d9ceeb",
+    "experiments/periodic_architecture_v8/native/development/mlp_C1_43_n100.parquet": "ad79259ec88c81cd577e07dda5a575a91e4a566984e32ea91a0fb16231313e90",
+    "experiments/periodic_architecture_v8/native/development/tcn_C1_17_n100.parquet": "00651c043401115cfd3d3c66f15f5e12aeb053064f0c963edd1bbbb04b865ce0",
+    "experiments/periodic_architecture_v8/native/development/tcn_C1_29_n100.parquet": "eba767418df664012a5125a31fc978650f232b8fc70d911e340b47bdf7850c93",
+    "experiments/periodic_architecture_v8/native/development/tcn_C1_43_n100.parquet": "1d2c08e99c8fac23c649affd76f33ac90312811072251b5871daaad579e1de44",
+    "experiments/periodic_architecture_v8/native/development/transformer_C1_17_n100.parquet": "579476e37c6d851116952616c64791f9dc42afbcb2543f2818f3a90560c0c892",
+    "experiments/periodic_architecture_v8/native/development/transformer_C1_29_n100.parquet": "a99666ec734493438e9ed46b1f2e8e2484109718389bbb473e6d8e460030dd10",
+    "experiments/periodic_architecture_v8/native/development/transformer_C1_43_n100.parquet": "3a04122f902f130ece2657b84dcb8fe7344da0b4c525e87a965d78a063497130",
+    "experiments/periodic_architecture_v9/e7/development/flight_seed_components.parquet": "c4c97f3d33381475881ddcd2f77d52aa2fbbdced79a0c74e4f7fed9c5e855589",
+    "experiments/periodic_architecture_v9/e7/development/screen.parquet": "b24ea4587fc15e49fce9134c43a3d1b797e003f7f1b60637ea23d485f1d16e93"
+  }
+}

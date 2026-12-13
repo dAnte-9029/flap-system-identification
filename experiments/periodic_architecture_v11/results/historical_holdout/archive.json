@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "closure": 4.579669976578771e-16,
+    "rows": 2520,
+    "v7_rmse": 2.220446049250313e-16,
+    "v8_native": 1.0460243782262069e-12
+  },
+  "inputs": {
+    "experiments/periodic_architecture_v7/paper/rankings.csv": "85201337f81dc4616b79917162b39289d6e3c924f4169a35b4f99ca9012edf64",
+    "experiments/periodic_architecture_v8/historical_holdout_components.parquet": "d164a4656f936dc0cde8a5fad05aa6671b9a4bdda2c15ff5d3c587a5539c27d9",
+    "experiments/periodic_architecture_v8/historical_holdout_windows.parquet": "13bbe9bd2b78df75a613cd00a141d34e91d4d881aab0bf9b0beb0329d5c35f25",
+    "experiments/periodic_architecture_v8/native/historical_holdout/gru_C1_17_n100.parquet": "f6692a6bae6afe28edb90ee8a4fe8f9794c138195d9b8c25d0fc114f11912803",
+    "experiments/periodic_architecture_v8/native/historical_holdout/gru_C1_29_n100.parquet": "750f06f8a6d12abb6c16570c0d9ac0085aae6352b42b1aa26b1fe487e5419e54",
+    "experiments/periodic_architecture_v8/native/historical_holdout/gru_C1_43_n100.parquet": "5ebed3bd33de593254b6d26ab3cf9739d25733d2e984400bf18088e96fa1df4f",
+    "experiments/periodic_architecture_v8/native/historical_holdout/lstm_C1_17_n100.parquet": "f94a82989c21ab448b5aa90e0e54ff840d864720a2b524de2f63f3c8932e4fc7",
+    "experiments/periodic_architecture_v8/native/historical_holdout/lstm_C1_29_n100.parquet": "6688a365adc34733847375deafb8868efc638e9079962f86619ce08e85424769",
+    "experiments/periodic_architecture_v8/native/historical_holdout/lstm_C1_43_n100.parquet": "2d5297b50ea3f8c2186e1e05abf754d74a964db138ad8d51c7f6268a4fb4100e",
+    "experiments/periodic_architecture_v8/native/historical_holdout/mlp_C1_17_n100.parquet": "9e21b665e4642d6ded0b83958d5bad68559104f0dfb38f1b7b4d37a29d0bb3c4",
+    "experiments/periodic_architecture_v8/native/historical_holdout/mlp_C1_29_n100.parquet": "58759b9c9a62f1e9af86a7b8844ece33cbf7ef08bf35942f12fdec85bab2007e",
+    "experiments/periodic_architecture_v8/native/historical_holdout/mlp_C1_43_n100.parquet": "8e286bc40b93e0111daa7d794f8680f298454d67ef7bfd4b6097fa2c33c63bad",
+    "experiments/periodic_architecture_v8/native/historical_holdout/tcn_C1_17_n100.parquet": "920cfc4ea76798c07392f9d6546c18fb8e3e13bb1b3ee007d638a18c3fd9a2fe",
+    "experiments/periodic_architecture_v8/native/historical_holdout/tcn_C1_29_n100.parquet": "a89ed50f7c3edc330baf8cb8e1048b6ad07cbfce1a21a5d244fb2d4f53011e91",
+    "experiments/periodic_architecture_v8/native/historical_holdout/tcn_C1_43_n100.parquet": "e249e472549d351d445fd9a2c3decac4cfc75a08eba8c1fdcda8feb1d0b59f15",
+    "experiments/periodic_architecture_v8/native/historical_holdout/transformer_C1_17_n100.parquet": "e347f5ed0300043ead64c37b432a9d52fb6a356158af846c77ae60cfeda3a50b",
+    "experiments/periodic_architecture_v8/native/historical_holdout/transformer_C1_29_n100.parquet": "032e054f87f6d9dd13cb2637bfb8f5581ba1cac972c845989ecb210c6241462e",
+    "experiments/periodic_architecture_v8/native/historical_holdout/transformer_C1_43_n100.parquet": "e074f58231ad386d60b29e71d4219936aa755d3c7b94f8a7bf3defc8d01991b6",
+    "experiments/periodic_architecture_v9/e7/historical_holdout/flight_seed_components.parquet": "99f06d4319db5da2fc3994bf4ea92a4a2da0cee60e6cf2aa3fd010055aaffbde",
+    "experiments/periodic_architecture_v9/e7/historical_holdout/screen.parquet": "a1acdb5a4a34c6583fea4b8ca3d76adcf631247da469e9a9b0158163de6c318b"
+  }
+}

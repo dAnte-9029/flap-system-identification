@@ -1,0 +1,50 @@
+verified development 2851 15 ceb0908a83f5f1f250636d46866e7f0451e87d8104edc8d87d6b5ce7b7912e73
+transformer_C1_17_n100 8.777 {'forecast': 0.0, 'fp32_vs_integral': 7.139322663718417e-06, 'integral_vs_archive': 7.139322663718417e-06, 'node_identity': 3.410605131648481e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 1.4210854715202004e-14, 'projected_feedback': 2.842170943040401e-14, 'native_identity': 3.410605131648481e-13, 'signed_identity': 2.2737367544323206e-13, 'V8_L': 2.808946276966484e-08, 'V8_A': 2.824216740471286e-07}
+transformer_C1_29_n100 8.881 {'forecast': 0.0, 'fp32_vs_integral': 7.364138006948906e-06, 'integral_vs_archive': 7.364138006948906e-06, 'node_identity': 1.9895196601282805e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 3.197442310920451e-14, 'native_identity': 2.2737367544323206e-13, 'signed_identity': 2.2737367544323206e-13, 'V8_L': 2.739650743766031e-08, 'V8_A': 1.9268407080996752e-07}
+tcn_C1_17_n100 5.674 {'forecast': 0.0, 'fp32_vs_integral': 7.056437522301451e-06, 'integral_vs_archive': 7.056437522301451e-06, 'node_identity': 2.2737367544323206e-13, 'increments': 1.249000902703301e-16, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 1.4210854715202004e-14, 'native_identity': 1.4210854715202004e-13, 'signed_identity': 8.526512829121202e-14, 'V8_L': 2.306080770786423e-09, 'V8_A': 2.4675800433526796e-07}
+transformer_C1_43_n100 8.165 {'forecast': 0.0, 'fp32_vs_integral': 6.87084004624694e-06, 'integral_vs_archive': 6.87084004624694e-06, 'node_identity': 4.547473508864641e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 2.1316282072803006e-14, 'native_identity': 1.7053025658242404e-13, 'signed_identity': 1.1368683772161603e-13, 'V8_L': 9.249794291621427e-09, 'V8_A': 2.7344703701359663e-07}
+tcn_C1_43_n100 5.453 {'forecast': 0.0, 'fp32_vs_integral': 8.516569552696751e-06, 'integral_vs_archive': 8.516569552696751e-06, 'node_identity': 2.2737367544323206e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 9.103828801926284e-15, 'projected_feedback': 1.2434497875801753e-14, 'native_identity': 8.526512829121202e-14, 'signed_identity': 4.263256414560601e-14, 'V8_L': 2.1715899356511414e-09, 'V8_A': 1.7716262523670423e-07}
+tcn_C1_29_n100 5.409 {'forecast': 0.0, 'fp32_vs_integral': 6.656660737291986e-06, 'integral_vs_archive': 6.656660737291986e-06, 'node_identity': 1.1368683772161603e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 1.021405182655144e-14, 'projected_feedback': 9.769962616701378e-15, 'native_identity': 1.7053025658242404e-13, 'signed_identity': 8.526512829121202e-14, 'V8_L': 2.989884284598787e-09, 'V8_A': 2.7589310680475876e-07}
+gru_C1_17_n100 2.41 {'forecast': 0.0, 'fp32_vs_integral': 9.407465588751052e-06, 'integral_vs_archive': 9.407465588751052e-06, 'node_identity': 1.5631940186722204e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 9.769962616701378e-15, 'projected_feedback': 1.1546319456101628e-14, 'native_identity': 3.552713678800501e-14, 'signed_identity': 3.552713678800501e-14, 'V8_L': 1.1787298989304751e-08, 'V8_A': 2.6727501883927474e-07}
+gru_C1_29_n100 2.382 {'forecast': 0.0, 'fp32_vs_integral': 8.05854591590105e-06, 'integral_vs_archive': 8.05854591590105e-06, 'node_identity': 1.2789769243681803e-13, 'increments': 5.551115123125783e-17, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 1.0658141036401503e-14, 'native_identity': 2.842170943040401e-14, 'signed_identity': 5.684341886080802e-14, 'V8_L': 3.7079663714467692e-09, 'V8_A': 3.2913241704290996e-07}
+gru_C1_43_n100 2.419 {'forecast': 0.0, 'fp32_vs_integral': 7.575266678827575e-06, 'integral_vs_archive': 7.575266678827575e-06, 'node_identity': 1.2789769243681803e-13, 'increments': 1.1102230246251565e-16, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 1.2434497875801753e-14, 'native_identity': 5.684341886080802e-14, 'signed_identity': 2.1316282072803006e-14, 'V8_L': 1.7596394353766587e-08, 'V8_A': 3.4164496609534467e-07}
+mlp_C1_17_n100 2.294 {'forecast': 0.0, 'fp32_vs_integral': 8.638367041235995e-06, 'integral_vs_archive': 8.638367041235995e-06, 'node_identity': 4.831690603168681e-13, 'increments': 0.0, 'cumulative': 1.4210854715202004e-14, 'mlp_memory': 0.0, 'projected_feedback': 1.4210854715202004e-14, 'native_identity': 1.1368683772161603e-13, 'signed_identity': 2.8421709430404007e-13, 'V8_L': 1.0232322766867696e-09, 'V8_A': 4.733593493844168e-07}
+mlp_C1_29_n100 2.319 {'forecast': 0.0, 'fp32_vs_integral': 6.608852202383275e-06, 'integral_vs_archive': 6.608852202383275e-06, 'node_identity': 3.410605131648481e-13, 'increments': 0.0, 'cumulative': 1.2434497875801753e-14, 'mlp_memory': 0.0, 'projected_feedback': 1.4210854715202004e-14, 'native_identity': 1.7053025658242404e-13, 'signed_identity': 1.1368683772161603e-13, 'V8_L': 7.025452997133641e-10, 'V8_A': 2.9338916657239977e-07}
+mlp_C1_43_n100 2.239 {'forecast': 0.0, 'fp32_vs_integral': 6.424584626962826e-06, 'integral_vs_archive': 6.424584626962826e-06, 'node_identity': 6.821210263296962e-13, 'increments': 0.0, 'cumulative': 2.1316282072803006e-14, 'mlp_memory': 0.0, 'projected_feedback': 2.1316282072803006e-14, 'native_identity': 1.7053025658242404e-13, 'signed_identity': 1.7053025658242404e-13, 'V8_L': 1.1265637034352238e-09, 'V8_A': 3.55125260531608e-07}
+lstm_C1_29_n100 2.46 {'forecast': 0.0, 'fp32_vs_integral': 7.30490717781862e-06, 'integral_vs_archive': 7.30490717781862e-06, 'node_identity': 9.947598300641403e-14, 'increments': 5.551115123125783e-17, 'cumulative': 9.769962616701378e-15, 'projected_feedback': 8.881784197001252e-15, 'native_identity': 2.1316282072803006e-14, 'signed_identity': 2.1316282072803006e-14, 'V8_L': 2.9620159777872523e-07, 'V8_A': 2.8696201559430534e-07}
+lstm_C1_17_n100 2.274 {'forecast': 0.0, 'fp32_vs_integral': 7.908473149242923e-06, 'integral_vs_archive': 7.908473149242923e-06, 'node_identity': 1.0658141036401503e-13, 'increments': 5.551115123125783e-17, 'cumulative': 1.0658141036401503e-14, 'projected_feedback': 1.1546319456101628e-14, 'native_identity': 1.4210854715202004e-14, 'signed_identity': 1.4210854715202004e-14, 'V8_L': 5.318015773766657e-06, 'V8_A': 2.9441489640680274e-07}
+lstm_C1_43_n100 2.275 {'forecast': 0.0, 'fp32_vs_integral': 7.276397001376722e-06, 'integral_vs_archive': 7.276397001376722e-06, 'node_identity': 5.684341886080802e-14, 'increments': 5.551115123125783e-17, 'cumulative': 1.1546319456101628e-14, 'projected_feedback': 1.1546319456101628e-14, 'native_identity': 2.842170943040401e-14, 'signed_identity': 1.4210854715202004e-14, 'V8_L': 5.623705101390208e-07, 'V8_A': 2.4152967731394526e-07}
+E7 fixed projections complete
+ ref other axis term  estimate    sim_lo   sim_hi
+ gru  self    q    L  0.000522  0.000296 0.000747
+lstm  self    q    L  0.000833  0.000454 0.001213
+ gru   mlp    q    L  0.000504  0.000233 0.000776
+ gru   mlp    q    K  0.000177 -0.000147 0.000501
+lstm   mlp    q    L  0.000816  0.000403 0.001229
+lstm   mlp    q    K  0.000282 -0.000192 0.000755
+ ref       other axis term   estimate     sim_lo     sim_hi
+ gru         tcn    q    L   0.024575   0.019672   0.029477
+ gru         tcn    q    S  -1.864044  -2.586977  -1.141111
+ gru         tcn    q    A   0.054639   0.047054   0.062224
+ gru transformer    q    L  -0.012467  -0.017840  -0.007094
+ gru transformer    q    S -18.778923 -26.313557 -11.244290
+ gru transformer    q    A   0.034469   0.030380   0.038557
+lstm         tcn    q    L   0.020604   0.016736   0.024472
+lstm         tcn    q    S  -1.914697  -2.651217  -1.178178
+lstm         tcn    q    A   0.062255   0.053667   0.070842
+lstm transformer    q    L  -0.016438  -0.021709  -0.011167
+lstm transformer    q    S -18.829577 -26.230562 -11.428591
+lstm transformer    q    A   0.042084   0.036474   0.047694
+ mlp         tcn   vE    L  -0.001107  -0.001259  -0.000956
+ mlp         tcn   vE    S   0.066971   0.021507   0.112435
+ mlp         tcn   vE    A   0.040752   0.000717   0.080788
+ mlp transformer   vE    L  -0.000674  -0.000765  -0.000582
+ mlp transformer   vE    S  -0.036594  -0.109682   0.036493
+ mlp transformer   vE    A   0.042514  -0.002274   0.087302
+ mlp         tcn   vN    L  -0.001130  -0.001305  -0.000955
+ mlp         tcn   vN    S   0.097194   0.044586   0.149802
+ mlp         tcn   vN    A   0.059556   0.013323   0.105789
+ mlp transformer   vN    L  -0.001288  -0.001430  -0.001146
+ mlp transformer   vN    S  -0.123119  -0.202704  -0.043533
+ mlp transformer   vN    A   0.063893   0.017954   0.109833
+elapsed_seconds 46.004

@@ -1,0 +1,135 @@
+{
+  "code": {
+    "../controlled_slow_fast_v1/backbones.py": "9bd102005daf48401358fa951d286ddcb96a9e9db2b47ce738f6f73bcaee681f",
+    "../periodic_architecture_v1/model.py": "64952909afd085a71481c1b868ce5085c0968d59077cbf55483255333b28c173",
+    "../periodic_architecture_v2/learner.py": "6d7833e17c03bc03eaa8872693e8f2743aca12285b81483ca90fad0b42ba79f3",
+    "../periodic_architecture_v2/score.py": "d0660925b1729b70a912fb82568d65cd2f65551a44d413b0c002c5dd83f82f27",
+    "../periodic_architecture_v8/archives.py": "7f56dc3399c679b649fa6f91a27ffa5efc9fe680376834c4dbe4ed2982a40266",
+    "../periodic_architecture_v8/diagnostics.py": "0fd0c948346e9e9cf9512b3d01d036e79d471b6cd744a947248d2f171d33135d",
+    "../periodic_architecture_v9/e7/analyze.py": "3ef50c208bf366a2b3fa73de7d582b660ef6d2697ceb15090a266b1039dae243",
+    "PLAN.md": "4d64ff72783d1acd8563f46e74018e105eb6e4b933fb70b35d84c9a70ee801b8",
+    "analysis_xi.py": "c51f0ed999c0b868736ec0266a6148892b0b77c762c52b694929cfa7f7774be2",
+    "archive.py": "9c430c9e1ed30427de83a41e6e257ec598eaca19dffa6142943d7dea5eeed9e8",
+    "core.py": "5697462615ce50e46ef9f1c92910f8bbf31daa0fdbbdf0eab3fea1c70c4f0ce5",
+    "execute.py": "3c358c09d23426ef1d8856adfcaac3817f476bbc41a870900750a37e42aee813",
+    "infer.py": "fe089974d12f28318b2e0ef4fd4795aeefc538649eb84a79cfba503176b2fd02",
+    "inputs.py": "06a8cf4197ca9988a46494fdc6a0fb10ebcaad48fbeb10f17d31f5c78f6802ef",
+    "research.yaml": "6cc817013fa79de6d349a989a38363a8e006b0fd7cfd9a92cdbac50ef20de6fe",
+    "run.py": "856de99186ef01732575357d9b6a497aa7a649aeae46fdb9b28d6435703b1741"
+  },
+  "members": [
+    {
+      "checks": {
+        "cumulative": 9.325873406851315e-15,
+        "forecast": 0.0,
+        "fp32_vs_integral": 6.187351317521461e-06,
+        "increments": 5.551115123125783e-17,
+        "integral_vs_archive": 6.187351317521461e-06,
+        "native_identity": 2.1316282072803006e-14,
+        "node_identity": 7.105427357601002e-14,
+        "projected_feedback": 1.0658141036401503e-14,
+        "signed_identity": 2.1316282072803006e-14
+      },
+      "member": "gru_C1_17_n100",
+      "path": "cache/smoke/650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13/gru_C1_17_n100.npz",
+      "seconds": 0.224,
+      "sha256": "e98216558ffbbff8da46051d704cdd55270f13a9ac1bf36d6bdce11701a8159f",
+      "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13",
+      "windows": 256
+    },
+    {
+      "checks": {
+        "cumulative": 5.329070518200751e-15,
+        "forecast": 0.0,
+        "fp32_vs_integral": 5.063988837150646e-06,
+        "increments": 5.551115123125783e-17,
+        "integral_vs_archive": 5.063988837150646e-06,
+        "native_identity": 1.0658141036401503e-14,
+        "node_identity": 8.526512829121202e-14,
+        "projected_feedback": 7.105427357601002e-15,
+        "signed_identity": 1.4210854715202004e-14
+      },
+      "member": "lstm_C1_17_n100",
+      "path": "cache/smoke/650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13/lstm_C1_17_n100.npz",
+      "seconds": 0.221,
+      "sha256": "f29399eb12cb9b8dec1693fcadc8cee9e25cea560364d70f17c6fdba2771aadf",
+      "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13",
+      "windows": 256
+    },
+    {
+      "checks": {
+        "cumulative": 8.881784197001252e-15,
+        "forecast": 0.0,
+        "fp32_vs_integral": 5.560436171947458e-06,
+        "increments": 0.0,
+        "integral_vs_archive": 5.560436171947458e-06,
+        "mlp_memory": 0.0,
+        "native_identity": 4.263256414560601e-14,
+        "node_identity": 1.7053025658242404e-13,
+        "projected_feedback": 8.881784197001252e-15,
+        "signed_identity": 3.552713678800501e-14
+      },
+      "member": "mlp_C1_17_n100",
+      "path": "cache/smoke/650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13/mlp_C1_17_n100.npz",
+      "seconds": 0.199,
+      "sha256": "75dac82e7898f90da2a18ec26249a218294631f9347017c48bdba74f404b5bad",
+      "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13",
+      "windows": 256
+    },
+    {
+      "checks": {
+        "cumulative": 1.0658141036401503e-14,
+        "forecast": 0.0,
+        "fp32_vs_integral": 6.263485021307247e-06,
+        "increments": 1.1102230246251565e-16,
+        "integral_vs_archive": 6.263485021307247e-06,
+        "native_identity": 8.526512829121202e-14,
+        "node_identity": 1.1368683772161603e-13,
+        "projected_feedback": 1.4210854715202004e-14,
+        "signed_identity": 8.526512829121202e-14
+      },
+      "member": "tcn_C1_17_n100",
+      "path": "cache/smoke/650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13/tcn_C1_17_n100.npz",
+      "seconds": 0.916,
+      "sha256": "111ba904cb303d510116a3b669c8280b262d10907288c71e1558e63d7d594874",
+      "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13",
+      "windows": 256
+    },
+    {
+      "checks": {
+        "cumulative": 7.105427357601002e-15,
+        "forecast": 0.0,
+        "fp32_vs_integral": 5.943415142262154e-06,
+        "increments": 1.1102230246251565e-16,
+        "integral_vs_archive": 5.943415142262154e-06,
+        "native_identity": 5.684341886080802e-14,
+        "node_identity": 1.7053025658242404e-13,
+        "projected_feedback": 1.7763568394002505e-14,
+        "signed_identity": 8.526512829121202e-14
+      },
+      "member": "transformer_C1_17_n100",
+      "path": "cache/smoke/650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13/transformer_C1_17_n100.npz",
+      "seconds": 1.143,
+      "sha256": "00642236fb5436eb452c1ea9b7e5f46900cdf21c6500efa7cd9d303ff61a157c",
+      "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13",
+      "windows": 256
+    }
+  ],
+  "observed_max": [
+    7.341829776763916,
+    8.195279121398926,
+    2.26926851272583,
+    2.9994585514068604,
+    1.7714107036590576,
+    1.1031097173690796
+  ],
+  "observed_min": [
+    -9.310737609863281,
+    -8.481501579284668,
+    -2.243532180786133,
+    -3.0671935081481934,
+    -1.8051433563232422,
+    -1.06968355178833
+  ],
+  "signature": "650ae770541e9e26bb0d8ea81b03560ff4e10b71ae56e6134f55523b220c1e13"
+}

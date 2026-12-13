@@ -1,0 +1,43 @@
+verified smoke 4 5 985f67fafb483dc28824192084089b6c732861ffc6eabdd6b0de3005135500fe
+transformer_C1_17_n100 0.436 {'forecast': 4.76837158203125e-06, 'fp32_vs_integral': 2.9316983711780153e-06, 'integral_vs_archive': 6.425945242582998e-06, 'node_identity': 2.842170943040401e-14, 'increments': 5.551115123125783e-17, 'cumulative': 3.552713678800501e-15, 'projected_feedback': 4.440892098500626e-15, 'native_identity': 3.552713678800501e-15, 'signed_identity': 7.105427357601002e-15}
+tcn_C1_17_n100 0.203 {'forecast': 2.384185791015625e-06, 'fp32_vs_integral': 3.4747234822773976e-06, 'integral_vs_archive': 2.997165997165041e-06, 'node_identity': 6.217248937900877e-15, 'increments': 2.7755575615628914e-17, 'cumulative': 1.7763568394002505e-15, 'projected_feedback': 3.9968028886505635e-15, 'native_identity': 3.552713678800501e-15, 'signed_identity': 3.9968028886505635e-15}
+gru_C1_17_n100 0.088 {'forecast': 1.0251998901367188e-05, 'fp32_vs_integral': 2.0137902443373434e-06, 'integral_vs_archive': 1.0366840357711737e-05, 'node_identity': 3.552713678800501e-14, 'increments': 2.7755575615628914e-17, 'cumulative': 3.552713678800501e-15, 'projected_feedback': 4.440892098500626e-15, 'native_identity': 1.4210854715202004e-14, 'signed_identity': 1.0658141036401503e-14}
+mlp_C1_17_n100 0.062 {'forecast': 2.384185791015625e-06, 'fp32_vs_integral': 2.5488590189581828e-06, 'integral_vs_archive': 2.9787346589316144e-06, 'node_identity': 7.105427357601002e-15, 'increments': 0.0, 'cumulative': 3.9968028886505635e-15, 'mlp_memory': 0.0, 'projected_feedback': 3.9968028886505635e-15, 'native_identity': 7.105427357601002e-15, 'signed_identity': 3.552713678800501e-15}
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/run.py", line 29, in <module>
+    main()
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/run.py", line 24, in main
+    run(args.population or 'development',args.stage=='smoke')
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/execute.py", line 84, in run
+    results=[worker(k) for k in order]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/execute.py", line 84, in <listcomp>
+    results=[worker(k) for k in order]
+             ^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/execute.py", line 30, in worker
+    chunks.append(batch(net,data,sl,archive[sl],checks,low,high))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v11/experiments/periodic_architecture_v11/infer.py", line 88, in batch
+    np.testing.assert_allclose(baseline,archive,atol=atol,rtol=rtol)
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=0.0001, atol=0.0002
+
+Mismatched elements: 327 / 2424 (13.5%)
+Max absolute difference: 0.0020833
+Max relative difference: 0.27363622
+ x: array([[[-3.185597e+00, -6.103860e+00, -3.676366e-01, -5.188241e-01,
+         -2.783072e-01, -1.235401e-01],
+        [-3.342879e+00, -5.963345e+00, -3.911619e-01, -2.241399e-01,...
+ y: memmap([[[-3.185597e+00, -6.103860e+00, -3.676366e-01, -5.188241e-01,
+          -2.783072e-01, -1.235401e-01],
+         [-3.342937e+00, -5.963421e+00, -3.911673e-01, -2.241155e-01,...
