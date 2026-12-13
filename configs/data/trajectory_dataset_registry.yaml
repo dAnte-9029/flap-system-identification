@@ -11,6 +11,15 @@ datasets:
     - train
     - validation
     sealed_test_requires_separate_gate: true
+  trajectory_v3_september_expanded:
+    lifecycle_status: active_expanded_observed_phase_physical_zero_unconfirmed
+    intended_use: expanded September surrogate train_validation
+    manifest_path: dataset/trajectory_v3_september_expanded/manifest.json
+    manifest_sha256: 46b50d0b23a32b40339a4c07526711d0ff88b55584d309a56807c56905d2817e
+    partitions_materialized:
+    - train
+    - validation
+    sealed_test_requires_separate_gate: true
 policy:
   silent_fallback_allowed: false
   verify_manifest_and_artifact_hashes: true
