@@ -1,0 +1,130 @@
+{
+  "baseline": "f69dbd8",
+  "protocol": "4ab7dd0",
+  "code": "3a7d46d6f8e0e77aa204293a36ad215a639de74b",
+  "command": "OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=/tmp/fwav00-mpl /home/zn/anaconda3/envs/flap-train-gpu/bin/python fwav00/e14_history.py",
+  "rng": "NumPy PCG64",
+  "numpy": "1.26.0",
+  "seed_sequence": [
+    140014,
+    "r",
+    "stream"
+  ],
+  "r": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "streams": [
+    "train",
+    "log",
+    "intervention",
+    "truth_check"
+  ],
+  "layout": "C-order normal draws. Train and log each draw 32x23 prefixes repeated 16x, then 512x42 (d0 redraw, intent, 10 exploration, 10 triples zd,zphi,zomega). Intervention 256x23 original prefixes with d0. Check 256x43 (x0,d0,U,10 triples). Reuse sources across rho. Prefix: 3 initial, 5 quadruples zu,zd,zphi,zomega.",
+  "dt_s": 0.2,
+  "steps": 10,
+  "c": 1.5092307692307694,
+  "groups": {
+    "0.85": [
+      "F",
+      "P",
+      "I"
+    ],
+    "0.0": [
+      "F"
+    ]
+  },
+  "history_steps": {
+    "current": 0,
+    "H1": 1,
+    "H5": 5
+  },
+  "prefix": "phi=sqrt(12)*z1, omega=c*phi+3*z2, d=z3, u=3*zu",
+  "d_next": "rho*d + sqrt(1-rho**2)*zd",
+  "phi_next": ".6*phi+.4*u+1.5*(.8*d_next+.6*zphi)",
+  "omega_next": ".55*omega+.45*c*phi_next+2*zomega",
+  "intent": "8+5*zm",
+  "feedback": "m+3*zu-.8*(phi-phi_nom)-.35*(omega-omega_nom)",
+  "P": "(i+1)%16",
+  "I": "(i+1+t)%16",
+  "plans": {
+    "A": [
+      10.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "B": [
+      18.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "C": [
+      10.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "D": [
+      18.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ]
+  },
+  "goals": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "tolerance": 1e-09,
+  "ols": "float64 lstsq rcond=None with intercept",
+  "decision": "rho=.85 F current minus H5, R_act primary, L_full secondary. Mean and mean excluding max > tol, >=16 positives. Also assess negative."
+}
