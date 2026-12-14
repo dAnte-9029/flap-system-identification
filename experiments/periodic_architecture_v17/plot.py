@@ -66,7 +66,11 @@ def main():
             for y,r in enumerate(g.itertuples()):
                 ax.axhspan(y,y+1,color="#f4f7fa" if y%2==0 else "white",zorder=-1)
                 ax.plot([r.lo,r.hi],[y+.5]*2,"|-",color=COLORS[j],lw=1.7,ms=7)
-                ax.plot(r.value,y+.5,"o",color=COLORS[j],ms=6)
+                ax.plot(r.value,y+.5,"o",color=COLORS[j],ms=4)
+                right = r.value < (lo+hi)/2
+                ax.annotate(f"{r.value:+.3f}",(r.hi if right else r.lo,y+.5),
+                            xytext=(5 if right else -5,0),textcoords="offset points",
+                            ha="left" if right else "right",va="center",fontsize=8)
     fig.text(.022,.03,"Dark cells mark the lowest score per column. Total drop = 0.5 s score − 2 s score. "
              "Positive gains favor longer training horizons. Scales vary by interval.",fontsize=10)
     for ext in ("pdf","png"):

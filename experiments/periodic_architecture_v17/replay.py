@@ -121,7 +121,17 @@ def replay(pop):
     assert new.windows_v.sum()==new.windows_w.sum()==len(ids)
     new.to_csv(dest/"support.csv",index=False)
     path = dest/"flight_mse.parquet"
-    pd.read_parquet(path).query("variant=='moving'").to_parquet(path,index=False)
+    retain_moving(path)
+
+
+def retain_moving(path):
+    frame = pd.read_parquet(path).query("variant=='moving'")
+    frame.to_parquet(path,index=False)
+    receipt = path.parent/"verification.json"
+    check = json.loads(receipt.read_text())
+    check["before_variant_filter"] = check["rows"]
+    check["rows"] = len(frame)
+    receipt.write_text(json.dumps(check,indent=2)+"\n")
 
 
 if __name__=="__main__":
