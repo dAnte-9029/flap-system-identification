@@ -1,0 +1,16 @@
+{
+  "changed_labels_windows": 32,
+  "crossing_points": 8050,
+  "flight": "b9b276a937ef21b53dc65c8f8cdeb72063f754c0aa9b7a15448580fedd3e9933:1",
+  "mask_match": true,
+  "maxima": {
+    "E22": 1.0658141036401503e-14,
+    "E23": 4.6074255521944e-15,
+    "E24": 3.7192471324942744e-15,
+    "continuous": 1.4210854715202004e-14,
+    "harmonic": 4.873879078104437e-14
+  },
+  "observed_exact": 0,
+  "sentinel": true,
+  "synthetic_exact": true
+}

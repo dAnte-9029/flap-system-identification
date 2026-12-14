@@ -1,0 +1,40 @@
+{
+  "endpoint_errors": [
+    {
+      "tcn_A": 3.92197912479908e-07,
+      "tcn_D": 1.1025988878431842e-12,
+      "transformer_A": 7.633716364030541e-07,
+      "transformer_D": 3.1900194833768547e-12
+    },
+    {
+      "tcn_A": 2.5477009035768106e-07,
+      "tcn_D": 1.5981792712144172e-12,
+      "transformer_A": 1.26723136045781e-06,
+      "transformer_D": 2.073148998391755e-12
+    },
+    {
+      "tcn_A": 3.8551248215945577e-07,
+      "tcn_D": 1.385548143231774e-12,
+      "transformer_A": 1.2456327040943904e-06,
+      "transformer_D": 3.345894145512923e-12
+    }
+  ],
+  "recovered": [],
+  "seconds": 89.86486560013145,
+  "tests": {
+    "tcn": {
+      "cache_storage_disjoint": true,
+      "first_increment_exact": true,
+      "late_labels_invariant": true,
+      "permutation_exact": true,
+      "zero_exact": true
+    },
+    "transformer": {
+      "cache_storage_disjoint": true,
+      "first_increment_exact": true,
+      "late_labels_invariant": true,
+      "permutation_exact": true,
+      "zero_exact": true
+    }
+  }
+}

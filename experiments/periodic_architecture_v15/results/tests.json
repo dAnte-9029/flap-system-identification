@@ -1,0 +1,16 @@
+{
+  "tcn": {
+    "cache_storage_disjoint": true,
+    "first_increment_exact": true,
+    "late_labels_invariant": true,
+    "permutation_exact": true,
+    "zero_exact": true
+  },
+  "transformer": {
+    "cache_storage_disjoint": true,
+    "first_increment_exact": true,
+    "late_labels_invariant": true,
+    "permutation_exact": true,
+    "zero_exact": true
+  }
+}

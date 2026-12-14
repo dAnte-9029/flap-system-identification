@@ -1,0 +1,31 @@
+plan: 438bd405c839862bea5d2b7cd8b18fdfd708a74f
+baseline: d2464239563475fa12e13e9ab9631747e278563a
+dataset: velocity_rate_multistep_v1
+populations: {development: [27, 2851], historical_holdout: [28, 3382]}
+models: [tcn, transformer]
+seeds: [17, 29, 43]
+arm: C1
+training_runs: 0
+train_steps: 100
+forecast_steps: 100
+history: 21
+dt: 0.02
+intervention: 50
+axes: [vN, vE, vD, p, q, r]
+precision: cpu_float32_highest
+batch: 512
+mask: native_nonzero_nodes51_100_strict_after_joint_latest_reference_v1
+E22: [A, B, C, D]
+E23: [input_B, input_C, input_D, base_B, base_C, base_D, both_B, both_C, both_D, self_plus, other_plus, other_minus]
+E24: [input_H, input_N]
+beats: last_two_common_E7_order3_native_clocks_in_first_second
+phase: encoder_count_interpolated_at_node50
+bootstrap: {draws: 2000, seed: 17, index: sorted_flight_multinomial, ci: 0.95}
+primary_axes: [p, q]
+families:
+  main: [Transformer_U_B, Transformer_U_C, X_B, X_C, L]
+  route: [input_minus_base_B, input_minus_base_C, both_X_B, both_X_C]
+  response: [R_difference]
+  harmonic: [Transformer_reconstruction, Transformer_U_H, X_H, X_H_minus_N]
+stable: simultaneous_95_excludes_zero_and_all_seeds_agree
+tolerance: {forecast: [0.0002, 0.0001], native: [0.00002, 0.0005], identity: 1.0e-10}

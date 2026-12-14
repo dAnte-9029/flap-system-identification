@@ -1,0 +1,14 @@
+{
+  "PLAN.md": "3ca82817f85c0320528b1e18c8b4108e5eae10349568ced7c601e19c690d561f",
+  "audit_stats.py": "03ec11ba6f671152c00c389be8060cb5e5778ce0723974b6971ba275340fba4f",
+  "common15.py": "11f99cbf2ea74e1d71caedf654dd78bc6112639582eb5bdb1e5cf1fa55c39532",
+  "dynamics.py": "674ef0d599f704eeb9de6f0159970dc5cfdd4f9e7bd0ac6bfd9774c5b8a60586",
+  "geometry.py": "a7834502a9e62ce65bc8528fbedb6f7332b75eb5bb02fae3597b4a8b83d32054",
+  "independent.py": "26c7ed47b8d3ca71f32ffd84551b1624f363f929a53d1cbd0c88608a17042106",
+  "measure.py": "e8dfa5a47f7cb36b05ca9bdf43b22b8ff186aaa0385a1810ab7323d06e0a4f9f",
+  "paired15.py": "1661185b23cb05952f2a4c85100119d9f3272bbfa2d3cb3c12c15ba8e63d929d",
+  "replay.py": "50dc95aa47cf1fe99b0855d8b8d43ccdcc4e4863ef7d9b92d14c29fd058c67c6",
+  "research.yaml": "66af64a7e2245e2b6cac6a19065061a7c6554c435def1f36f4f833e53c07a7e0",
+  "run.py": "85ae43227f90cb5dac80b2f172dc3e3f6aa90e9ea902f498bf5ae0d7effda2db",
+  "scoped.py": "2fd728a0cd2df3023cfaeb049ca143e9a9754d4a87be32bbffefc9e33fecc352"
+}

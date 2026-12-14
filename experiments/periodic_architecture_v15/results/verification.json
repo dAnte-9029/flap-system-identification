@@ -1,0 +1,422 @@
+{
+  "baseline": "d2464239563475fa12e13e9ab9631747e278563a",
+  "code": {
+    "../controlled_slow_fast_v1/backbones.py": "9bd102005daf48401358fa951d286ddcb96a9e9db2b47ce738f6f73bcaee681f",
+    "../periodic_architecture_v1/prepare.py": "6504d571b0bec50b3e4ded1c6913c9ac31efb3ab75c13d747e04d22ef3bd14a8",
+    "../periodic_architecture_v14/loss14.py": "c7f77ab34e1919690cfb0d22b603e3d1b09d71b4486f0bb7b7033f2af571c4de",
+    "../periodic_architecture_v2/learner.py": "6d7833e17c03bc03eaa8872693e8f2743aca12285b81483ca90fad0b42ba79f3",
+    "../periodic_architecture_v8/diagnostics.py": "0fd0c948346e9e9cf9512b3d01d036e79d471b6cd744a947248d2f171d33135d",
+    "../periodic_architecture_v9/e7/analyze.py": "3ef50c208bf366a2b3fa73de7d582b660ef6d2697ceb15090a266b1039dae243",
+    "audit_stats.py": "03ec11ba6f671152c00c389be8060cb5e5778ce0723974b6971ba275340fba4f",
+    "common15.py": "11f99cbf2ea74e1d71caedf654dd78bc6112639582eb5bdb1e5cf1fa55c39532",
+    "dynamics.py": "674ef0d599f704eeb9de6f0159970dc5cfdd4f9e7bd0ac6bfd9774c5b8a60586",
+    "geometry.py": "a7834502a9e62ce65bc8528fbedb6f7332b75eb5bb02fae3597b4a8b83d32054",
+    "independent.py": "26c7ed47b8d3ca71f32ffd84551b1624f363f929a53d1cbd0c88608a17042106",
+    "measure.py": "e8dfa5a47f7cb36b05ca9bdf43b22b8ff186aaa0385a1810ab7323d06e0a4f9f",
+    "paired15.py": "1661185b23cb05952f2a4c85100119d9f3272bbfa2d3cb3c12c15ba8e63d929d",
+    "release.py": "a29614a1727707b1dd5b2c8fdda500d6a592584cbf317efab745fe93294e7640",
+    "replay.py": "50dc95aa47cf1fe99b0855d8b8d43ccdcc4e4863ef7d9b92d14c29fd058c67c6",
+    "research.yaml": "66af64a7e2245e2b6cac6a19065061a7c6554c435def1f36f4f833e53c07a7e0",
+    "run.py": "85ae43227f90cb5dac80b2f172dc3e3f6aa90e9ea902f498bf5ae0d7effda2db",
+    "scoped.py": "2fd728a0cd2df3023cfaeb049ca143e9a9754d4a87be32bbffefc9e33fecc352"
+  },
+  "members": 6,
+  "plan": "438bd405c839862bea5d2b7cd8b18fdfd708a74f",
+  "populations": {
+    "development": {
+      "clocks": {
+        "lag": [
+          0.0,
+          0.02956899999998086
+        ],
+        "period": [
+          0.19554371816886373,
+          0.5869974972931686
+        ]
+      },
+      "conditions": 108,
+      "coverage": [
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "v",
+          "first_max": 1.615825,
+          "first_median": 1.316703,
+          "first_min": 1.250499,
+          "flights": 27,
+          "nodes": null,
+          "points": 99726,
+          "short_nodes": null,
+          "stage": "E23",
+          "total": 285099,
+          "windows": 2851
+        },
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "v",
+          "first_max": 1.615825,
+          "first_median": 1.31669,
+          "first_min": 1.250499,
+          "flights": 27,
+          "nodes": null,
+          "points": 98411,
+          "short_nodes": null,
+          "stage": "E24",
+          "total": 285099,
+          "windows": 2805
+        },
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "v",
+          "first_max": null,
+          "first_median": null,
+          "first_min": null,
+          "flights": 27,
+          "nodes": 282249.0,
+          "points": 37403,
+          "short_nodes": 37093.0,
+          "stage": "E22_prefix",
+          "total": 285099,
+          "windows": 2851
+        },
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "w",
+          "first_max": 1.610897,
+          "first_median": 1.297918,
+          "first_min": 1.229588,
+          "flights": 27,
+          "nodes": null,
+          "points": 200295,
+          "short_nodes": null,
+          "stage": "E23",
+          "total": 569873,
+          "windows": 2851
+        },
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "w",
+          "first_max": 1.610897,
+          "first_median": 1.29782,
+          "first_min": 1.229588,
+          "flights": 27,
+          "nodes": null,
+          "points": 197657,
+          "short_nodes": null,
+          "stage": "E24",
+          "total": 569873,
+          "windows": 2805
+        },
+        {
+          "all_flights": 27,
+          "all_windows": 2851,
+          "channel": "w",
+          "first_max": null,
+          "first_median": null,
+          "first_min": null,
+          "flights": 27,
+          "nodes": 282249.0,
+          "points": 76724,
+          "short_nodes": 37096.0,
+          "stage": "E22_prefix",
+          "total": 569873,
+          "windows": 2851
+        }
+      ],
+      "duplicate_keys": 0,
+      "e24_windows": 2805,
+      "flights": 27,
+      "independent": {
+        "changed_labels_windows": 32,
+        "crossing_points": 8050,
+        "flight": "b9b276a937ef21b53dc65c8f8cdeb72063f754c0aa9b7a15448580fedd3e9933:1",
+        "mask_match": true,
+        "maxima": {
+          "E22": 1.0658141036401503e-14,
+          "E23": 4.6074255521944e-15,
+          "E24": 3.7192471324942744e-15,
+          "continuous": 1.4210854715202004e-14,
+          "harmonic": 4.873879078104437e-14
+        },
+        "observed_exact": 0,
+        "sentinel": true,
+        "synthetic_exact": true
+      },
+      "intervention": {
+        "endpoint_errors": [
+          {
+            "tcn_A": 2.445428554098683e-07,
+            "tcn_D": 4.174958013851426e-12,
+            "transformer_A": 6.696309843290393e-07,
+            "transformer_D": 2.99808753669549e-12
+          },
+          {
+            "tcn_A": 4.3939907201639983e-07,
+            "tcn_D": 3.858359866413391e-12,
+            "transformer_A": 6.825622218542549e-07,
+            "transformer_D": 4.554310975655312e-12
+          },
+          {
+            "tcn_A": 2.3506548130214355e-07,
+            "tcn_D": 4.741145627137899e-12,
+            "transformer_A": 7.786505941131949e-07,
+            "transformer_D": 3.2457295586017093e-12
+          }
+        ],
+        "recovered": [],
+        "seconds": 85.5505604352802,
+        "tests": {
+          "tcn": {
+            "cache_storage_disjoint": true,
+            "first_increment_exact": true,
+            "late_labels_invariant": true,
+            "permutation_exact": true,
+            "zero_exact": true
+          },
+          "transformer": {
+            "cache_storage_disjoint": true,
+            "first_increment_exact": true,
+            "late_labels_invariant": true,
+            "permutation_exact": true,
+            "zero_exact": true
+          }
+        }
+      },
+      "member_window_conditions": 307356,
+      "missing_members": [],
+      "nonfinite": 0,
+      "statistics": {
+        "harmonic": 2.8449465006019636e-16,
+        "main": 1.0427314393879339e-16,
+        "response": 9.27534958561349e-17,
+        "route": 9.86623976961809e-17
+      },
+      "verdicts": {
+        "harmonic": {
+          "negative": 4,
+          "positive": 2,
+          "unresolved": 2
+        },
+        "main": {
+          "negative": 7,
+          "positive": 0,
+          "unresolved": 3
+        },
+        "response": {
+          "negative": 0,
+          "positive": 2,
+          "unresolved": 0
+        },
+        "route": {
+          "negative": 3,
+          "positive": 1,
+          "unresolved": 4
+        }
+      },
+      "windows": 2851
+    },
+    "historical_holdout": {
+      "clocks": {
+        "lag": [
+          0.0,
+          0.029643999999990456
+        ],
+        "period": [
+          0.1946430519034834,
+          0.5984140654590533
+        ]
+      },
+      "conditions": 108,
+      "coverage": [
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "v",
+          "first_max": 1.616414,
+          "first_median": 1.3164805,
+          "first_min": 1.231658,
+          "flights": 28,
+          "nodes": null,
+          "points": 118312,
+          "short_nodes": null,
+          "stage": "E23",
+          "total": 338197,
+          "windows": 3382
+        },
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "v",
+          "first_max": 1.616011,
+          "first_median": 1.310115,
+          "first_min": 1.231658,
+          "flights": 28,
+          "nodes": null,
+          "points": 116142,
+          "short_nodes": null,
+          "stage": "E24",
+          "total": 338197,
+          "windows": 3306
+        },
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "v",
+          "first_max": null,
+          "first_median": null,
+          "first_min": null,
+          "flights": 28,
+          "nodes": 334818.0,
+          "points": 44145,
+          "short_nodes": 43805.0,
+          "stage": "E22_prefix",
+          "total": 338197,
+          "windows": 3382
+        },
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "w",
+          "first_max": 1.608527,
+          "first_median": 1.2919,
+          "first_min": 1.226729,
+          "flights": 28,
+          "nodes": null,
+          "points": 237576,
+          "short_nodes": null,
+          "stage": "E23",
+          "total": 675864,
+          "windows": 3382
+        },
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "w",
+          "first_max": 1.608527,
+          "first_median": 1.291799,
+          "first_min": 1.226729,
+          "flights": 28,
+          "nodes": null,
+          "points": 233222,
+          "short_nodes": null,
+          "stage": "E24",
+          "total": 675864,
+          "windows": 3306
+        },
+        {
+          "all_flights": 28,
+          "all_windows": 3382,
+          "channel": "w",
+          "first_max": null,
+          "first_median": null,
+          "first_min": null,
+          "flights": 28,
+          "nodes": 334818.0,
+          "points": 90691,
+          "short_nodes": 43802.0,
+          "stage": "E22_prefix",
+          "total": 675864,
+          "windows": 3382
+        }
+      ],
+      "duplicate_keys": 0,
+      "e24_windows": 3306,
+      "flights": 28,
+      "independent": {
+        "changed_labels_windows": 32,
+        "crossing_points": 11228,
+        "flight": "8a6e4d12518dc16ec397388842a77962805057279abc620a720f4f0b8c76321b:1",
+        "mask_match": true,
+        "maxima": {
+          "E22": 1.0658141036401503e-14,
+          "E23": 7.438494264988549e-15,
+          "E24": 7.105427357601002e-15,
+          "continuous": 1.4210854715202004e-14,
+          "harmonic": 9.875433804040767e-14
+        },
+        "observed_exact": 2,
+        "sentinel": true,
+        "synthetic_exact": true
+      },
+      "intervention": {
+        "endpoint_errors": [
+          {
+            "tcn_A": 3.92197912479908e-07,
+            "tcn_D": 1.1025988878431842e-12,
+            "transformer_A": 7.633716364030541e-07,
+            "transformer_D": 3.1900194833768547e-12
+          },
+          {
+            "tcn_A": 2.5477009035768106e-07,
+            "tcn_D": 1.5981792712144172e-12,
+            "transformer_A": 1.26723136045781e-06,
+            "transformer_D": 2.073148998391755e-12
+          },
+          {
+            "tcn_A": 3.8551248215945577e-07,
+            "tcn_D": 1.385548143231774e-12,
+            "transformer_A": 1.2456327040943904e-06,
+            "transformer_D": 3.345894145512923e-12
+          }
+        ],
+        "recovered": [],
+        "seconds": 89.86486560013145,
+        "tests": {
+          "tcn": {
+            "cache_storage_disjoint": true,
+            "first_increment_exact": true,
+            "late_labels_invariant": true,
+            "permutation_exact": true,
+            "zero_exact": true
+          },
+          "transformer": {
+            "cache_storage_disjoint": true,
+            "first_increment_exact": true,
+            "late_labels_invariant": true,
+            "permutation_exact": true,
+            "zero_exact": true
+          }
+        }
+      },
+      "member_window_conditions": 364344,
+      "missing_members": [],
+      "nonfinite": 0,
+      "statistics": {
+        "harmonic": 1.1102230246251565e-16,
+        "main": 1.1438332919722072e-16,
+        "response": 9.942133921692076e-17,
+        "route": 9.71445146547012e-17
+      },
+      "verdicts": {
+        "harmonic": {
+          "negative": 2,
+          "positive": 1,
+          "unresolved": 5
+        },
+        "main": {
+          "negative": 2,
+          "positive": 0,
+          "unresolved": 8
+        },
+        "response": {
+          "negative": 0,
+          "positive": 2,
+          "unresolved": 0
+        },
+        "route": {
+          "negative": 2,
+          "positive": 1,
+          "unresolved": 5
+        }
+      },
+      "windows": 3382
+    }
+  },
+  "sealed_access": false,
+  "training": 0,
+  "verified": true
+}
