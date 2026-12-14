@@ -545,7 +545,9 @@ def plot(frames, ref):
     for j, label in enumerate(("弱档", "强档")):
         x = np.arange(4)+(j-.5)*.34
         bars = ax.bar(x, ref["tau"][j], color=colors[j], label=label, width=.32)
-        ax.bar_label(bars, fmt="%.2f", fontsize=9, padding=2)
+        ax.bar_label(bars, labels=["", *[f"{v:.2f}" for v in ref["tau"][j, 1:]]],
+                     fontsize=9, label_type="center", color="white")
+    ax.text(0, .18, "0.00", ha="center", fontsize=9)
     ax.axhline(Q, ls="--", color="#333b45", label="目标 3.5°")
     ax.set_xticks(range(4), list(LABELS))
     ax.set_ylim(0, 10.4)
