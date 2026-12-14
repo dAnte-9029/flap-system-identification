@@ -1,0 +1,28 @@
+{
+  "dataset": "trajectory_v3_september_expanded",
+  "manifest_sha256": "46b50d0b23a32b40339a4c07526711d0ff88b55584d309a56807c56905d2817e",
+  "train_sha256": "cd95d9db29cfe741c2929d8730fbd09b26fafcc54107f5faa3cd9d49e861e46e",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18
+  ],
+  "flights": 41,
+  "phase": {
+    "definition": "logged wing_phase zero; Hall consistency is checked separately",
+    "installation_consistency": "not_confirmed",
+    "status": "unconfirmed_physical_pose"
+  },
+  "frequency": {
+    "column": "flap_frequency_hz",
+    "ratio": 7.909090995788574,
+    "rescaling": "none; September logged ratio, not April ratio8"
+  },
+  "core": 295259,
+  "split_disjoint": true
+}
