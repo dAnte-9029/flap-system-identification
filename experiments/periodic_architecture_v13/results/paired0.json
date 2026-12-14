@@ -1,0 +1,7 @@
+{
+  "../periodic_architecture_v13/audit13.py": "a98608d8b7da5957d837cc699216aaf217db5e56104b0c55a820c78841b6eff5",
+  "../periodic_architecture_v13/fit13.py": "b14eeb0286a9dfbd6db72493fc68de5f53db645ea6e99b799728f90f6f83a24f",
+  "../periodic_architecture_v13/results/baseline0.csv": "16841627d3fa47cbbaab583550a1d252888e133d664dd8491bdc544b7f46f5ff",
+  "../periodic_architecture_v13/results/initial0.csv": "bab01727f9f197554b0d9b50c7091c958c539a00672be0968a15c78b398798bc",
+  "../periodic_architecture_v13/schedule16.py": "d57d9cba1c428d99276fa37bf8ca2eacdd4d9653f8f3672c1e6c44e85f0d6185"
+}

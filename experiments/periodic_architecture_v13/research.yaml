@@ -1,0 +1,47 @@
+revision: bc76f816b34c172f4c7084bad32439348563ed40
+baseline: 11fdb5960ece4cc855409ec10ff8b24d50730e2c
+dataset: velocity_rate_multistep_v1
+arm: C1
+history_initial_target: [RAW, RAW, RAW]
+phase: native log FLAP_RATIO E7 primary only for scoring
+partitions: {train: [93, 10383], validation: [27, 2851]}
+sealed_access: false
+historical_access: false
+history_steps: 21
+train_steps: 100
+forecast_steps: 100
+dt: 0.02
+axes: [vN, vE, vD, p, q, r]
+seeds: [17, 29, 43]
+E15: [mlp, gru, lstm, tcn, transformer]
+E16: {networks: [tcn, transformer], variants: [PoolH, PoolR, PoolBoth], reference: Full}
+E17: {networks: [gru, lstm], variants: [Current, Mean, Separate], reference: RU, lags: [1,4,8,16], rng_offset: 13000, width: 12}
+batch: 256
+epochs: 144
+updates: 5904
+optimizer: AdamW_fused
+weight_decay: 0.0001
+clip: 5
+lr_endpoints: {48: 0.001, 80: 0.0003, 112: 0.0001, 144: 0.00003}
+selection: minimum flight-equal native own-horizon normalized MSE
+bootstrap: {seed: 17, draws: 10000, unit: flight, ci: 0.95, simultaneous: max_abs_centered_sd}
+primary: {vN: slow, vE: slow, vD: fixed, q: fixed}
+families: {F15: 12, F16: 24, F16I: 8, F17: 24, F17P: 4}
+definitions:
+  F15: lead minus MLP horizontal or each RU harmonic, negative, exploratory
+  F16: each Pool minus Full, positive
+  F16I: Both - H - R + Full, two sided
+  conditional: Both - R and Both - H
+  F17: Separate minus each of Mean Current RU, negative
+  F17P: harmonic percent RMSE change Separate vs RU
+  rules: PLAN.md section 4 in full, MSE primary, simultaneous excludes zero and strict seed unanimity
+  preservation: {upper_and_all_seeds_below_pct: 5, sensitivity: [0,2,10]}
+  gap_ratio: only stable F15 with positive G in every bootstrap replicate
+  secondary: six full axes, velocity, rate, raw hold normalized score, E7 five plus ten, vD1 q2 complex and adjacent
+  groups: [flight, flight_date, seed, leave_one_flight_out, extreme_flights]
+  figures: paired pointwise 95 percent RMSE change vs Full or RU; independent Separate comparisons; split slow and fixed
+  intervention: first 256 train histories, full rollout per layer RMS over all steps
+tolerance:
+  forecast: [0.0002, 0.0001]
+  native: [0.00002, 0.0005]
+  identity: 1.0e-10

@@ -1,0 +1,100 @@
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v13/experiments/periodic_architecture_v13/run.py", line 86, in <module>
+    remaining()
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v13/experiments/periodic_architecture_v13/schedule16.py", line 21, in remaining
+    from run import freeze,idle
+ImportError: cannot import name 'freeze' from 'run' (/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v13/experiments/periodic_architecture_v11/run.py)
+gru_C1_29_n100 0.0
+tcn_C1_29_n100 0.0
+mlp_C1_17_n100 0.0
+mlp_C1_43_n100 0.0
+lstm_C1_17_n100 0.0
+lstm_C1_43_n100 0.0
+transformer_C1_17_n100 0.0
+transformer_C1_43_n100 0.0
+start transformer_PoolH_17 Mon Dec 14 15:58:38 2026
+finish transformer_PoolH_17 Mon Dec 14 16:05:00 2026
+waiting for free GPU 1 Mon Dec 14 16:05:00 2026
+waiting for free GPU 1 Mon Dec 14 16:06:00 2026
+waiting for free GPU 1 Mon Dec 14 16:07:00 2026
+waiting for free GPU 1 Mon Dec 14 16:08:00 2026
+waiting for free GPU 1 Mon Dec 14 16:09:01 2026
+waiting for free GPU 1 Mon Dec 14 16:10:01 2026
+waiting for free GPU 1 Mon Dec 14 16:11:01 2026
+waiting for free GPU 1 Mon Dec 14 16:12:01 2026
+waiting for free GPU 1 Mon Dec 14 16:13:01 2026
+waiting for free GPU 1 Mon Dec 14 16:14:01 2026
+waiting for free GPU 1 Mon Dec 14 16:15:01 2026
+waiting for free GPU 1 Mon Dec 14 16:16:01 2026
+waiting for free GPU 1 Mon Dec 14 16:17:01 2026
+waiting for free GPU 1 Mon Dec 14 16:18:01 2026
+waiting for free GPU 1 Mon Dec 14 16:19:01 2026
+waiting for free GPU 1 Mon Dec 14 16:20:01 2026
+waiting for free GPU 1 Mon Dec 14 16:21:01 2026
+waiting for free GPU 1 Mon Dec 14 16:22:01 2026
+waiting for free GPU 1 Mon Dec 14 16:23:01 2026
+waiting for free GPU 1 Mon Dec 14 16:24:01 2026
+waiting for free GPU 1 Mon Dec 14 16:25:01 2026
+waiting for free GPU 1 Mon Dec 14 16:26:02 2026
+waiting for free GPU 1 Mon Dec 14 16:27:02 2026
+waiting for free GPU 1 Mon Dec 14 16:28:02 2026
+waiting for free GPU 1 Mon Dec 14 16:29:02 2026
+waiting for free GPU 1 Mon Dec 14 16:30:02 2026
+waiting for free GPU 1 Mon Dec 14 16:31:02 2026
+waiting for free GPU 1 Mon Dec 14 16:32:02 2026
+waiting for free GPU 1 Mon Dec 14 16:33:02 2026
+waiting for free GPU 1 Mon Dec 14 16:34:02 2026
+waiting for free GPU 1 Mon Dec 14 16:35:02 2026
+waiting for free GPU 1 Mon Dec 14 16:36:02 2026
+waiting for free GPU 1 Mon Dec 14 16:37:02 2026
+waiting for free GPU 1 Mon Dec 14 16:38:02 2026
+waiting for free GPU 1 Mon Dec 14 16:39:02 2026
+waiting for free GPU 1 Mon Dec 14 16:40:02 2026
+waiting for free GPU 1 Mon Dec 14 16:41:02 2026
+waiting for free GPU 1 Mon Dec 14 16:42:03 2026
+waiting for free GPU 1 Mon Dec 14 16:43:03 2026
+waiting for free GPU 1 Mon Dec 14 16:44:03 2026
+waiting for free GPU 1 Mon Dec 14 16:45:03 2026
+waiting for free GPU 1 Mon Dec 14 16:46:03 2026
+waiting for free GPU 1 Mon Dec 14 16:47:03 2026
+waiting for free GPU 1 Mon Dec 14 16:48:03 2026
+waiting for free GPU 1 Mon Dec 14 16:49:03 2026
+waiting for free GPU 1 Mon Dec 14 16:50:03 2026
+waiting for free GPU 1 Mon Dec 14 16:51:03 2026
+waiting for free GPU 1 Mon Dec 14 16:52:03 2026
+waiting for free GPU 1 Mon Dec 14 16:53:03 2026
+waiting for free GPU 1 Mon Dec 14 16:54:03 2026
+waiting for free GPU 1 Mon Dec 14 16:55:04 2026
+waiting for free GPU 1 Mon Dec 14 16:56:04 2026
+waiting for free GPU 1 Mon Dec 14 16:57:04 2026
+both GPUs occupied Mon Dec 14 16:58:07 2026
+both GPUs occupied Mon Dec 14 16:59:09 2026
+both GPUs occupied Mon Dec 14 17:00:10 2026
+both GPUs occupied Mon Dec 14 17:01:12 2026
+both GPUs occupied Mon Dec 14 17:02:13 2026
+both GPUs occupied Mon Dec 14 17:03:15 2026
+both GPUs occupied Mon Dec 14 17:04:16 2026
+both GPUs occupied Mon Dec 14 17:05:18 2026
+both GPUs occupied Mon Dec 14 17:06:19 2026
+both GPUs occupied Mon Dec 14 17:07:21 2026
+both GPUs occupied Mon Dec 14 17:08:22 2026
+both GPUs occupied Mon Dec 14 17:09:24 2026
+both GPUs occupied Mon Dec 14 17:10:25 2026
+both GPUs occupied Mon Dec 14 17:11:27 2026
+start transformer_PoolR_17 1 Mon Dec 14 20:03:50 2026
+start transformer_PoolBoth_17 0 Mon Dec 14 20:03:50 2026
+finish transformer_PoolBoth_17 0 0 Mon Dec 14 20:10:25 2026
+start tcn_PoolH_29 0 Mon Dec 14 20:10:25 2026
+finish transformer_PoolR_17 1 0 Mon Dec 14 20:10:38 2026
+start tcn_PoolR_29 1 Mon Dec 14 20:10:38 2026
+finish tcn_PoolH_29 0 0 Mon Dec 14 20:12:46 2026
+start tcn_PoolBoth_29 0 Mon Dec 14 20:12:46 2026
+finish tcn_PoolR_29 1 0 Mon Dec 14 20:13:16 2026
+start transformer_PoolH_43 1 Mon Dec 14 20:13:17 2026
+finish tcn_PoolBoth_29 0 0 Mon Dec 14 20:15:19 2026
+start transformer_PoolR_43 0 Mon Dec 14 20:15:19 2026
+finish transformer_PoolH_43 1 0 Mon Dec 14 20:19:27 2026
+start transformer_PoolBoth_43 1 Mon Dec 14 20:19:27 2026
+finish transformer_PoolR_43 0 0 Mon Dec 14 20:21:45 2026
+finish transformer_PoolBoth_43 1 0 Mon Dec 14 20:26:12 2026
+remaining16 wall 1341.2412857944146 cpu 1.188708693

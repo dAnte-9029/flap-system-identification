@@ -1,0 +1,48 @@
+start tcn_PoolH_17 Mon Dec 14 14:17:40 2026
+finish tcn_PoolH_17 0 Mon Dec 14 14:20:03 2026
+start tcn_PoolR_17 Mon Dec 14 14:20:03 2026
+finish tcn_PoolR_17 0 Mon Dec 14 14:22:39 2026
+start tcn_PoolBoth_17 Mon Dec 14 14:22:39 2026
+finish tcn_PoolBoth_17 0 Mon Dec 14 14:26:03 2026
+waiting for free GPU 1 Mon Dec 14 14:26:03 2026
+waiting for free GPU 1 Mon Dec 14 14:27:03 2026
+waiting for free GPU 1 Mon Dec 14 14:28:03 2026
+waiting for free GPU 1 Mon Dec 14 14:29:03 2026
+waiting for free GPU 1 Mon Dec 14 14:30:03 2026
+waiting for free GPU 1 Mon Dec 14 14:31:03 2026
+waiting for free GPU 1 Mon Dec 14 14:32:04 2026
+waiting for free GPU 1 Mon Dec 14 14:33:04 2026
+waiting for free GPU 1 Mon Dec 14 14:34:04 2026
+waiting for free GPU 1 Mon Dec 14 14:35:04 2026
+waiting for free GPU 1 Mon Dec 14 14:36:04 2026
+start transformer_PoolH_29 Mon Dec 14 14:37:04 2026
+finish transformer_PoolH_29 0 Mon Dec 14 14:43:56 2026
+start transformer_PoolR_29 Mon Dec 14 14:43:56 2026
+finish transformer_PoolR_29 0 Mon Dec 14 14:50:45 2026
+start transformer_PoolBoth_29 Mon Dec 14 14:50:45 2026
+finish transformer_PoolBoth_29 0 Mon Dec 14 14:57:32 2026
+start tcn_PoolH_43 Mon Dec 14 14:57:32 2026
+finish tcn_PoolH_43 0 Mon Dec 14 14:59:55 2026
+start tcn_PoolR_43 Mon Dec 14 14:59:55 2026
+finish tcn_PoolR_43 0 Mon Dec 14 15:02:32 2026
+start tcn_PoolBoth_43 Mon Dec 14 15:02:32 2026
+finish tcn_PoolBoth_43 0 Mon Dec 14 15:05:09 2026
+start gru_Current_17 Mon Dec 14 15:05:09 2026
+finish gru_Current_17 0 Mon Dec 14 15:06:37 2026
+start gru_Mean_17 Mon Dec 14 15:06:37 2026
+finish gru_Mean_17 0 Mon Dec 14 15:08:07 2026
+start gru_Separate_17 Mon Dec 14 15:08:08 2026
+finish gru_Separate_17 0 Mon Dec 14 15:09:35 2026
+start lstm_Current_29 Mon Dec 14 15:09:35 2026
+finish lstm_Current_29 0 Mon Dec 14 15:11:02 2026
+start lstm_Mean_29 Mon Dec 14 15:11:02 2026
+finish lstm_Mean_29 0 Mon Dec 14 15:12:33 2026
+start lstm_Separate_29 Mon Dec 14 15:12:33 2026
+finish lstm_Separate_29 0 Mon Dec 14 15:14:00 2026
+start gru_Current_43 Mon Dec 14 15:14:00 2026
+finish gru_Current_43 0 Mon Dec 14 15:15:28 2026
+start gru_Mean_43 Mon Dec 14 15:15:28 2026
+finish gru_Mean_43 0 Mon Dec 14 15:16:58 2026
+start gru_Separate_43 Mon Dec 14 15:16:58 2026
+finish gru_Separate_43 0 Mon Dec 14 15:18:25 2026
+queue wall 3645.2929256865755 cpu 0.994747382

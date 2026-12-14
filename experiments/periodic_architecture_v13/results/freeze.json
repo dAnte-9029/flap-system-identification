@@ -1,0 +1,16 @@
+{
+  "../periodic_architecture_v13/PLAN.md": "899a0feaa69f50800023fe56a318c5cc460bd08787f75069ae0cc37f43fe01c9",
+  "../periodic_architecture_v13/analysis13.py": "f034b7383c4b46ab36617b7addfc9c590c495b41c052e4794e3974065c91e18a",
+  "../periodic_architecture_v13/audit13.py": "b1c5b5f9d90fd3143af8c40468ee9794afcdc143f0c349af8babc6d9321d1a70",
+  "../periodic_architecture_v13/base13.py": "a90b3dff9da2a2cafe84635c25a03493f682766a30465f4f38ce3c8d12027ef9",
+  "../periodic_architecture_v13/fit13.py": "446a54976a5ddf4abc416f55718a7a5f4d162524b1dc7bbe6d79f3c49f6b45ab",
+  "../periodic_architecture_v13/models13.py": "4704f25c29b3ba1e14f19cdb715970cf4a40edf264edbe766271e78cffb3050a",
+  "../periodic_architecture_v13/research.yaml": "73b8866a7a7dee4d5ee30fa2aab55322f12082fa59600c34402969bafde27cd6",
+  "../periodic_architecture_v13/results/anchors.json": "87fab70e203d837736152c50db46c8071c833ecfabb5935274cdba71dc79895b",
+  "../periodic_architecture_v13/results/data.json": "6c1d089de991c3e8889ac7dc92965c17436366a883315f20baeeff02e3e76fda",
+  "../periodic_architecture_v13/results/e15.parquet": "cb41518678a12fdc4a758f2272a1c35544372165d35c0ff7e8837bf67c239e47",
+  "../periodic_architecture_v13/results/matrix.csv": "65d9862454bf70d59474fea5370b67d23d29697eb594a6c03009a58fe7e5527f",
+  "../periodic_architecture_v13/results/smoke.csv": "8b0553ee95641f94ebf5e20e405c8a0e43463a3963fba6c9801d664c82f15b2c",
+  "../periodic_architecture_v13/smoke.py": "4846d94ad0a265cc3c5999bbbd9da623ca667a94f4a6449557db51d47ffa4b5a",
+  "../periodic_architecture_v13/test_phase13.py": "4a38a9edaa555d8b0c32dde949ff3e17be25467baacfd97b49fb5db7883e9ef1"
+}

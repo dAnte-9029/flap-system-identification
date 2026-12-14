@@ -1,0 +1,37 @@
+    network  variant axis family  estimate    sim_lo    sim_hi  stable seed_sensitive
+        tcn    PoolH   vN    F16 -0.010169 -0.027671  0.007333     0.0          False
+        tcn    PoolR   vN    F16 -0.012061 -0.034744  0.010621     0.0          False
+        tcn PoolBoth   vN    F16 -0.011850 -0.042501  0.018801     0.0           True
+transformer    PoolH   vN    F16  0.007993 -0.002843  0.018828     0.0          False
+transformer    PoolR   vN    F16  0.013057 -0.001889  0.028003     0.0           True
+transformer PoolBoth   vN    F16  0.009087 -0.009904  0.028079     0.0          False
+        tcn    PoolH   vE    F16  0.005021 -0.005747  0.015790     0.0          False
+        tcn    PoolR   vE    F16  0.009339 -0.006054  0.024731     0.0          False
+        tcn PoolBoth   vE    F16  0.007410 -0.008725  0.023545     0.0          False
+transformer    PoolH   vE    F16  0.001239 -0.008819  0.011297     0.0           True
+transformer    PoolR   vE    F16  0.000565 -0.016785  0.017914     0.0           True
+transformer PoolBoth   vE    F16  0.000543 -0.014781  0.015867     0.0           True
+        tcn    PoolH   vD    F16 -0.000055 -0.000424  0.000313     0.0           True
+        tcn    PoolR   vD    F16  0.001385  0.000456  0.002313     1.0          False
+        tcn PoolBoth   vD    F16  0.001346  0.000399  0.002293     1.0          False
+transformer    PoolH   vD    F16  0.001334  0.000314  0.002353     1.0          False
+transformer    PoolR   vD    F16  0.003262  0.001881  0.004643     1.0          False
+transformer PoolBoth   vD    F16  0.003517  0.001327  0.005707     1.0          False
+        tcn    PoolH    q    F16 -0.000787 -0.001779  0.000204     0.0          False
+        tcn    PoolR    q    F16  0.001040 -0.000353  0.002433     0.0          False
+        tcn PoolBoth    q    F16  0.000602 -0.000684  0.001888     0.0           True
+transformer    PoolH    q    F16  0.000801 -0.000140  0.001742     0.0          False
+transformer    PoolR    q    F16  0.007022  0.004044  0.010001     1.0          False
+transformer PoolBoth    q    F16  0.005242  0.002633  0.007851     1.0          False
+        tcn PoolBoth   vN   F16I  0.010381 -0.009120  0.029881     0.0          False
+transformer PoolBoth   vN   F16I -0.011962 -0.021826 -0.002097     0.0           True
+        tcn PoolBoth   vE   F16I -0.006951 -0.016421  0.002520     0.0           True
+transformer PoolBoth   vE   F16I -0.001261 -0.012044  0.009522     0.0           True
+        tcn PoolBoth   vD   F16I  0.000017 -0.000444  0.000477     0.0           True
+transformer PoolBoth   vD   F16I -0.001078 -0.002115 -0.000041    -1.0          False
+        tcn PoolBoth    q   F16I  0.000349 -0.000367  0.001066     0.0           True
+transformer PoolBoth    q   F16I -0.002582 -0.003685 -0.001478     0.0           True
+score wall 11.186391504481435 cpu 11.824121274
+{'bootstrap': 4.753142324176451e-16, 'new': 1.8207657603852567e-14, 'closure': 4.440892098500626e-16, 'polar': 2.498001805406602e-16}
+verify wall 0.6997770108282566 cpu 1.49467593
+figures wall 0.6720209382474422 cpu 0.798201037
