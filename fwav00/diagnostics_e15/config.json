@@ -1,0 +1,188 @@
+{
+  "baseline": "f440c43",
+  "protocol": "c4e9db4",
+  "code": "eaa578f2e4f60daed4b0252a9b99c630dca97cae",
+  "command": "OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=/tmp/fwav00-mpl /home/zn/anaconda3/envs/flap-train-gpu/bin/python fwav00/e15_gain.py",
+  "verify_argument": "--verify",
+  "numpy": "1.26.0",
+  "scipy": "1.15.3",
+  "rng": "NumPy PCG64",
+  "seed_sequence": [
+    150015,
+    "r",
+    "stream"
+  ],
+  "r": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "streams": [
+    "train",
+    "evaluation",
+    "audit"
+  ],
+  "order": [
+    "C order: integers(2,size=512), normal(512,23), normal(512,41)",
+    "permutation of 128 zeros then 128 ones, normal(256,23), normal(256,10,3)",
+    "normal(256,3) for two mode offsets and one common offset"
+  ],
+  "layout": "23: z1,z2,z3,5*(zu,zd,zphi,zomega). 41: intent,10 exploration,10*(zd,zphi,zomega).",
+  "dt": 0.2,
+  "c": 1.5092307692307694,
+  "prefix_steps": 5,
+  "future_steps": 10,
+  "prior": [
+    0.5,
+    0.5
+  ],
+  "gains": [
+    0.28,
+    0.52
+  ],
+  "prefix": "sqrt(12)*z1,c*phi+3*z2,z3; u=3*zu",
+  "d_next": ".85*d+sqrt(1-.85**2)*zd",
+  "phi_next": ".6*phi+b*u+1.2*d_next+.9*zphi",
+  "omega_next": ".55*omega+.45*c*phi_next+2*zomega",
+  "nominal_gain": 0.4,
+  "feedback": "m+3*zu-.8*(phi-phi_nom)-.35*(omega-omega_nom), m=8+5*zm",
+  "plans": {
+    "A": [
+      10.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "B": [
+      18.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "C": [
+      10.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "D": [
+      18.0,
+      16.0,
+      16.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ]
+  },
+  "target": 3.5,
+  "goals": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "tolerance": 1e-09,
+  "solver": "SciPy L-BFGS-B with analytic gradient, minimum successful train NLL",
+  "starts": [
+    [
+      0.5,
+      0.2,
+      0.6,
+      2.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.75,
+      0.35,
+      0.45,
+      1.0,
+      0.8,
+      0.9
+    ]
+  ],
+  "bounds": [
+    [
+      0.05,
+      0.95
+    ],
+    [
+      0.02,
+      1.0
+    ],
+    [
+      0.02,
+      1.0
+    ],
+    [
+      0.1,
+      8.0
+    ],
+    [
+      0.001,
+      0.999
+    ],
+    [
+      0.001,
+      0.99
+    ]
+  ],
+  "options": {
+    "maxiter": 500,
+    "ftol": 1e-11,
+    "gtol": 1e-07,
+    "maxls": 50
+  },
+  "parameter_order": [
+    "a",
+    "b1",
+    "b2",
+    "sigma",
+    "lam",
+    "rho"
+  ],
+  "rate": "no intercept pooled OLS; xi variance = residual MSE",
+  "primary": "L_inc(X)-L_inc(H); mean and leave-max-out mean > tol, at least 16 positives; symmetric"
+}
