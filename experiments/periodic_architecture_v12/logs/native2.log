@@ -1,0 +1,2 @@
+development verified XI files 103
+{'orthogonal': 2.220446049250313e-15, 'closure': 8.881784197001252e-15, 'full_beats_samples_vw': [[285099, 18287, 244038], [569873, 18381, 490005]], 'energy': 5.440092820663267e-15, 'full': 0.0, 'E7': 4.091658389487852e-15, 'members': ['gru_C1_17_n100', 'tcn_C1_17_n100', 'gru_C1_29_n100', 'tcn_C1_29_n100', 'gru_C1_43_n100', 'tcn_C1_43_n100', 'mlp_C1_17_n100', 'mlp_C1_29_n100', 'mlp_C1_43_n100', 'lstm_C1_17_n100', 'lstm_C1_29_n100', 'lstm_C1_43_n100', 'transformer_C1_17_n100', 'transformer_C1_29_n100', 'transformer_C1_43_n100']}

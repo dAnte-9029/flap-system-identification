@@ -1,0 +1,1 @@
+development {'critical': {'P_log_high_low': 2.660976829656027, 'direct': 2.9117183915206426, 'interaction': 2.7072227526888786}, 'paired_max': 2.220446049250313e-16, 'partial_max': 4.198030811863873e-16, 'ratio_max': 1.7763568394002505e-15, 'members': 27, 'families': {'direct': 16, 'interaction': 8, 'P_log_high_low': 8}}

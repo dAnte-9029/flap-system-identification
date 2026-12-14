@@ -1,0 +1,194 @@
+{
+  "cache": {
+    "cache/development/matrix_coeff.npy": "b54339fce563e245e51f5bb6d1107cb6a1d76ab777f168806fcd1303a21f6902",
+    "cache/development/matrix_keys.parquet": "b759d9aa2baa95b924fdf65828b52eb69a97de1355f2917431d66abe32ed938a",
+    "cache/development/matrix_scores.npy": "aa4ab56a95e7abc34a2acbf519e871685281485160e0dee7d58c9cc78248e472",
+    "cache/development/old_coeff.npy": "0aa5201b6eafa16a18587730f4d6d31db1d719c0fed3f74daf33fc5271382c5e",
+    "cache/development/old_keys.parquet": "b759d9aa2baa95b924fdf65828b52eb69a97de1355f2917431d66abe32ed938a",
+    "cache/development/old_scores.npy": "69bda3aa7169ddb83a08823b98453a673673a9533bf0dc861ffdc735ed221cdd",
+    "cache/development/truth.parquet": "b689d4e0ca511ae28d3c1318233da3e47c79669f5d20e8e39ad06c75c7fd07af",
+    "cache/historical_holdout/matrix_coeff.npy": "499a3650e48fed4ee22ec5da3e0c5cecb751efcb3d058ded47841fe10a027f54",
+    "cache/historical_holdout/matrix_keys.parquet": "b1c4c5eef2d7fa29501ba9508f5fd51e72cdf579a3b532b80c2cad8bc4d59d28",
+    "cache/historical_holdout/matrix_scores.npy": "56bd6a60b53ef21f8d2a2b1c78f3463d9db370b74d78077ee2f255588cabae43",
+    "cache/historical_holdout/old_coeff.npy": "5c0db042d627f67886e62e1f08fd5879caeba5fc58253efc972188ce2ca3b882",
+    "cache/historical_holdout/old_keys.parquet": "b1c4c5eef2d7fa29501ba9508f5fd51e72cdf579a3b532b80c2cad8bc4d59d28",
+    "cache/historical_holdout/old_scores.npy": "ed572976b6f76e8a14e1038ebe10c2bfeee71ff71a178f3bbfd38e3412bd82a9",
+    "cache/historical_holdout/truth.parquet": "da70b80c2bd3551ac6acc7a36791af09248e86ed24908484f24ba74bbd65eb65"
+  },
+  "development": {
+    "e12": {
+      "coefficient": 7.105427357601002e-15,
+      "e9": 1.1102230246251565e-16,
+      "v7_rmse": 1.6653345369377348e-16
+    },
+    "matrix": {
+      "closure": 4.440892098500626e-16,
+      "complex_identity": 8.881784197001252e-15,
+      "counts": {
+        "P_log_high_low": 8,
+        "direct": 16,
+        "interaction": 8
+      }
+    },
+    "native": {
+      "E7": 4.091658389487852e-15,
+      "closure": 8.881784197001252e-15,
+      "energy": 5.440092820663267e-15,
+      "full": 0.0,
+      "full_beats_samples_vw": [
+        [
+          285099,
+          18287,
+          244038
+        ],
+        [
+          569873,
+          18381,
+          490005
+        ]
+      ],
+      "members": [
+        "gru_C1_17_n100",
+        "tcn_C1_17_n100",
+        "gru_C1_29_n100",
+        "tcn_C1_29_n100",
+        "gru_C1_43_n100",
+        "tcn_C1_43_n100",
+        "mlp_C1_17_n100",
+        "mlp_C1_29_n100",
+        "mlp_C1_43_n100",
+        "lstm_C1_17_n100",
+        "lstm_C1_29_n100",
+        "lstm_C1_43_n100",
+        "transformer_C1_17_n100",
+        "transformer_C1_29_n100",
+        "transformer_C1_43_n100"
+      ],
+      "orthogonal": 2.220446049250313e-15
+    },
+    "projection": {
+      "closure": 8.881784197001252e-15,
+      "full_beats_samples_vw": [
+        [
+          285099,
+          18287,
+          244038
+        ],
+        [
+          569873,
+          18381,
+          490005
+        ]
+      ],
+      "orthogonal": 2.220446049250313e-15,
+      "reused_max": 0.0
+    },
+    "verification": {
+      "critical": {
+        "P_log_high_low": 2.660976829656027,
+        "direct": 2.9117183915206426,
+        "interaction": 2.7072227526888786
+      },
+      "families": {
+        "P_log_high_low": 8,
+        "direct": 16,
+        "interaction": 8
+      },
+      "members": 27,
+      "paired_max": 2.220446049250313e-16,
+      "partial_max": 4.198030811863873e-16,
+      "ratio_max": 1.7763568394002505e-15
+    }
+  },
+  "historical_holdout": {
+    "e12": {
+      "coefficient": 5.329070518200751e-15,
+      "e9": 1.249000902703301e-16,
+      "v7_rmse": 2.220446049250313e-16
+    },
+    "matrix": {
+      "closure": 8.881784197001252e-16,
+      "complex_identity": 5.329070518200751e-15,
+      "counts": {
+        "P_log_high_low": 8,
+        "direct": 16,
+        "interaction": 8
+      }
+    },
+    "native": {
+      "E7": 3.172165535139677e-15,
+      "closure": 1.4210854715202004e-14,
+      "energy": 2.8033131371785203e-15,
+      "full": 0.0,
+      "full_beats_samples_vw": [
+        [
+          338197,
+          21850,
+          288991
+        ],
+        [
+          675864,
+          21971,
+          580425
+        ]
+      ],
+      "members": [
+        "gru_C1_17_n100",
+        "tcn_C1_17_n100",
+        "gru_C1_29_n100",
+        "tcn_C1_29_n100",
+        "gru_C1_43_n100",
+        "tcn_C1_43_n100",
+        "mlp_C1_17_n100",
+        "mlp_C1_29_n100",
+        "mlp_C1_43_n100",
+        "lstm_C1_17_n100",
+        "lstm_C1_29_n100",
+        "lstm_C1_43_n100",
+        "transformer_C1_17_n100",
+        "transformer_C1_29_n100",
+        "transformer_C1_43_n100"
+      ],
+      "orthogonal": 2.6645352591003757e-15
+    },
+    "projection": {
+      "closure": 1.4210854715202004e-14,
+      "full_beats_samples_vw": [
+        [
+          338197,
+          21850,
+          288991
+        ],
+        [
+          675864,
+          21971,
+          580425
+        ]
+      ],
+      "orthogonal": 2.6645352591003757e-15,
+      "reused_max": 0.0
+    },
+    "verification": {
+      "critical": {
+        "P_log_high_low": 2.6705888188532794,
+        "direct": 2.8514805105206027,
+        "interaction": 2.673949870746062
+      },
+      "families": {
+        "P_log_high_low": 8,
+        "direct": 16,
+        "interaction": 8
+      },
+      "members": 27,
+      "paired_max": 2.220446049250313e-16,
+      "partial_max": 2.0816681711721685e-16,
+      "ratio_max": 9.992007221626409e-16
+    }
+  },
+  "models": 27,
+  "new": 18,
+  "revision": "2d5c73aaedc3f0e3326c0230eee63106b085ec15",
+  "selected_and_last_replay_max": 0.0,
+  "total_updates": 106272,
+  "vector_pdfs": 2
+}

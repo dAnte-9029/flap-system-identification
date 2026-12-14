@@ -1,0 +1,9 @@
+{
+  "closure": 4.440892098500626e-16,
+  "complex_identity": 8.881784197001252e-15,
+  "counts": {
+    "P_log_high_low": 8,
+    "direct": 16,
+    "interaction": 8
+  }
+}

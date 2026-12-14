@@ -1,0 +1,52 @@
+Traceback (most recent call last):
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v12/experiments/periodic_architecture_v12/run.py", line 15, in <module>
+    both()
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v12/experiments/periodic_architecture_v12/e12.py", line 112, in both
+    for pop in POPS:run(pop)
+                    ^^^^^^^^
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v12/experiments/periodic_architecture_v12/e12.py", line 97, in run
+    print(harms.loc[[('vD',1),('q',2)],NAMES])
+          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1185, in __getitem__
+    return self._getitem_tuple(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1369, in _getitem_tuple
+    return self._getitem_lowerdim(tup)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1042, in _getitem_lowerdim
+    return self._getitem_nested_tuple(tup)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1154, in _getitem_nested_tuple
+    obj = getattr(obj, self.name)._getitem_axis(key, axis=axis)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1421, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1361, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexing.py", line 1559, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/multi.py", line 2785, in _get_indexer_strict
+    return super()._get_indexer_strict(key, axis_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6207, in _get_indexer_strict
+    indexer = self.get_indexer_for(keyarr)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6194, in get_indexer_for
+    return self.get_indexer(target)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3941, in get_indexer
+    return pself.get_indexer(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3960, in get_indexer
+    return self._get_indexer(target, method, limit, tolerance)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3981, in _get_indexer
+    tgt_values = engine._extract_level_codes(  # type: ignore[union-attr]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 752, in pandas._libs.index.BaseMultiIndexCodesEngine._extract_level_codes
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/pandas/core/indexes/multi.py", line 2598, in _recode_for_new_levels
+    raise AssertionError(
+AssertionError: Length of new_levels (3) must be <= self.nlevels (2)

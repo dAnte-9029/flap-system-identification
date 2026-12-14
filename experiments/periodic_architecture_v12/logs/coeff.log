@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v12/experiments/periodic_architecture_v12/coefficients.py", line 29, in load_coeff
+    np.testing.assert_allclose(ref,coeff,atol=TOL['identity'],rtol=0)
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/zn/anaconda3/envs/flap-train-gpu/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=0, atol=1e-10
+
+Mismatched elements: 1 / 10560384 (9.47e-06%)
+Max absolute difference: 1.1641532e-10
+Max relative difference: 1.1205858e-07
+ x: array([[[[[ 1.950474e-02, -1.909621e-01,  5.822746e-01],
+          [-6.285261e-02, -3.456765e-04,  4.743009e-01],
+          [-2.866121e-02, -6.882367e-02,  5.761804e-01],...
+ y: array([[[[[ 1.950474e-02, -1.909621e-01,  5.822746e-01],
+          [-6.285261e-02, -3.456765e-04,  4.743009e-01],
+          [-2.866121e-02, -6.882367e-02,  5.761804e-01],...

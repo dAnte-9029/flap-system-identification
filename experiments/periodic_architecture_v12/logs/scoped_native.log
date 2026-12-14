@@ -1,0 +1,3 @@
+Landlock ABI 1 read fence active, negative control denied, 28 roster IDs, 9 scoped projections only, dataset metadata only
+historical_holdout verified XI files 100
+{'orthogonal': 2.6645352591003757e-15, 'closure': 1.4210854715202004e-14, 'full_beats_samples_vw': [[338197, 21850, 288991], [675864, 21971, 580425]], 'energy': 2.8033131371785203e-15, 'full': 0.0, 'E7': 3.172165535139677e-15, 'members': ['gru_C1_17_n100', 'tcn_C1_17_n100', 'gru_C1_29_n100', 'tcn_C1_29_n100', 'gru_C1_43_n100', 'tcn_C1_43_n100', 'mlp_C1_17_n100', 'mlp_C1_29_n100', 'mlp_C1_43_n100', 'lstm_C1_17_n100', 'lstm_C1_29_n100', 'lstm_C1_43_n100', 'transformer_C1_17_n100', 'transformer_C1_29_n100', 'transformer_C1_43_n100']}

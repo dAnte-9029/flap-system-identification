@@ -1,0 +1,36 @@
+study: periodic_architecture_v12
+revision: 2d5c73aaedc3f0e3326c0230eee63106b085ec15
+baseline: 0ed939e929ff7f4f9888e0d9c08c0d691be6fb76
+dataset: velocity_rate_multistep_v1
+arm: C1
+history_initial_target: [RAW, RAW, RAW]
+populations: {development: [27, 2851], historical_holdout: [28, 3382]}
+historical_roster_sha256: 968d8694fe118cbc60c8012027c863f93018ea75f4105be1b56d43ff001b68c5
+sealed_access: false
+history_steps: 21
+train_steps: 100
+forecast_steps: 100
+dt: 0.02
+axes: [vN, vE, vD, p, q, r]
+seeds: [17, 29, 43]
+models: [gru, lstm]
+reuse: [RU, mlp]
+train: [FU, RC, FC]
+flat: {gru: [336, 52, 54], lstm: [336, 45, 90]}
+flat_rng_offset: 12000
+batch: 256
+epochs: 144
+updates: 5904
+optimizer: AdamW_fused
+weight_decay: 0.0001
+clip: 5
+lr_endpoints: {48: 0.001, 80: 0.0003, 112: 0.0001, 144: 0.00003}
+selection: minimum flight-equal native own-horizon normalized MSE
+bootstrap: {seed: 17, draws: 10000, unit: flight, ci: 0.95, simultaneous: max_abs_centered_sd}
+primary: {vN: slow, vE: slow, vD: fixed, q: fixed}
+families: {direct: 16, interaction: 8, P_log_high_low: 8}
+amplitude_dev_quantiles: [0.05, 0.3333333333333333, 0.6666666666666666]
+tolerance:
+  forecast: [0.0002, 0.0001]
+  native: [0.00002, 0.0005]
+  identity: 1.0e-10

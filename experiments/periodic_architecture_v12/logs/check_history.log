@@ -1,0 +1,1 @@
+historical_holdout {'critical': {'P_log_high_low': 2.6705888188532794, 'direct': 2.8514805105206027, 'interaction': 2.673949870746062}, 'paired_max': 2.220446049250313e-16, 'partial_max': 2.0816681711721685e-16, 'ratio_max': 9.992007221626409e-16, 'members': 27, 'families': {'direct': 16, 'interaction': 8, 'P_log_high_low': 8}}

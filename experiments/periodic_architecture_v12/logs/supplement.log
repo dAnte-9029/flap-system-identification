@@ -1,0 +1,29 @@
+Landlock ABI 1 read fence active, negative control denied, 28 roster IDs, 9 scoped projections only, dataset metadata only
+historical_holdout gru_RU_17 3382
+historical_holdout gru_FU_17 3382
+historical_holdout gru_RC_17 3382
+historical_holdout gru_FC_17 3382
+historical_holdout gru_RU_29 3382
+historical_holdout gru_FU_29 3382
+historical_holdout gru_RC_29 3382
+historical_holdout gru_FC_29 3382
+historical_holdout gru_RU_43 3382
+historical_holdout gru_FU_43 3382
+historical_holdout gru_RC_43 3382
+historical_holdout gru_FC_43 3382
+historical_holdout mlp_MLP_17 3382
+historical_holdout mlp_MLP_29 3382
+historical_holdout mlp_MLP_43 3382
+historical_holdout lstm_RU_17 3382
+historical_holdout lstm_FU_17 3382
+historical_holdout lstm_RC_17 3382
+historical_holdout lstm_FC_17 3382
+historical_holdout lstm_RU_29 3382
+historical_holdout lstm_FU_29 3382
+historical_holdout lstm_RC_29 3382
+historical_holdout lstm_FC_29 3382
+historical_holdout lstm_RU_43 3382
+historical_holdout lstm_FU_43 3382
+historical_holdout lstm_RC_43 3382
+historical_holdout lstm_FC_43 3382
+{'orthogonal': 2.6645352591003757e-15, 'closure': 1.4210854715202004e-14, 'full_beats_samples_vw': [[338197, 21850, 288991], [675864, 21971, 580425]], 'reused_max': 0.0}

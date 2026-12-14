@@ -1,0 +1,11 @@
+{
+  "../periodic_architecture_v3/model_data.py": "04df6d35dffd022918e0bedba6c1fcb691e6906c75176a748325dbbb70ac4dd3",
+  "../periodic_architecture_v3/train.py": "4c7ae2d517f8e08199b338502fa2b403f4de7697e3ebbbc246b88594bbfd9688",
+  "research.yaml": "8692298735ddf9d1909b6c369cbeb7d84d1eff4e91bed749de446be29e08ef24",
+  "results/baseline.csv": "65bc3231bb1655f00a554fa0cfea0d1da343793ec0c745beba2bccfd37bb34cb",
+  "results/data.json": "6c1d089de991c3e8889ac7dc92965c17436366a883315f20baeeff02e3e76fda",
+  "results/initial.csv": "a195cc559fa3c27f8e7186adad18219bedff62ed1868c7a2c3c1cfc2cd621b01",
+  "setup12.py": "46aa6923227dc51e57f053f1c61798c13db446f4da223add5fede39daf026ae9",
+  "training.py": "69a4d33ea97e6e12fb94792642e6f23495f6caf11e6d96ec90345794245f2468",
+  "variants.py": "e6cd6ebd7bea2955bd4472ebfda3c9e63856565c30b7a13cdf9eea46973e8076"
+}
