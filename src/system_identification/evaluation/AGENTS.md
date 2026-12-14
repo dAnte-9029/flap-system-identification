@@ -1,5 +1,9 @@
-# Evaluation Guidelines
+# Evaluation
 
-Evaluation accepts a frozen model and an explicit partition. It must not fit models, select hyperparameters, or update normalization, model state, or configuration from test data. Preserve both per-log and aggregate metrics, and retain sample and log identity in prediction and metric tables.
+Evaluate an identified checkpoint on an explicit split. Keep sealed data out of tuning, normalization, example selection and reporting decisions.
 
-Plotting must not become an implicit model selector. This migration preserves current behavior only; strict test isolation requires a separately authorized stage.
+Specify how states and controls enter the rollout. A model can propagate its own state under recorded controls. Call it closed-loop only when a controller recomputes commands from feedback. Identify teacher forcing, oracle inputs and changed-control probes separately.
+
+Preserve per-flight and aggregate metrics, sample identity and metric definitions. For paired comparisons, align flight, segment and origin time and report coverage differences. Trajectory error alone cannot establish control-response accuracy. A simulated intervention describes the model's response. Claims about the aircraft require independent evidence.
+
+Keep diagnostics focused on the requested question. Change the evaluation design when requested and make any break in comparability explicit.

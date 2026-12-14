@@ -1,105 +1,31 @@
-# Repository Guidelines
+# Flapping-wing system identification
 
-## Repository Startup
+We model bird-scale flapping flight from logged data for control-relevant prediction. Match the strength of each claim to the evidence.
 
-At the start of every task in this repository, before running project commands
-or editing files:
+## Scope and decisions
 
-1. Discover every `AGENTS.md` file in the repository and read each one in full.
-   Do this even when Codex was started from the repository root and the task
-   initially appears to concern only one directory.
-2. Apply the root instructions repository-wide. Apply each nested
-   `AGENTS.md` to work within its directory subtree. If instructions conflict,
-   the more specific nested file takes precedence for that subtree.
-3. Use the `flap-train-gpu` Conda environment for project Python commands,
-   tests, analysis, and training. Prefer the environment interpreter directly:
+- Work in the requested branch or worktree. Check the active experiment contract and relevant changes before editing. Preserve uncommitted user work, raw logs, frozen baselines, checkpoints and previous results.
+- Follow the requested stage, budget and stopping point. A review, plan or readiness check does not authorize training. Carry an approved experiment through the requested evaluation against the relevant baseline. For a launch-only task, check for an optimizer update and give the run location and status.
+- For a fixed design, preserve the requested method, splits, baselines, seeds, budget, metrics and selection rules. Make the coordinated changes to state, model, targets, training and evaluation the approved design needs. If a check fails, diagnose the cause and try another implementation within scope. Never substitute a different experiment or drop a missing member silently. Complete independent work and identify any remaining blocker.
 
-   ```bash
-   /home/zn/anaconda3/envs/flap-train-gpu/bin/python
-   ```
+For autonomous hypothesis-driven research, state the competing explanations, their different observable predictions, and the comparison that would distinguish them before choosing the edit scope. Choose the model, state, loss, training, and evaluation changes needed for that comparison. Rank candidate designs by how clearly their outcomes distinguish the explanations. Use a matched small change when it isolates the proposed mechanism. Pursue distinct testable hypotheses and use each round's evidence to design the next, recording a scientific reason when a line ends.
 
-   For example, run the full test suite with:
+When continuing a Research Autopilot cycle, start with `research-autopilot cycle context`. Resume an existing study or literature snapshot by its ID. At the transition from experiments to literature, record the supported findings, contradicted predictions, open questions and evidence references in the project. Use that handoff to choose the next search and cite it when planning the next experiment.
 
-   ```bash
-   /home/zn/anaconda3/envs/flap-train-gpu/bin/python -m pytest -q
-   ```
+## Working context
 
-4. Do not install or change project dependencies unless the user explicitly
-   authorizes that scope. If the environment is missing or unusable, stop and
-   report the problem instead of silently falling back to another interpreter.
+- For affected paths, apply the instructions from the worktree root down to the relevant directory. In each directory, prefer a nonempty `AGENTS.override.md` over `AGENTS.md`. Read only relevant configs, contracts and prior results. Historical plans do not impose new approval steps.
+- Use `/home/zn/anaconda3/envs/flap-train-gpu/bin/python` for project Python, tests and training. Report an unavailable environment. Do not silently change interpreters or dependencies.
 
-## Skill Policy
+## Data and physics
 
-For work in this repository, treat the following skills as the default allowed set. These should stay enabled by default because they match the main workflows here: IsaacSim simulation development, PX4/control code work, and robotics paper writing.
+- Resolve the requested dataset family and version using the experiment contract. Under `configs/data/`, use `canonical_dataset_registry.yaml` for canonical samples, `velocity_rate_dataset_registry.yaml` for native velocity/rate and `trajectory_dataset_registry.yaml` for trajectory datasets. Some branches contain only part of this tree. Use the declared inputs for self-contained reproductions. Report a missing required registry or artifact. Never silently switch families, versions or partitions.
+- Follow the selected manifest's timestamps, sampling, phase and frequency. For canonical ratio-8 data use the registered `mechanical_phase_rad` and `flap_frequency_hz`. For DeLaurier studies resolve the prior via `configs/physics/delaurier_prior_registry.yaml` and the experiment contract. Never silently fall back to an older or superseded prior.
+- Preserve whole-flight split assignments, sample identity, timestamp order, segment and gap boundaries. Fit parameters and statistics on train only. Use validation for development and selection. Never open or hash sealed test or reserved data without explicit authorization under the applicable evaluation protocol.
+- Respect causal availability at each prediction step. Never inject future measured states or labels into autonomous rollouts. Label such diagnostics as oracle or teacher-forced. State relevant frames, units, signs, moment references and mass/geometry sources. Distinguish whole-aircraft effective wrench from isolated wing loads.
 
-- Core process skills: `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `using-git-worktrees`
-- Parallel execution skills: `dispatching-parallel-agents`, `subagent-driven-development`, `executing-plans`
-- Paper and documentation skills: `literature-review`, `citation-management`, `venue-templates`, `scientific-writing`, `scientific-visualization`, `markdown-mermaid-writing`, `scientific-slides`
-- Analysis and plotting skills: `get-available-resources`, `matplotlib`, `seaborn`, `plotly`, `statistical-analysis`, `statsmodels`
+## Evidence and completion
 
-For this repository, treat the following skill groups as disabled by default unless the user explicitly asks for them or the task clearly requires them:
-
-- Bioinformatics, genomics, proteomics, single-cell, and pathway analysis skills
-- Drug discovery, medicinal chemistry, molecular docking, cheminformatics, and compound database skills
-- Clinical medicine, treatment planning, clinical reporting, medical regulatory, and trial database skills
-- Finance, macroeconomics, SEC, Treasury, hedge fund, and market data skills
-- Astronomy, quantum computing, and materials science skills
-- Wet-lab automation, LIMS, ELN, microscopy, pathology, flow cytometry, and laboratory platform integration skills
-- General scientific database skills unrelated to robotics, controls, simulation, or academic writing in this project
-
-When working in this repository:
-
-- Prefer the smallest relevant skill set instead of loading broad scientific skill chains.
-- Do not invoke unrelated scientific database or life-science skills for IsaacSim, PX4, RL, controls, or robotics writing tasks.
-- Keep context tight: read only the minimum skill content needed for the current task.
-- If a task is purely IsaacSim/PX4 coding, default to the core process skills only.
-- If a task is paper-writing related, add only the specific writing or citation skills needed for that document step.
-
-## DeLaurier prior policy
-
-For new longitudinal-force analysis, resolve the DeLaurier prior through
-`configs/physics/delaurier_prior_registry.yaml`. Use the entry selected by
-`default_prior_id` unless the user explicitly requests a newer manifest-backed
-active prior.
-
-- Do not use entries marked `legacy` or `superseded` except for explicitly
-  requested historical reproduction.
-- Do not infer authority from a dated directory name or from an older
-  correction artifact that happens to reference a prior.
-- If the authoritative prior artifact is missing for the requested train or
-  validation partition, fail and report the missing artifact. Never fall back
-  to a legacy prior.
-- Before analysis, record the resolved prior ID, absolute path, lifecycle
-  status, physics source commit, frame/airflow/phase contracts, and partition
-  coverage in the run manifest.
-- Test-window diagnostic outputs are not training-ready prior artifacts and
-  must not be used to choose a correction structure.
-
-## Canonical dataset policy
-
-For all new experiments, resolve the canonical dataset through
-`configs/data/canonical_dataset_registry.yaml`. Use the entry selected by
-`default_dataset_id` unless the user explicitly requests a versioned
-historical reproduction.
-
-- The current authoritative dataset is
-  `canonical_v0.4_training_ready_split_measured_massprops_ratio8_phasefix_v3`.
-- Do not select a dataset by directory timestamp, modification time, or a
-  legacy script default.
-- Do not use the corresponding `v1` rebuild: its two no-`hall_event` logs used
-  an inaccurate fallback near the Hall crossing.
-- Do not use the source v0.2 ratio-8 dataset directly for new experiments. It
-  remains provenance input only; its logged phase/frequency contract is
-  superseded by the v0.3 dataset.
-- Use `mechanical_phase_rad` as the only phase coordinate and
-  `flap_frequency_hz` as the ratio-8 corrected frequency. Do not reconstruct a
-  parallel phase from legacy columns.
-- This immutable dataset contains the preserved whole-log train, validation,
-  and test assignments. EDA0/C1 and all pre-C7 correction work must request
-  train/validation explicitly and must not load the test Parquet; test remains
-  locked until the applicable gate.
-- Record the resolved dataset ID, repository-relative path, manifest hash,
-  sample artifact hashes, partitions, phase contract, and frequency contract
-  in every downstream run manifest.
-- Fail if the registered manifest or Git LFS sample artifacts are missing or
-  their hashes do not match. Never fall back silently to an older dataset.
+- Run focused executable checks for the changed behavior. For changes to data, physics, training or evaluation, check the affected numerical or timing contract across its consumers. Reuse existing verification. Preserve required integrity checks. Avoid extra ablations, seeds, sweeps, audits, documentation, manifests and repeated hashes unless requested or essential to the claim or artifact identity.
+- Compare on matched flights, windows, horizons and input availability unless the design varies them. Disclose missing coverage. Separate predictive fit, physical interpretation, causal control response and closed-loop performance. Improvement on a supervised target alone cannot establish a mechanism.
+- Keep the run config, split identity, code revision, relevant seeds, artifact references and metrics needed to reproduce the result. Report what changed, what ran, key measurements and limitations. Stop at the requested deliverable.
