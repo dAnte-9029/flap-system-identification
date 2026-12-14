@@ -1,0 +1,32 @@
+plan: c56af2f6f75d187fa420df69ab8223a2bb0b98a9
+baseline: dd428b49406ad5cfd6b0a8b5dfd3595482dd8802
+dataset: velocity_rate_multistep_v1
+arm: C1
+train_steps: 100
+forecast_steps: 100
+intervention: 50
+dt: 0.02
+training_runs: 0
+new_conditions: 0
+models: [tcn, transformer]
+seeds: [17, 29, 43]
+axes: [p, q]
+E23: [input_C, self_plus, base_C, both_C, input_B, input_D]
+E24: [input_C, input_H, input_N]
+reference: A
+mask: native_nonzero_nodes51_100_strict_after_joint_latest_reference_v1
+# flights, E23 windows and rate points, E24 windows and rate points
+populations:
+  development: [27, 2851, 200295, 2805, 197657]
+  historical_holdout: [28, 3382, 237576, 3306, 233222]
+bootstrap: {draws: 2000, seed: 17, index: sorted_flight_multinomial, ci: 0.95}
+# each entry applies to both axes, net refers to each individual network
+families:
+  main: [net.C.Delta, net.C.K, diff.C.Delta, diff.C.P, diff.C.K]
+  sign: [net.plus.Delta, net.minus_plus.Delta]
+  path: [net.path.T, net.path.I, net.both_base.P, net.both_base.J]
+  harmonic: [transformer.H.Delta, transformer.H.K, transformer.H_N.Delta, diff.H.Delta]
+stable: simultaneous_95_excludes_zero_and_all_seeds_agree
+lambda_min_P: 1.0e-10
+identity: 1.0e-10
+native: [0.00002, 0.0005]

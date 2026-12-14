@@ -1,0 +1,15 @@
+{
+  "binding": "5087310530bcd279e8c0a056efa22c2558c9ea7722db8951412adb7d39382445",
+  "inputs": {
+    "cache.csv": "c6f4099578609aca3bbae3e5392300e7dfc54cadfe675b3386b1ffb305970540",
+    "coverage.csv": "7ff9889c1935769f60e7a22ed1cba2880e0b531ff23793843fbe727abfd8ad32",
+    "cycles.parquet": "829ef8f2e5bfe6b48b8244718e52d43d8c83796724090a0b784d955a1c90a838",
+    "effects.parquet": "69200e5a20968b15147618176ecf3629fd07e313612bea9eb19632ca56c8c126",
+    "flight_seed.parquet": "44ca6074c94283dfb7c4d96a1739504ecef256b1877330f16b0a12474c4009a9",
+    "inputs.json": "b43cc1442d5eb4729528152e1c981e635492b978de995502e5ba985bbfc31e49"
+  },
+  "mask": "c28a1223ad338337e1ea845de2f5c0c99b760bff90e80ade8fc5295de1dc37cd",
+  "restored": 0,
+  "reused": 54,
+  "source": "/home/zn/flap-system-identification/.worktrees/periodic-dynamics-architecture-comparison-v15/experiments/periodic_architecture_v15/cache/development"
+}
