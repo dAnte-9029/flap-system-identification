@@ -1,0 +1,38 @@
+{
+  "batches": "659480e767ed6eb2ab55a3fb9b7bc3a3110c7c9600279bd075c3170b8b871764",
+  "code": {
+    "base14.py": "390d8be6579eeb9bcaa78293307316062ad0556fb0b8775fff249952958d0837",
+    "fit14.py": "be71e13e222b14e4404e9e46aa11969a481ae3e8d74a5cf643450eb7f6ce77ef",
+    "loss14.py": "c7f77ab34e1919690cfb0d22b603e3d1b09d71b4486f0bb7b7033f2af571c4de"
+  },
+  "grad_raw_avg_graph_error": [
+    [
+      3.8118698596954346,
+      3.2833969593048096,
+      1.1920928955078125e-07
+    ],
+    [
+      4.054643154144287,
+      3.4748406410217285,
+      5.960464477539063e-08
+    ]
+  ],
+  "initial": "7d6dc0ef26a6cdecca501764a60e2143744dd9176ccd5af72cee4666fb9dd4fe",
+  "reference": {
+    "arm": "C1",
+    "base": "4b679a17372796ce81f9ae5c524c498ca83d615f",
+    "batch": 256,
+    "dataset": "velocity_rate_multistep_v1",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "gpu": 1,
+    "model": "transformer",
+    "parameters": 34222,
+    "rollout_steps": 100,
+    "seed": 29,
+    "selection": "minimum flight-equal native own-horizon normalized MSE",
+    "selection_horizon_s": 2.0,
+    "updates_per_epoch": 41,
+    "uuid": "8779821a-e3ac-305e-698b-553198b51b1f"
+  },
+  "torch": "2.7.0+cu128"
+}

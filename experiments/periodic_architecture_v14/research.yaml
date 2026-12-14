@@ -1,0 +1,43 @@
+plan: b0646b1506d2ceee2a419f727355c864c4e2bb10
+parent: bc76f816b34c
+V10_lite: 9ce012b9032e54d0ef58961d9ae027889f41094d
+dataset: velocity_rate_multistep_v1
+support:
+  train: [93, 10383]
+  development: [27, 2851]
+  historical_holdout: [28, 3382]
+historical_read_fence: periodic_architecture_v11/scoped_replay.py
+sealed_access: false
+axes: [vN, vE, vD, p, q, r]
+history: 21
+dt: 0.02
+forecast: 100
+train_steps: [25, 50, 100]
+seeds: [17, 29, 43]
+resets: [1, 5, 10, 25, 50, 100]
+modes: [state, history]
+endpoints: [10, 25, 50, 100]
+E20:
+  models: [tcn, transformer]
+  training_steps: 100
+  path: C1
+  lambda: 1
+  scales: RAW
+  epochs: 144
+  batch: 256
+  padding: 113
+  updates: 5904
+  optimizer: AdamW_fused
+  weight_decay: 0.0001
+  clip: 5
+  lr_endpoints: {48: 0.001, 80: 0.0003, 112: 0.0001, 144: 0.00003}
+  selection: earliest minimum of flight-equal validation RAW native MSE
+  sensitivity: [joint, last]
+  matmul_precision: high
+  evaluation: cpu_float32_highest
+bootstrap: {seed: 17, draws: 2000, unit: flight, method: multinomial, ci: 0.95, simultaneous: max_abs_centered_sd}
+families: {E19: 6, E20: 10, harmonic: 4, E21: 6}
+tolerance:
+  forecast: [0.0002, 0.0001]
+  native: [0.00002, 0.0005]
+  identity: 1.0e-10

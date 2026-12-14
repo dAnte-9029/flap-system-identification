@@ -1,0 +1,7 @@
+{
+  "flight": "329162d9984d868b7e7773c3a646f70b1c5b4593afef4477d75ad710afbc3b9a:1",
+  "forecast_error": 5.339086055755615e-05,
+  "interval_error": 3.469446951953614e-18,
+  "native_error": 3.2111425696257356e-07,
+  "sampled_window_runs": 7260
+}
