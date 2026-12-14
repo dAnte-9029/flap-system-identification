@@ -1,0 +1,50 @@
+{
+  "base": "c9e90f14c81839804dc72821ce13586446e25dcb",
+  "plan": "5682bafd0af84fdedd9b4560ac294d6de8c16ef9",
+  "blobs": {
+    "config.json": "29d5e0023293bc07a79b1aee5db355a3557c4991",
+    "flights.csv": "814fa6ea1802da7d0f571d8ac2b1bab54b7f0bc5",
+    "origins.parquet": "debe44e1d12e2b33d2194f33ca133dd8e27c3429",
+    "members.parquet": "d0a11c4f06fae40203d8269222a6505d8665c621",
+    "oof.parquet": "e9961aa7cf700b6e0cac2391240064cd3f977df4",
+    "diagnostics_e16/firmware.csv": "f91725fe6f8ef00c9d47e254c35b9c7fccbb84c4",
+    "diagnostics_e17/config.json": "b3d579b898f520bdbbadaa0af95fc2a8b6b048bd",
+    "diagnostics_e17/predictions.parquet": "2acaedee03e78efb09ddbe5b7e99f9e40726e10f",
+    "diagnostics_e17/slopes.csv": "fb13c947ae5d4a0dd14d75d59a5a1df76d009625",
+    "diagnostics_e17/projection.csv": "aa491e546f15b444992c8e9a317e5d3ca663116c"
+  },
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "excluded": 26,
+  "local": "/home/zn/fwav00-e18",
+  "ridge": 0.01,
+  "window_us": [
+    1200000,
+    200000
+  ],
+  "min_pairs": 50,
+  "phase_age_us": 30000,
+  "gap_us": 50000,
+  "pairs": [
+    "0",
+    "C",
+    "P",
+    "CP",
+    "rev"
+  ],
+  "zero": 1e-12,
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "commands": [
+    "e18_native.py",
+    "e18_sources.py",
+    "e18_verify.py"
+  ]
+}
