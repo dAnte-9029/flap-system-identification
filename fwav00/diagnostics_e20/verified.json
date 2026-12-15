@@ -1,0 +1,32 @@
+{
+  "prefix_days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "keys_exact": true,
+  "paired_indices_exact": true,
+  "splits_checked": 56,
+  "decision_match": true,
+  "atol": 1e-09,
+  "rtol": 1e-09,
+  "max_abs": {
+    "Z_prefix": 0.0,
+    "U_prefix": 0.0,
+    "native_prefix": 0.0,
+    "orthogonality": 2.043937935569673e-15,
+    "prediction": 8.43769498715119e-15,
+    "flight_sse": 0.0,
+    "mse": 5.684341886080802e-14,
+    "daily_rmse": 3.552713678800501e-15,
+    "daily_gain": 7.238654120556021e-14,
+    "summary": 9.325873406851315e-15,
+    "trim": 1.4800660697034118e-14,
+    "deletion": 5.218048215738236e-15,
+    "decision": 4.218847493575595e-15
+  }
+}
