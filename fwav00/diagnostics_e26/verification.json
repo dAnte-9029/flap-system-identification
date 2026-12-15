@@ -1,0 +1,36 @@
+{
+  "delta_pp": [
+    1.3671875,
+    0.9765625
+  ],
+  "score_max_abs": {
+    "H0": 7.105427357601002e-14,
+    "H": 1.7041923427996153e-14,
+    "J": 6.394884621840902e-14,
+    "Q": 2.6645352591003757e-14
+  },
+  "shift_max_abs": 1.7763568394002505e-14,
+  "choices": 393216,
+  "absolute": {
+    "H0": false,
+    "H": false,
+    "Q": false
+  },
+  "relative": false,
+  "repeated": {
+    "raw": true,
+    "yaw_only": false
+  },
+  "margin_min_deg": 2.0196479041088806,
+  "bound_max_excess_deg": -0.000490599681477466,
+  "cells_per_variant": 53361,
+  "old_W": [
+    0.658203125,
+    0.60888671875
+  ],
+  "disjoint_flights": true,
+  "pure_invariant": true,
+  "block_diagonal_Q_equals_H": true,
+  "float64": 1e-09,
+  "inference": 1e-05
+}

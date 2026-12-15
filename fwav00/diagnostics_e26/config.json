@@ -1,0 +1,44 @@
+{
+  "plan": "8d86a44",
+  "baseline": "53e71ef",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "scales": [
+    1.0,
+    1.5
+  ],
+  "sources": [
+    "NN",
+    "PP",
+    "NP",
+    "PN"
+  ],
+  "readouts": [
+    "H0",
+    "H",
+    "J",
+    "Q"
+  ],
+  "dt": 0.2,
+  "mode": 3,
+  "blocks": 12,
+  "assignments": 4096,
+  "tie": 1e-09,
+  "absolute": [
+    0.8,
+    0.7
+  ],
+  "margin_pp": 5,
+  "targets_deg": [
+    0,
+    30,
+    0.25
+  ],
+  "roll_penalty": 0.25,
+  "strict_regret_deg": 1,
+  "min_days": 2,
+  "min_seeds": 2
+}
