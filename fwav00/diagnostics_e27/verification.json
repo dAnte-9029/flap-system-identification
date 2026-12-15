@@ -1,0 +1,27 @@
+{
+  "direct_origins": 7,
+  "direct_targets": 847,
+  "candidates": 32,
+  "policies": 5,
+  "starts": 147,
+  "P_cells_per_policy": 53361,
+  "N_cells_per_policy": 17787,
+  "delta": -0.07492739740371578,
+  "I": 0.21999926637551992,
+  "J_mix": 1.8268487720399744,
+  "worst_drop": -0.3245408387851949,
+  "checks": [
+    "isolation",
+    "prefix",
+    "nonanticipation",
+    "factual_identity",
+    "action_contrasts",
+    "optimal_trees",
+    "training_dominance",
+    "all_choices",
+    "peer_exchange",
+    "decomposition"
+  ],
+  "float64": 1e-09,
+  "inference": 1e-05
+}

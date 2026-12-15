@@ -1,0 +1,31 @@
+{
+  "delta": -0.07492739740371578,
+  "relative": -0.04891070962399274,
+  "positive_days": 3,
+  "positive_seeds": 0,
+  "best_day": 16,
+  "without_best": -0.10992066719274533,
+  "without11": -0.027076099719519627,
+  "J_mix": 1.8268487720399744,
+  "I": 0.21999926637551986,
+  "other": -0.2949266637792356,
+  "singleton_weighted": 0.14695598600071133,
+  "singleton_cells": 492,
+  "groups": 3222,
+  "singleton_groups": 492,
+  "worst_drop": -0.3245408387851949,
+  "mean_excess": 0.2474153231513596,
+  "robust": false,
+  "E_gain": 0.02237356938127011,
+  "gates": {
+    "size": false,
+    "stable": false,
+    "paired": true,
+    "baseline": false
+  },
+  "passed": false,
+  "prefix_loss": 0.48988656886491955,
+  "continuation_loss": 1.1169629367995348,
+  "prefix_share": 0.30487395810122536,
+  "route": "remaining_turn"
+}

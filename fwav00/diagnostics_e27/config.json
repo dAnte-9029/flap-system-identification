@@ -1,0 +1,45 @@
+{
+  "plan": "c51d1f6",
+  "baseline": "d22c580",
+  "model": "N",
+  "evaluation": [
+    17,
+    29,
+    43
+  ],
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "leaves": "ALBH",
+  "grid_s": 0.2,
+  "observe_s": 0.4,
+  "commit_s": 0.6,
+  "targets": [
+    0,
+    30,
+    0.25
+  ],
+  "roll_cost": 0.25,
+  "tie": 1e-09,
+  "trees": 32,
+  "policies": [
+    "E0",
+    "E1",
+    "R0",
+    "R1",
+    "N"
+  ],
+  "min_gain": 0.1,
+  "min_relative": 0.1,
+  "min_days": 5,
+  "min_seeds": 2,
+  "min_information_fraction": 0.5,
+  "worst_drop": 0.1,
+  "max_excess": 0.02
+}
