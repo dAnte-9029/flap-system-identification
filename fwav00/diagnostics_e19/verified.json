@@ -1,0 +1,33 @@
+{
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "discrete_sine": -0.00772542485937368,
+  "analytic_sine": 0,
+  "max_abs": {
+    "variable_period": 6.66133814775094e-12,
+    "constant": 0.0,
+    "sine_hold": 1.0408340855860843e-17,
+    "branch": 0.0,
+    "crossing_us": 0.0,
+    "mean_rad": 6.591949208711867e-17,
+    "Y_deg": 6.439293542825908e-15,
+    "Z": 0.0,
+    "features": 0.0,
+    "prediction": 2.220446049250313e-15,
+    "SSE": 1.1368683772161603e-13,
+    "daily": 5.329070518200751e-15,
+    "gain": 5.329070518200751e-15,
+    "aggregate": 8.881784197001252e-16,
+    "trim": 1.7763568394002505e-15
+  },
+  "keys_exact": true,
+  "brackets_exact": true,
+  "decisions_match": true
+}
