@@ -1,0 +1,13 @@
+group,pair,readout,scale,blocks,days,W,weakest
+common,BA,time,1.0,12,6,0.658203125,P-43
+common,BA,time,1.5,12,6,0.60888671875,P-43
+common,HB,time,1.0,12,6,0.550537109375,P-43
+common,HB,time,1.5,12,6,0.533203125,P-43
+common,LB,time,1.0,12,6,0.6494140625,P-43
+common,LB,time,1.5,12,6,0.60009765625,P-43
+main,BA,endpoint,1.0,12,6,0.50341796875,P-17
+main,BA,endpoint,1.5,12,6,0.502197265625,P-17
+main,BA,time,1.0,12,6,0.658203125,P-43
+main,BA,time,1.5,12,6,0.60888671875,P-43
+reference,BA,endpoint,1.0,12,6,0.640625,N-0/G-0
+reference,BA,time,1.0,12,6,0.69677734375,N-0/G-0

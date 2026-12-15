@@ -1,0 +1,12 @@
+{
+  "main_coverage": true,
+  "common_coverage": true,
+  "delta_pp": [
+    15.478515625,
+    10.6689453125
+  ],
+  "advantage": "time",
+  "eligible": [],
+  "route": "observation_or_input",
+  "retain": "N"
+}

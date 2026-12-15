@@ -1,0 +1,23 @@
+{
+  "score_max_abs": 4.746425474877469e-12,
+  "q_max_abs": 3.82716081048784e-12,
+  "choices": 262144,
+  "delta_pp": [
+    15.478515625,
+    10.6689453125
+  ],
+  "scenarios": 64,
+  "main_W": [
+    0.50341796875,
+    0.658203125
+  ],
+  "null_N_share": 0.5,
+  "hidden_arm_invariant": true,
+  "E24_rows": 1280,
+  "E24_max_abs": 8.881784197001252e-16,
+  "L_paths": 588,
+  "blocks": 12,
+  "days": 6,
+  "float64": 1e-09,
+  "inference": 1e-05
+}
