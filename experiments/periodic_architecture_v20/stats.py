@@ -98,6 +98,15 @@ def tests(x,primary=None):
     k=np.quantile(np.abs((y[1:]-y[0])/se).max(1),.95)
     d=pd.DataFrame(rows).assign(estimate=y[0],lo=y[0]-k*se,hi=y[0]+k*se,critical=k)
     d['stable']=(d[['s17','s29','s43','lo','hi']].mul(d.sign,axis=0)>0).all(axis=1)
+    if primary:
+        d=d.rename(columns={'stable':'holdout_all_seeds_and_interval'})
+        dev=pd.read_csv(R/'development_metrics.csv')
+        for i,r in d.iterrows():
+            v,k=r.test.split('_')
+            sub=dev[(dev.variant==v)&(dev.reference==OLD[r.network])].set_index('seed')
+            for seed in ['29','43']:
+                d.loc[i,'dev'+seed]=sub.loc[seed,k]
+        d['criterion']=(d.dev29<0)&(d.dev43<0)&(d.hi<0)
     print(d.round(4).to_string(index=False))
     return d
 
@@ -145,7 +154,7 @@ def analyze(stage):
     pop=HIST if stage==HIST else 'development'
     parts=['reuse','fixed']
     if stage!='fixed':
-        parts+=sorted(set(groups.values())-set(parts))
+        parts+=sorted(g for g in set(groups.values()) if g.startswith('round') and (not stage.startswith('round') or g<=stage))
     if stage=='confirm':
         parts+=['confirm']
     if pop==HIST:
