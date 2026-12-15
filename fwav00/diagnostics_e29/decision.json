@@ -1,0 +1,45 @@
+{
+  "delta": 0.008005278530201098,
+  "relative": 0.009392101978493156,
+  "days": 4,
+  "seeds": 3,
+  "best": 11,
+  "without_best": 0.0020724375259471906,
+  "without11": 0.0020724375259471906,
+  "prediction": {
+    "Hist": {
+      "pair_days": 5,
+      "fact_days": 3,
+      "stable": false
+    },
+    "D": {
+      "pair_days": 3,
+      "fact_days": 3,
+      "stable": false
+    }
+  },
+  "passed": false,
+  "D_decision": false,
+  "route": "later_feedback_U",
+  "fallback_weight": 0.0,
+  "fact_failures": 0,
+  "outside_pair_weight_I_Hist": [
+    0.0,
+    0.0
+  ],
+  "outside_F_counts_I_Hist": [
+    0,
+    0
+  ],
+  "U_Hist": 0.06398127733151832,
+  "C_D": 0.01674731629102607,
+  "U_I": 0.055975998801317206,
+  "correct_gain": 0.04675931200762077,
+  "correct_weight": 0.010743752547350018,
+  "wrong_gain": -0.038754033477419673,
+  "wrong_weight": 0.008553855802275832,
+  "tie_gain": 0.0,
+  "tie_weight": 0.0,
+  "center": 0.008198270866873908,
+  "contrast": -0.0001929923366728092
+}

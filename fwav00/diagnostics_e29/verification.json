@@ -1,0 +1,21 @@
+{
+  "cells_per_method": 53361,
+  "blocks": 834,
+  "manual_paths": 3630,
+  "max_network_error": 0,
+  "max_gap_error_deg": 3.8191672047105385e-14,
+  "action_mismatches": 0,
+  "delta_deg": 0.008005278530201106,
+  "verified": [
+    "D_group_intercepts",
+    "E28_U_C",
+    "masked_inputs",
+    "Hist_equals_I_on_interpolated_frame",
+    "manual_N_and_F",
+    "all_actions_including_M",
+    "K_J_MSE",
+    "daily_seed_gains",
+    "decompositions",
+    "route"
+  ]
+}
