@@ -1,0 +1,156 @@
+{
+  "comparisons": {
+    "G": {
+      "mean": 0.008413920455713434,
+      "days": 5,
+      "seeds": 3,
+      "best": 18,
+      "without_best": 0.004342632311533367,
+      "without11": 0.006708133373776325,
+      "supported": true
+    },
+    "G0": {
+      "mean": 0.0011033650693566145,
+      "days": 3,
+      "seeds": 2,
+      "best": 18,
+      "without_best": -0.0016488835852975338,
+      "without11": 0.002277410671553831,
+      "supported": false
+    },
+    "I": {
+      "mean": 0.007310555386356822,
+      "days": 6,
+      "seeds": 3,
+      "best": 11,
+      "without_best": 0.004430722702222495,
+      "without11": 0.004430722702222495,
+      "supported": true
+    },
+    "B_C1": {
+      "mean": 0.00011278194093468915,
+      "days": 3,
+      "seeds": 2,
+      "best": 16,
+      "without_best": -0.0011880367896072589,
+      "without11": -0.0008600053961718692,
+      "supported": false
+    },
+    "B_R1": {
+      "mean": 0.008526702396648126,
+      "days": 5,
+      "seeds": 3,
+      "best": 18,
+      "without_best": 0.005005815350517965,
+      "without11": 0.005848127977604457,
+      "supported": true
+    },
+    "D11_R1": {
+      "mean": -0.011982619357020486,
+      "days": 2,
+      "seeds": 0,
+      "best": 11,
+      "without_best": -0.02891376393551311,
+      "without11": -0.02891376393551311,
+      "supported": false
+    },
+    "C_late": {
+      "mean": 0.08358249322406323,
+      "days": 6,
+      "seeds": 3,
+      "best": 12,
+      "without_best": 0.07206916078383702,
+      "without11": 0.1140793004408097,
+      "supported": true
+    },
+    "R_late": {
+      "mean": 0.09089304861042005,
+      "days": 6,
+      "seeds": 3,
+      "best": 12,
+      "without_best": 0.08057029618295102,
+      "without11": 0.1185100231430322,
+      "supported": true
+    },
+    "pi10_R1": {
+      "mean": 0.08779862752517849,
+      "days": 6,
+      "seeds": 3,
+      "best": 16,
+      "without_best": 0.07627992732227484,
+      "without11": 0.11706877115382396,
+      "supported": true
+    },
+    "pi01_R1": {
+      "mean": 0.06693009038257054,
+      "days": 5,
+      "seeds": 3,
+      "best": 6,
+      "without_best": 0.04415491751032504,
+      "without11": 0.07449363928571011,
+      "supported": true
+    },
+    "early_tail_R1": {
+      "mean": 0.14868376602363922,
+      "days": 6,
+      "seeds": 3,
+      "best": 16,
+      "without_best": 0.12206215955497507,
+      "without11": 0.18051510965411144,
+      "supported": true
+    },
+    "D01_R1": {
+      "mean": 0.043732698114586264,
+      "days": 5,
+      "seeds": 3,
+      "best": 6,
+      "without_best": 0.022304616665208356,
+      "without11": 0.03659566510589093,
+      "supported": true
+    },
+    "C0_R1": {
+      "mean": 0.09199641367977666,
+      "days": 6,
+      "seeds": 3,
+      "best": 12,
+      "without_best": 0.08201300200284521,
+      "without11": 0.120787433814586,
+      "supported": true
+    },
+    "R0_R1": {
+      "mean": 0.09089304861042005,
+      "days": 6,
+      "seeds": 3,
+      "best": 12,
+      "without_best": 0.08057029618295102,
+      "without11": 0.1185100231430322,
+      "supported": true
+    },
+    "W_R1": {
+      "mean": 0.07148675859535128,
+      "days": 5,
+      "seeds": 3,
+      "best": 6,
+      "without_best": 0.047185582378906875,
+      "without11": 0.07325470740556855,
+      "supported": true
+    }
+  },
+  "main_passed": false,
+  "extra_late_benefit_supported": false,
+  "S": 1.0011511973763976,
+  "strongest": [
+    "D01"
+  ],
+  "gain_vs_S": 0.043732698114586355,
+  "relative": 0.043682411037605146,
+  "promote": false,
+  "route": "midflight_target",
+  "switch": 0.010962679086159883,
+  "predicted": 0.0007001821276539556,
+  "positive": 0.01965102484529482,
+  "negative": -0.011237104389581379,
+  "H": 0.6631199039715845,
+  "H_rev": 0.007979686070051348,
+  "captured_rev": 0.0024893635913878784
+}

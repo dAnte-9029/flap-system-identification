@@ -1,0 +1,32 @@
+{
+  "G": 0.008413920455713436,
+  "G0": 0.0011033650693566131,
+  "I": 0.007310555386356821,
+  "H": 0.6631199039715845,
+  "H_rev": 0.007979686070051348,
+  "route": "midflight_target",
+  "scalar_blocks": 140,
+  "scalar_U_calls": 59280,
+  "targets": [
+    0,
+    7.5,
+    15,
+    22.5,
+    30
+  ],
+  "max_Q_error_deg": 7.105427357601002e-15,
+  "actions_checked": 266805,
+  "mismatches": 0,
+  "checks": [
+    "masked_early",
+    "constant_U",
+    "original_pick_actual_and_alternate",
+    "frozen_E31",
+    "shared_prefix",
+    "all_costs",
+    "bounds",
+    "interaction",
+    "support",
+    "routing"
+  ]
+}

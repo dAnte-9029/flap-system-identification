@@ -1,0 +1,64 @@
+{
+  "plan": "b20c29c",
+  "baseline": "bf15dc2",
+  "dataset": "trajectory_v3_september_expanded/train",
+  "support": "E30 S8",
+  "mode": 3,
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "targets": [
+    0,
+    30,
+    0.25
+  ],
+  "cells_per_policy": 53361,
+  "observations": [
+    1,
+    4
+  ],
+  "branches": [
+    3,
+    6
+  ],
+  "terminal": 9,
+  "dt": 0.2,
+  "roll": 0.25,
+  "late": "E30 U",
+  "calibration_rows": [
+    221,
+    242,
+    177,
+    217,
+    194,
+    209,
+    222
+  ],
+  "eps": 1e-09,
+  "minimum": 0.05,
+  "days_required": 5,
+  "seeds_required": 2,
+  "singles": [
+    "pi10",
+    "pi01",
+    "early_tail",
+    "D01",
+    "C0",
+    "R0",
+    "W"
+  ],
+  "absolute": 0.1,
+  "relative": 0.1,
+  "reversal_min": 0.05
+}
