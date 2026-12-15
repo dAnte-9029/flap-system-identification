@@ -1,0 +1,19 @@
+start lstm_Current_17 1 Tue Dec 15 08:53:00 2026
+start lstm_Mean_17 0 Tue Dec 15 08:53:00 2026
+finish lstm_Current_17 1 0 Tue Dec 15 08:54:29 2026
+finish lstm_Mean_17 0 0 Tue Dec 15 08:54:29 2026
+start lstm_Separate_17 1 Tue Dec 15 08:54:29 2026
+start gru_Current_29 0 Tue Dec 15 08:54:29 2026
+finish gru_Current_29 0 0 Tue Dec 15 08:55:54 2026
+start gru_Mean_29 0 Tue Dec 15 08:55:55 2026
+finish lstm_Separate_17 1 0 Tue Dec 15 08:55:58 2026
+start gru_Separate_29 1 Tue Dec 15 08:55:58 2026
+finish gru_Mean_29 0 0 Tue Dec 15 08:57:20 2026
+start lstm_Current_43 0 Tue Dec 15 08:57:20 2026
+finish gru_Separate_29 1 0 Tue Dec 15 08:57:23 2026
+start lstm_Mean_43 1 Tue Dec 15 08:57:23 2026
+finish lstm_Current_43 0 0 Tue Dec 15 08:58:42 2026
+start lstm_Separate_43 0 Tue Dec 15 08:58:42 2026
+finish lstm_Mean_43 1 0 Tue Dec 15 08:58:54 2026
+finish lstm_Separate_43 0 0 Tue Dec 15 09:00:06 2026
+e17 wall 426.09426574222744 cpu 0.842932755

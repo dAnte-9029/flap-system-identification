@@ -41,9 +41,11 @@ def inspect_reads(gpus=(0,1),out=RES):
     assert (frame.loc[frame.active==1,'ms']>0).all()
     frame.query("member=='transformer_Full_17' and k in [0,1,2,10,29,30,31,99]").to_csv(out/'positions.csv',index=False)
 
-def harmonics(label,names):
+def harmonics(label,names,offset=0):
     ids=pd.read_parquet(LOCAL/DEV/(label+'_keys.parquet'))
-    co=np.load(LOCAL/DEV/(label+'_coeff.npy'),mmap_mode='r')[:,:,:,:len(names)+1]
+    co=np.load(LOCAL/DEV/(label+'_coeff.npy'),mmap_mode='r')
+    assert co.shape[3]>=1+offset+len(names)
+    co=co[:,:,:,[0,*range(offset+1,offset+1+len(names))]]
     rows=[]
     for ch,axis,h,j in [('v','vD',1,2),('w','q',2,1)]:
         subset=ids[ids.channel==ch]

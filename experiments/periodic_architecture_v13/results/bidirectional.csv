@@ -1,0 +1,9 @@
+network,axis,beats_all,common_PoolR,bidirectional
+gru,vN,False,False,False
+gru,vE,False,False,False
+gru,vD,False,True,False
+gru,q,False,False,False
+lstm,vN,False,False,False
+lstm,vE,False,False,False
+lstm,vD,False,True,False
+lstm,q,False,False,False

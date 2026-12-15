@@ -26,13 +26,14 @@ def definitions(early):
                 yield 'F17',n,'Separate',n,b,a
             if a in AX[2:]:yield 'F17P',n,'Separate',n,'RU',a
 
-def bootstrap(early=False,stage16=False):
+def bootstrap(early=False,stage16=False,stage17=False):
     df=pd.read_parquet(OUT/('e15.parquet' if early else 'flight_seed.parquet'))
     idx=['network','variant','axis','flight','seed']
     assert not df.duplicated(idx).any()
     keys=['family','network','variant','base','reference','axis']
     matrix=list(definitions(early))
     if stage16:matrix=[r for r in matrix if r[0] in ['F16','F16I']]
+    if stage17:matrix=[r for r in matrix if r[0] in ['F17','F17P']]
     fl=sorted(df.flight.unique())
     assert len(fl)==27
     ix=np.random.default_rng(17).integers(0,27,(10000,27))
@@ -67,6 +68,7 @@ def bootstrap(early=False,stage16=False):
     expected=d.set_index(keys,verify_integrity=True)
     answer=pd.read_csv(OUT/('e15.csv' if early else 'hypotheses.csv'))
     if stage16:answer=answer[answer.family.isin(['F16','F16I'])]
+    if stage17:answer=answer[answer.family.isin(['F17','F17P'])]
     answer=answer[answer.family.str.startswith('F')].set_index(keys,verify_integrity=True)
     assert len(answer)==len(expected)
     err=np.abs(expected.values-answer.loc[expected.index,expected.columns].values).max()

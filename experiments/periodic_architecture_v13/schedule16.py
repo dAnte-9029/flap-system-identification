@@ -9,7 +9,6 @@ def update(running):
         folder=LOCAL/row.member
         if row.stage=='E15':state='verified'
         elif (folder/'done.json').exists():state='done'
-        elif row.stage=='E17':state='paused'
         else:state='started' if folder.exists() else 'pending'
         states.append(state)
     jobs['status']=states
@@ -21,7 +20,8 @@ def update(running):
     jobs.to_csv(RES/'jobs.csv',index=False)
     return jobs
 
-def remaining():
+def remaining(stage):
+    assert stage in ("E16", "E17")
     from __main__ import freeze,idle
     with (LOCAL/'gpu1.lock').open('w') as lock,(LOCAL/'gpu0.lock').open('w') as old:
         for stream in [lock,old]:fcntl.flock(stream,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -33,10 +33,19 @@ def remaining():
         assert len(b)==8 and (b.source_gpu==0).all() and (b.gpu==1).all()
         orders=pd.read_csv(RES/'baseline1.csv').groupby('seed').batch_sha256.first()
         assert (b.batch_sha256==b.seed.map(orders)).all()
-        freeze([RES/'initial0.csv',RES/'baseline0.csv',D/'audit13.py',D/'fit13.py',D/'schedule16.py'],'dynamic16')
+        for key in ('research.yaml','models13.py','results/matrix.csv','results/data.json'):
+            assert digest(D/key)==json.loads((RES/'freeze.json').read_text())[rel(D/key)]
+        if stage=='E17':
+            for name,sha in json.loads((RES/'dynamic16.json').read_text()).items():
+                if not name.endswith('schedule16.py'):assert digest(D/name)==sha
+            arms=a[a.index.str.contains('Current|Mean|Separate')]
+            assert len(arms)==9 and (arms.groupby('reference')[['initial','shared','order','epochs']].nunique()==1).all().all()
+        freeze([RES/'initial0.csv',RES/'baseline0.csv',D/'audit13.py',D/'fit13.py',D/'schedule16.py',D/'run.py'],stage+'_dispatch')
         jobs=update({})
-        assert len(jobs.query("status=='paused'"))==9
-        selected=jobs.query("stage=='E16' and original_gpu==0 and status!='done'")
+        if stage=='E17':
+            assert (jobs.query("stage=='E16'").status=='done').all()
+            assert (jobs.query("stage=='E17' and original_gpu==1").status=='done').all()
+        selected=jobs.query("stage==@stage and original_gpu==0 and status!='done'")
         pending=selected.member.tolist()
         assert set(pending)<=set(a.index)
         active={}

@@ -5,8 +5,9 @@ K=['flight','network','variant','seed','axis']
 COL=['full',*METRICS]
 F=paired.weights(DEV)[1]
 
-def aggregate(label,names):
+def aggregate(label,names,offset=0):
     x=np.load(LOCAL/DEV/f'{label}_scores.npy')
+    x=x[:,:,offset:]
     win=pd.read_parquet(RES/DEV/'windows.parquet')
     assert x.shape==(2851,6,len(names),17) and win.window.is_unique
     rows=[]
@@ -64,7 +65,7 @@ def components(df):
     p=df.groupby(K[1:])[COL].mean()
     return pd.DataFrame({a:p.xs(a,level='axis')[c].pow(.5).groupby(level=[0,1]).mean() for a,c in PRIMARY.items()})
 
-def contrasts(df,early=False,stage16=False):
+def contrasts(df,early=False,stage16=False,stage17=False):
     data=df.set_index(K,verify_integrity=True).sort_index()
     weights=paired.weights(DEV)[0]
     rows=[]
@@ -91,7 +92,7 @@ def contrasts(df,early=False,stage16=False):
             family='F17P' if f=='F17' and ref=='RU' and a in ['vD','q'] else 'percent'
             rows.append((family,meta,*[z[1] for z in vals]))
     for a in PRIMARY:
-        for m in LEAD:
+        for m in ([] if stage17 else LEAD):
             if not stage16:
                 for b in (['mlp'] if a in ['vN','vE'] else R):add('F15',m,'Full','MLP' if b=='mlp' else 'RU',a,b)
             if early:continue
@@ -100,7 +101,7 @@ def contrasts(df,early=False,stage16=False):
             add('F16I',m,'PoolBoth','Full',a,interaction=True)
         if stage16:continue
         for m in R:
-            add('prior',m,'RC','RU',a)
+            if not stage17:add('prior',m,'RC','RU',a)
             if early:continue
             for v in ['Mean','Current','RU']:add('F17',m,'Separate',v,a)
             for v in ADD[:2]:add('branch',m,v,'RU',a)
@@ -123,5 +124,10 @@ def contrasts(df,early=False,stage16=False):
         out.append(t)
     table=pd.concat(out,ignore_index=True)
     if stage16:table=pd.concat([pd.read_csv(RES/'e15.csv'),table],ignore_index=True)
+    if stage17:
+        previous=pd.read_csv(RES/'hypotheses.csv',float_precision='round_trip')
+        keep=previous[~previous.variant.isin(ADD)]
+        assert len(keep[keep.family.str.startswith('F')])==44
+        table=pd.concat([keep,table],ignore_index=True)
     table.to_csv(RES/('e15.csv' if early else 'hypotheses.csv'),index=False)
     return table

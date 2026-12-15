@@ -32,9 +32,9 @@ def idle(g):
 if __name__=='__main__':
     task,*args=sys.argv[1:]
     start=time.monotonic()
-    if task in ('remaining16','e16','resume'):
+    if task in ('remaining16','e16','resume','e17'):
         from schedule16 import remaining
-        remaining()
+        remaining('E16' if task in ('remaining16','e16') else 'E17')
     elif task=='preflight':
         check_data()
         inputs.tapes(DEV,False)
@@ -47,13 +47,11 @@ if __name__=='__main__':
         from smoke import smoke
         smoke()
     elif task=='fit':
-        assert args[0].split("_")[1] in POOL, "E17 paused"
+        assert args[0] in set(matrix().query("stage!='E15'").member)
         from fit13 import fit
         fit(args[0])
     elif task=='status':
         print(pd.read_csv(RES/'jobs.csv').groupby(['stage','status']).size())
-    elif task in ['queue','e17']:
-        raise RuntimeError('E17 paused by request')
     else:
         import finish
         finish.run(task)

@@ -1,0 +1,33 @@
+network reference axis family   estimate     sim_lo     sim_hi  stable seed_sensitive below5
+    gru      Mean   vN    F17  -0.000834  -0.002383   0.000714     0.0           True    NaN
+    gru   Current   vN    F17   0.002581  -0.009856   0.015019     0.0           True    NaN
+    gru        RU   vN    F17  -0.058782  -0.088338  -0.029226    -1.0          False    NaN
+   lstm      Mean   vN    F17   0.000352  -0.001181   0.001886     0.0           True    NaN
+   lstm   Current   vN    F17  -0.010082  -0.020640   0.000475     0.0           True    NaN
+   lstm        RU   vN    F17  -0.013321  -0.044941   0.018298     0.0          False    NaN
+    gru      Mean   vE    F17  -0.000320  -0.001453   0.000814     0.0           True    NaN
+    gru   Current   vE    F17  -0.003513  -0.012076   0.005050     0.0           True    NaN
+    gru        RU   vE    F17  -0.029341  -0.041730  -0.016952    -1.0          False    NaN
+   lstm      Mean   vE    F17  -0.000850  -0.002199   0.000499     0.0          False    NaN
+   lstm   Current   vE    F17  -0.003067  -0.018068   0.011934     0.0           True    NaN
+   lstm        RU   vE    F17  -0.023754  -0.040150  -0.007357    -1.0          False    NaN
+    gru      Mean   vD    F17   0.000015  -0.000017   0.000047     0.0           True    NaN
+    gru   Current   vD    F17   0.000255  -0.000140   0.000649     0.0          False    NaN
+    gru        RU   vD    F17  -0.004798  -0.006713  -0.002882    -1.0          False    NaN
+   lstm      Mean   vD    F17  -0.000038  -0.000170   0.000093     0.0           True    NaN
+   lstm   Current   vD    F17   0.000448  -0.000052   0.000948     0.0          False    NaN
+   lstm        RU   vD    F17  -0.004966  -0.006671  -0.003260    -1.0          False    NaN
+    gru      Mean    q    F17   0.000057  -0.000018   0.000132     0.0           True    NaN
+    gru   Current    q    F17   0.000746  -0.000225   0.001718     0.0           True    NaN
+    gru        RU    q    F17  -0.032081  -0.037092  -0.027070    -1.0          False    NaN
+   lstm      Mean    q    F17  -0.000068  -0.000206   0.000069     0.0           True    NaN
+   lstm   Current    q    F17   0.001064  -0.000219   0.002347     0.0          False    NaN
+   lstm        RU    q    F17  -0.033134  -0.038504  -0.027763    -1.0          False    NaN
+    gru        RU   vD   F17P -19.687589 -23.551256 -15.823923    -1.0          False   True
+   lstm        RU   vD   F17P -17.205076 -20.908893 -13.501260    -1.0          False   True
+    gru        RU    q   F17P -25.471200 -29.812998 -21.129402    -1.0          False   True
+   lstm        RU    q   F17P -24.199974 -28.433458 -19.966489    -1.0          False   True
+score wall 7.420113912783563 cpu 8.064218068
+{'bootstrap': 4.753142324176451e-16, 'closure': 4.440892098500626e-16, 'new': 1.8207657603852567e-14, 'polar': 2.498001805406602e-16, 'bootstrap17': 2.3092638912203256e-14, 'projection17': 2.042810365310288e-14, 'closure_all': 4.440892098500626e-16, 'polar_all': 2.498001805406602e-16}
+verify wall 0.571533627808094 cpu 1.318800141
+figures wall 0.6779101239517331 cpu 0.746638626

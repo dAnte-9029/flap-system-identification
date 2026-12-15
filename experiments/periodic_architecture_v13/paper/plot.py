@@ -15,6 +15,7 @@ for i,ref,models,labels,title in [
     (16,'Full',['tcn','transformer'],['PoolH','PoolR','PoolBoth'],'Pooling historical and rollout records'),
     (17,'RU',['gru','lstm'],['Current','Mean','Separate'],'Adding a readout branch to recurrent predictors')]:
     if i==17 and '--e16' in sys.argv:continue
+    if i==16 and '--e17' in sys.argv:continue
     path=P/f'e{i}.csv'
     if '--redraw' not in sys.argv:
         d=pd.read_csv(P.parent/'results/hypotheses.csv')
