@@ -1,0 +1,3 @@
+model,valid,roll,yaw,yaw2,tas,gain,wins,best,rest,passed
+G,True,True,True,True,True,22.00156387296953,7,13,20.227524501736074,True
+N,True,True,True,True,True,22.125724204792345,7,15,18.663138756289758,True

@@ -1,0 +1,21 @@
+{
+  "dataset": "trajectory_v3_september_expanded",
+  "manifest": "46b50d0b23a32b40339a4c07526711d0ff88b55584d309a56807c56905d2817e",
+  "train": "cd95d9db29cfe741c2929d8730fbd09b26fafcc54107f5faa3cd9d49e861e46e",
+  "logs": 41,
+  "errors": {
+    "Z": 0.0,
+    "U": 0.0,
+    "Y": 0.0
+  },
+  "windows": {
+    "6": 4048,
+    "11": 1345,
+    "12": 5767,
+    "13": 3766,
+    "14": 2326,
+    "15": 3593,
+    "16": 2966,
+    "18": 2069
+  }
+}
