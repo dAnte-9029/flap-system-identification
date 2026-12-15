@@ -1,0 +1,30 @@
+{
+  "J": 0.05701252569269201,
+  "direction": 0,
+  "qualification": {
+    "G": true,
+    "N": true,
+    "P": true,
+    "D": true
+  },
+  "nominees": [],
+  "keep": "N",
+  "next": "identification",
+  "jobs": 21,
+  "updates": 126000,
+  "paths": 11313,
+  "events": 414,
+  "S": 157,
+  "baseline_rows": 35,
+  "checks": [
+    "fold_scales_bounds",
+    "batch_indices",
+    "initial_and_frozen_weights",
+    "step_rollout_future_and_P_invariance_21",
+    "shared_motion_and_plan_prefixes",
+    "response",
+    "daily_seed_and_decision"
+  ],
+  "float32": 1e-05,
+  "float64": 1e-09
+}
