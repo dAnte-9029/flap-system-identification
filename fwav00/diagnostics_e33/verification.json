@@ -1,0 +1,18 @@
+{
+  "days": 7,
+  "witness_steps": 6804,
+  "planning_cases": 3087,
+  "ordered_pairs_per_cell": 729,
+  "cells_per_scoring": 9261,
+  "scorings": [
+    "offset",
+    "raw"
+  ],
+  "discrete_mismatches": 0,
+  "max_abs_difference": 1.457167719820518e-16,
+  "summary_atol": 1e-09,
+  "prefix_atol": 1e-05,
+  "prefix_rtol": 1e-05,
+  "label_swap": "checked in e33_plan",
+  "route": "constraints"
+}
