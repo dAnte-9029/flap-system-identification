@@ -1,0 +1,17 @@
+{
+  "route": 3,
+  "events": 414,
+  "supported": 157,
+  "sign_tests": 2,
+  "yaw2_rows": 28,
+  "max_yaw2_diff": 3.552713678800501e-15,
+  "max_event_diff": 2.0463630789890885e-12,
+  "daily_rows": 28,
+  "gain_rows": 32,
+  "match_rows": 42,
+  "mid_T": 73.77377213457335,
+  "mid_C_gap": 75.93958302831729,
+  "H_AB": -51.620345351430906,
+  "H_C": 55.14756622913958,
+  "minimum_winning_pair_mean": 11.767183012889467
+}
