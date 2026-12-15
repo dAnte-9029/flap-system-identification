@@ -98,6 +98,9 @@ class AttentionBlock(nn.Module):
             i = torch.arange(length, device=x.device)
             lag = i[:, None] - i[None, :]
             mask, causal = (lag >= 0) & (lag < self.window), False
+        if hasattr(self, "lag_mask"):
+            size = k.size(2)
+            mask, causal = self.lag_mask[size-length:size, :size], False
         attn = F.scaled_dot_product_attention(q, k, v, attn_mask=mask, is_causal=causal)
         x = x + self.output(attn.transpose(1, 2).reshape(batch, length, width))
         x = x + self.ff(self.norm2(x))
