@@ -1,0 +1,21 @@
+{
+  "route": 1,
+  "adequate_days": 6,
+  "six_n": 148,
+  "coverage": true,
+  "aligned": true,
+  "limited": false,
+  "new_paths": 2484,
+  "new_on_S": 942,
+  "events": 414,
+  "symbol_tests": 2,
+  "prefix_error": 0.0,
+  "G_roll_error": 0.0,
+  "max_K_error": 9.094947017729282e-13,
+  "event_error": 9.094947017729282e-13,
+  "E22_daily_error": 3.552713678800501e-14,
+  "S_U": 53.38395579028524,
+  "mid_U": 39.60774353759589,
+  "S_D": 50.182249936337136,
+  "S6_D": 52.42879641812326
+}
