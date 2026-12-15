@@ -1,0 +1,26 @@
+{
+  "old_K": [
+    0.9854596971226596,
+    0.9083175245356282
+  ],
+  "donor_checks": 9408,
+  "actions_checked": 266805,
+  "mismatches": 0,
+  "delta": 0.058403387985922706,
+  "V": 0.3550460941147353,
+  "delta_max": 0.3341775569721276,
+  "max_cost_error": 7.105427357601002e-15,
+  "checks": [
+    "calibration",
+    "E28_U0_U",
+    "masked_windows",
+    "late_perturbation",
+    "same_center",
+    "five_schedules",
+    "paid_K_J",
+    "oracle_middle",
+    "contributions",
+    "F",
+    "route"
+  ]
+}

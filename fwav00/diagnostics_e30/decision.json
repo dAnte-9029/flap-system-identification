@@ -1,0 +1,90 @@
+{
+  "cells": 53361,
+  "coverage_ok": true,
+  "comparisons": {
+    "E_B": {
+      "mean": 0.07927192512853036,
+      "days": 6,
+      "seeds": 3,
+      "best_day": 16,
+      "without_best": 0.06644362875239511,
+      "without11": 0.1112206431762195,
+      "supported": true
+    },
+    "L_B": {
+      "mean": 0.05840338798592243,
+      "days": 4,
+      "seeds": 3,
+      "best_day": 6,
+      "without_best": 0.033509645747444354,
+      "without11": 0.06864551130810566,
+      "supported": false
+    },
+    "E_L": {
+      "mean": 0.02086853714260794,
+      "days": 3,
+      "seeds": 3,
+      "best_day": 12,
+      "without_best": -0.005199721047621092,
+      "without11": 0.042575131868113854,
+      "supported": false
+    },
+    "tail_L": {
+      "mean": 0.0817536756410687,
+      "days": 6,
+      "seeds": 3,
+      "best_day": 15,
+      "without_best": 0.06887734388987905,
+      "without11": 0.10602147036840133,
+      "supported": true
+    },
+    "O_E": {
+      "mean": 0.08026791090628217,
+      "days": 5,
+      "seeds": 3,
+      "best_day": 6,
+      "without_best": 0.0462474626304493,
+      "without11": 0.07981777638251247,
+      "supported": true
+    },
+    "O_L": {
+      "mean": 0.10113644804889012,
+      "days": 6,
+      "seeds": 3,
+      "best_day": 16,
+      "without_best": 0.08509768651544597,
+      "without11": 0.12239290825062632,
+      "supported": true
+    },
+    "oldU_E": {
+      "mean": 0.07355158277140719,
+      "days": 7,
+      "seeds": 3,
+      "best_day": 11,
+      "without_best": 0.051934776073180776,
+      "without11": 0.051934776073180776,
+      "supported": true
+    }
+  },
+  "delta": 0.05840338798592226,
+  "relative": 0.05701514950706174,
+  "delta_max": 0.3341775569721274,
+  "gap": 0.27577416898620516,
+  "threshold": 0.10243485896443819,
+  "passed": false,
+  "beats_early_tail": true,
+  "route": "late_cost_difference",
+  "fact_rmse": [
+    7.873735233999505,
+    6.718693615705707
+  ],
+  "V": 0.35504609411473526,
+  "middle": 0.6901710326722545,
+  "yaw": 1.5298887230622982,
+  "roll": 0.5765090443867316,
+  "correct_gain": 0.1666945913993984,
+  "wrong_gain": -0.08742266627086803,
+  "correct_weight": 0.10805803363168459,
+  "wrong_weight": 0.0641542341955565,
+  "tie_weight": 0.0
+}

@@ -1,0 +1,51 @@
+{
+  "plan": "8ee6863",
+  "baseline": "cb4c6f2",
+  "dataset": "trajectory_v3_september_expanded/train",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "mode": 3,
+  "targets": [
+    0,
+    30,
+    0.25
+  ],
+  "prefix": "E28 E0",
+  "leaves": [
+    "A",
+    "L",
+    "B",
+    "H",
+    "A'",
+    "L'",
+    "B'",
+    "H'"
+  ],
+  "windows": [
+    1,
+    4
+  ],
+  "branch": [
+    3,
+    6
+  ],
+  "terminal": 9,
+  "dt": 0.2,
+  "roll": 0.25,
+  "eps": 1e-09,
+  "minimum": 0.1,
+  "relative": 0.1,
+  "calibration_rows": 1482
+}
