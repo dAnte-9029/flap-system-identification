@@ -1,0 +1,49 @@
+{
+  "plan": "a265d26",
+  "baseline": "175a3a0",
+  "dataset": "trajectory_v3_september_expanded/train",
+  "support": "E30 S8",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "mode": 3,
+  "targets": [
+    0,
+    30,
+    0.25
+  ],
+  "cells_per_policy": 53361,
+  "late_index": 4,
+  "branch": 6,
+  "end": 9,
+  "roll": 0.25,
+  "calibration_rows": [
+    221,
+    242,
+    177,
+    217,
+    194,
+    209,
+    222
+  ],
+  "mass": 0.25,
+  "bandwidth_floor": 1e-06,
+  "sd_floor": 1e-09,
+  "tolerance": 1e-09,
+  "primary": 0.05,
+  "absolute": 0.1,
+  "relative": 0.1,
+  "required_days": 5,
+  "required_seeds": 2
+}

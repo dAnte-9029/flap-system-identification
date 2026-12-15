@@ -1,0 +1,22 @@
+{
+  "gap_checks_including_B": 213444,
+  "new_choices": 160083,
+  "mismatches": 0,
+  "max_gap_error_deg": 1.9317880628477724e-14,
+  "max_weight_error": 9.71445146547012e-17,
+  "G": 0.02050932175366861,
+  "checks": [
+    "E30_actions_and_scores",
+    "fold_identity",
+    "masked_observations",
+    "shared_middle",
+    "equal_means",
+    "constant_kernel",
+    "tie_break",
+    "leaf_expectations",
+    "K_J_tail",
+    "missed_wrong",
+    "same_rule_decomposition",
+    "support_and_route"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "comparisons": {
+    "G": {
+      "mean": 0.020509321753668607,
+      "days": 6,
+      "seeds": 3,
+      "best_day": 16,
+      "without_best": 0.013537497679568628,
+      "without11": 0.034761891913117564,
+      "support": true
+    },
+    "G_shape": {
+      "mean": 0.003823035150933744,
+      "days": 5,
+      "seeds": 3,
+      "best_day": 11,
+      "without_best": 0.0022569330859794367,
+      "without11": 0.0022569330859794367,
+      "support": true
+    },
+    "B_M11": {
+      "mean": 0.016686286602734864,
+      "days": 5,
+      "seeds": 3,
+      "best_day": 12,
+      "without_best": 0.00900370707176734,
+      "without11": 0.03250495882713813,
+      "support": true
+    },
+    "E_D11": {
+      "mean": 0.09978124688219896,
+      "days": 6,
+      "seeds": 3,
+      "best_day": 16,
+      "without_best": 0.07998112643196374,
+      "without11": 0.14598253508933706,
+      "support": true
+    },
+    "L_D11": {
+      "mean": 0.07891270973959105,
+      "days": 5,
+      "seeds": 3,
+      "best_day": 6,
+      "without_best": 0.05297671144119507,
+      "without11": 0.10340740322122323,
+      "support": true
+    },
+    "D01_D11": {
+      "mean": 0.05571531747160674,
+      "days": 4,
+      "seeds": 3,
+      "best_day": 6,
+      "without_best": 0.031126410596078364,
+      "without11": 0.06550942904140404,
+      "support": false
+    }
+  },
+  "main_passed": false,
+  "shape_supported": true,
+  "delta_same": 0.05571531747160696,
+  "best_single": 1.0011511973763978,
+  "gain_vs_best": 0.05571531747160696,
+  "relative_vs_best": 0.05565125189643054,
+  "promote": false,
+  "route": "middle_with_late_choice",
+  "retain": "pi11",
+  "missed_saved": 0.03436176561024057,
+  "wrong_saved": -0.013852443856571956,
+  "shape_disagree": 0.010330771427028113,
+  "middle_disagree": 0.10176428848524133,
+  "middle_gain": 0.05750951898693366,
+  "tail_gain": -0.0017942015153268956
+}
