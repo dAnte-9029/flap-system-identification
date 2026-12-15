@@ -1,0 +1,22 @@
+{
+  "delta": 0.015748402913637577,
+  "relative": 0.017337993034637147,
+  "positive_days": 6,
+  "positive_seeds": 2,
+  "best_day": 16,
+  "without_best": 0.006737274653172253,
+  "without11": 0.052293432585283565,
+  "update": 0.07714217258703131,
+  "sign_gain": -0.015373487957611839,
+  "magnitude_gain": 0.03112189087124947,
+  "magnitude_days": 4,
+  "magnitude_supported": false,
+  "prediction_days": 4,
+  "prediction_stable": false,
+  "prefix_loss": 0.3963016904192329,
+  "Kpsi": 0.0022921349772475454,
+  "passed": false,
+  "route": "turn_history",
+  "fallback_cells": 0,
+  "fallback_facts": 0
+}

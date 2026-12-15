@@ -1,0 +1,25 @@
+{
+  "outer": 7,
+  "inner": 42,
+  "rows": 1482,
+  "dummy_max_error": 1.2434497875801753e-14,
+  "starts": 147,
+  "cells_per_policy": 53361,
+  "choice_mismatches": 0,
+  "delta": 0.015748402913637587,
+  "Kpsi": 0.0022921349772475463,
+  "J_E0": 1.3818077518943648,
+  "J_E1": 1.359434182513095,
+  "route": "turn_history",
+  "tolerance": 1e-09,
+  "checks": [
+    "day_exclusion",
+    "centered_xi",
+    "masked_choices",
+    "endpoint_identity",
+    "daily_cost_differences",
+    "common_prefix_loss",
+    "switch_contributions",
+    "both_rmse"
+  ]
+}
