@@ -1,0 +1,65 @@
+{
+  "protocol": "105d2e5503014039631844daf9be06f6a8e26e51",
+  "baseline": "2bc5dbe68f09e58f8d9d706cca8c8594a6d971ab",
+  "implementation": "2a8017244adf196b8a64b96d4c65e59c15c54005",
+  "dataset": "trajectory_v3_september_expanded",
+  "split": "E37 train-only S15, mode 3",
+  "identity": "../diagnostics_e37/config.json",
+  "inputs": "/home/zn/fwav00-e37/",
+  "local": "/home/zn/fwav00-e38/",
+  "folds": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "calibration_rows": [
+    215,
+    235,
+    171,
+    212,
+    188,
+    202,
+    217
+  ],
+  "models": [
+    "E21 N",
+    "E24 P"
+  ],
+  "P_seeds": [
+    17,
+    29,
+    43
+  ],
+  "device": "cpu",
+  "threads_per_fold": 1,
+  "deterministic": true,
+  "precision": "E37 native replay, float64 evaluation",
+  "python": "3.11.14",
+  "numpy": "1.26.0",
+  "torch": "2.7.0+cu128",
+  "pandas": "2.3.3",
+  "policy": "policy.json",
+  "a": [
+    0,
+    1,
+    2
+  ],
+  "q": [
+    1,
+    2
+  ],
+  "reused_exit": [
+    6,
+    10
+  ],
+  "coverage_min": {
+    "starts": 100,
+    "flights": 20,
+    "days": 6,
+    "days_with_two_flights_three_starts": 5
+  }
+}

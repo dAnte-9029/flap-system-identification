@@ -1,0 +1,18 @@
+{
+  "solver_origins": 7,
+  "solver_centers": 147,
+  "solver_branch_steps": 1470,
+  "scoring_cells_per_mode": 18018,
+  "discrete_mismatches": 0,
+  "max_abs": 1.2212453270876722e-15,
+  "tolerance": 1e-09,
+  "native_atol_rtol": 1e-05,
+  "masked_future": true,
+  "label_swap": true,
+  "synthetic": {
+    "fixed": 0.5,
+    "separable": 1,
+    "identical": 0.5
+  },
+  "route": "B_exit_bias"
+}

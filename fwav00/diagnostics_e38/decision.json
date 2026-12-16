@@ -1,0 +1,7 @@
+{
+  "coverage": true,
+  "positive_days": 4,
+  "min_deleted": -0.005582505443476122,
+  "passed": false,
+  "route": "B_exit_bias"
+}
