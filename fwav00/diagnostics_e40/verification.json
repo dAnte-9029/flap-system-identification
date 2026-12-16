@@ -1,0 +1,15 @@
+{
+  "max_abs": 2.0816681711721685e-16,
+  "tolerance": 1e-09,
+  "discrete_mismatches": 0,
+  "main_cells": 282072,
+  "common_cells": 178794,
+  "diagonal_cells": 6006,
+  "inner_holdouts": 42,
+  "solves": 858,
+  "heldout_input_mask": true,
+  "examples": [
+    "singleton",
+    "two_opposite"
+  ]
+}

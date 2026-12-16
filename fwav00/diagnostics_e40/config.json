@@ -1,0 +1,82 @@
+{
+  "protocol": "1c6d982576abbd9db29ed197c7f4d3f8bfcc6ab7",
+  "baseline": "b32d6d0ed83348bfc416e00bd11648c160eae535",
+  "implementation": "9cd68b0e2a6380cda2fa34aeba87fc50fcc14f01",
+  "dataset": "trajectory_v3_september_expanded",
+  "split": "train only, E37 S15 / complete facts, mode 3",
+  "identity": "../diagnostics_e37/config.json",
+  "policy": "../diagnostics_e38/policy.json",
+  "inputs": {
+    "/home/zn/fwav00-e37/": [
+      "data",
+      "support",
+      "facts{d}",
+      "cal{d}"
+    ],
+    "/home/zn/fwav00-e38/": [
+      "common",
+      "settings",
+      "policy{d}"
+    ],
+    "/home/zn/fwav00-e39/": [
+      "decisions"
+    ]
+  },
+  "local": "/home/zn/fwav00-e40/",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "receivers": [
+    10,
+    1,
+    43,
+    23,
+    33,
+    25,
+    8
+  ],
+  "full": [
+    25,
+    5,
+    69,
+    28,
+    52,
+    38,
+    23
+  ],
+  "calibration": [
+    215,
+    235,
+    171,
+    212,
+    188,
+    202,
+    217
+  ],
+  "model": "E21 N_d (E38 common predictions, E37 fold-specific residuals)",
+  "solver": "e38_plan.solve",
+  "inner_fit_days": 5,
+  "inner_holdouts": 42,
+  "solves": 858,
+  "weighting": "equal days, equal rows within day, equal 42 branches",
+  "primary": "L_pair",
+  "secondary": "L_reuse",
+  "min_gain": 0.01,
+  "positive_days_min": 5,
+  "all_deletions_positive": true,
+  "epsilon": 1e-09,
+  "python": "3.11.14",
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "torch": "2.7.0+cu128",
+  "precision": "float64",
+  "device": "cpu",
+  "deterministic": true,
+  "threads": 1
+}

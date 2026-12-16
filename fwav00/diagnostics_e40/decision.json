@@ -1,0 +1,15 @@
+{
+  "L_pair": {
+    "positive": 4,
+    "eligible": 6,
+    "min_deleted": -0.0009947860939613258,
+    "passed": false
+  },
+  "L_reuse": {
+    "positive": 7,
+    "eligible": 7,
+    "min_deleted": 0.01584272013539618,
+    "passed": true
+  },
+  "route": "shared_stopping"
+}
