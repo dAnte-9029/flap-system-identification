@@ -1,0 +1,70 @@
+{
+  "protocol": "66f0dabbcccf78fefff28b7992f82a216cb6a80b",
+  "baseline": "b9af81e3830e1d1377c5a687b7bac4cf4d0c4f26",
+  "implementation": "b17170676bee13cfe425dbe46f076db569281fe8",
+  "dataset": "trajectory_v3_september_expanded",
+  "split": "E37 train S15, E38 common",
+  "identity": "../diagnostics_e38/config.json",
+  "policy": "../diagnostics_e38/policy.json",
+  "inputs": {
+    "/home/zn/fwav00-e37/": [
+      "data",
+      "support",
+      "facts{d}"
+    ],
+    "/home/zn/fwav00-e38/": [
+      "common",
+      "settings",
+      "paths{d}",
+      "policy{d}",
+      "offset",
+      "raw"
+    ]
+  },
+  "local": "/home/zn/fwav00-e39/",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "models": [
+    "N",
+    "P17",
+    "P29",
+    "P43"
+  ],
+  "step_s": 0.2,
+  "decision_point": "r-1",
+  "anchor": "r",
+  "endpoints": [
+    13,
+    14,
+    15
+  ],
+  "offset": [
+    "PPP",
+    "PNP",
+    "PPN",
+    "PNN",
+    "NNN",
+    "NPP"
+  ],
+  "raw": [
+    "PPP",
+    "PNN"
+  ],
+  "primary": "offset R_P",
+  "min_R_P": 0.01,
+  "positive_days_min": 5,
+  "all_deletions_positive": true,
+  "epsilon": 1e-09,
+  "python": "3.11.14",
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "precision": "float64",
+  "threads": 1
+}

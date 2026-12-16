@@ -1,0 +1,8 @@
+{
+  "positive_days": 3,
+  "min_deleted": -0.005529930567005054,
+  "passed": false,
+  "PNN_at_least_one": false,
+  "component": "joint",
+  "route": "separate_days"
+}

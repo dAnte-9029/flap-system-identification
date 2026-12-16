@@ -1,0 +1,16 @@
+{
+  "discrete_mismatches": 0,
+  "max_abs": 2.842170943040401e-14,
+  "tolerance": 1e-09,
+  "P_cells_per_mode": 18018,
+  "N_cells": 6006,
+  "masked_future": true,
+  "locked_exits": true,
+  "interaction": [
+    1,
+    0.5,
+    0.5
+  ],
+  "decompositions": 2,
+  "route": "separate_days"
+}
