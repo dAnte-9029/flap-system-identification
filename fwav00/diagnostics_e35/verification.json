@@ -1,0 +1,25 @@
+{
+  "toy": {
+    "worlds": 8,
+    "identical_M": 0.0,
+    "deterministic_I": 0.0,
+    "A": 0.46308207931495504,
+    "B": 0.5738358413700898,
+    "C": 0.6458257867059274,
+    "max_error": 6.261657858885883e-14,
+    "min_gap": -2.220446049250313e-16
+  },
+  "solutions": 3100,
+  "scenario_count": 3072,
+  "max_errors": {
+    "row": 8.325284905907893e-13,
+    "column": 8.326672684688674e-17,
+    "negative": 0.0,
+    "excess": 3.469446951953614e-15,
+    "gap": 8.305856002976952e-14
+  },
+  "max_abs_error": 1.3877787807814457e-16,
+  "discrete_mismatches": 0,
+  "shift_replacement": "NaN offsets, exact pre-draw inputs, all 3072 scenario certificates and daily results checked",
+  "route": "remaining_turn"
+}
