@@ -1,0 +1,103 @@
+{
+  "protocol": "b4fe99be40575520a5f5acb42effb60a8575ed90",
+  "baseline": "49330af1eeb02fdac3cb66d2ec927fbdecb09694",
+  "implementation": "b9ed6a2dcd9be766829a6690a262a392706810af",
+  "dataset": "trajectory_v3_september_expanded",
+  "split": "train, mode 3, E38 S15",
+  "identity": "../diagnostics_e21/identity.json",
+  "task": "../diagnostics_e38/policy.json",
+  "reference": "../diagnostics_e41/summary.csv",
+  "inputs": {
+    "/home/zn/fwav00-e21/": [
+      "data",
+      "fit{d}"
+    ],
+    "/home/zn/fwav00-e24/": [
+      "frozen P weights, completion metadata"
+    ],
+    "/home/zn/fwav00-e37/": [
+      "data",
+      "facts{d}",
+      "support"
+    ],
+    "/home/zn/fwav00-e38/": [
+      "common",
+      "policy{d}",
+      "paths{d}",
+      "settings",
+      "offset",
+      "raw"
+    ]
+  },
+  "local": "/home/zn/fwav00-e42/",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "starts": [
+    10,
+    1,
+    43,
+    23,
+    33,
+    25,
+    8
+  ],
+  "model_axis": [
+    "N",
+    "P17",
+    "P29",
+    "P43"
+  ],
+  "step_s": 0.2,
+  "levels": [
+    1,
+    -1
+  ],
+  "q": [
+    1,
+    2
+  ],
+  "r": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "k": "r+q+1 through 14-q inclusive",
+  "decision_point": "k-1",
+  "roll_limit_deg": 10,
+  "old": 36,
+  "matched": 210,
+  "boundary": 42,
+  "segment_U": [
+    "4 deg",
+    "3 deg",
+    0.07
+  ],
+  "primary": "P offset delta",
+  "minimum": 0.047619047619047616,
+  "days_min": 5,
+  "daily_delta_min": 0.01,
+  "deleted_delta_min": 0.01,
+  "cross_delta_min": 0.01,
+  "K_min": 0.01,
+  "K_positive_days_min": 5,
+  "deleted_K_positive": true,
+  "epsilon": 1e-09,
+  "python": "3.11.14",
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "torch": "2.7.0+cu128",
+  "precision": "E37 native replay, float64 scores",
+  "device": "cpu",
+  "deterministic": true,
+  "threads_per_fold": 1
+}

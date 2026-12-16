@@ -1,0 +1,25 @@
+{
+  "discrete_mismatches": 0,
+  "max_abs": 2.220446049250313e-16,
+  "score_atol": 1e-09,
+  "native_atol_rtol": 1e-05,
+  "max_prefix_abs": 0.0,
+  "step_audit_starts": 7,
+  "step_audit_model_paths": 7056,
+  "step_witnesses": 98784,
+  "segment_witnesses": 36036,
+  "counts": [
+    36,
+    210,
+    42
+  ],
+  "both_bank_signs": true,
+  "last_k": 13,
+  "no_window_q2_r10": true,
+  "masked_future": true,
+  "cells": {
+    "offset": 18018,
+    "raw": 18018,
+    "N": 6006
+  }
+}

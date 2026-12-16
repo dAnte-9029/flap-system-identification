@@ -1,0 +1,10 @@
+{
+  "primary": false,
+  "days_at_one_point": 6,
+  "minimum_deleted_delta": 0.010082561414293803,
+  "cross": false,
+  "K_pass": true,
+  "K_positive": 5,
+  "minimum_deleted_K": 0.00706424509592693,
+  "route": "rescue_B"
+}
