@@ -1,0 +1,102 @@
+{
+  "protocol": "911dde30fa4b0e98a12c7e10199b40c2a1111ac1",
+  "baseline": "068cdfceac80658585dd1850be5c931fedec9d7a",
+  "implementation": "c8c9c0fcdffb36b3e65dd75f0f227c08fa327f3a",
+  "dataset": "trajectory_v3_september_expanded",
+  "split": "train, mode 3, leave date out",
+  "identity": "../diagnostics_e21/identity.json",
+  "task": "../diagnostics_e38/policy.json",
+  "inputs": {
+    "/home/zn/fwav00-e21/": [
+      "data",
+      "fit{d}"
+    ],
+    "/home/zn/fwav00-e37/": [
+      "data",
+      "cal{d}",
+      "facts{d}",
+      "support"
+    ],
+    "/home/zn/fwav00-e38/": [
+      "common",
+      "policy{d}",
+      "paths{d}",
+      "settings",
+      "offset",
+      "raw"
+    ]
+  },
+  "local": "/home/zn/fwav00-e41/",
+  "days": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "P_seeds": [
+    17,
+    29,
+    43
+  ],
+  "new_replay": "E21 N_d only",
+  "train_B": "exclude outer d and receiver day h, five equal days, all complete calibration donors",
+  "test_B": "original six-day E38 policy",
+  "minimum_training_days": 5,
+  "theta_deg": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "order": [
+    "bias",
+    "trend",
+    "roll"
+  ],
+  "features": [
+    "x",
+    "clip((eyaw[j]-eyaw[j-2])/2)",
+    "clip(eroll[j]/10)"
+  ],
+  "tie_break": [
+    "norm_squared",
+    "abs(trend)+abs(roll)",
+    "lexicographic"
+  ],
+  "free_exit_indices": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "forced_exit": 10,
+  "threshold_deg": [
+    2,
+    10
+  ],
+  "terminal_points": [
+    13,
+    14,
+    15
+  ],
+  "primary": "P offset D_S - max(B_S,Z_S)",
+  "minimum": 0.01,
+  "positive_days_min": 5,
+  "all_deletions_positive": true,
+  "raw_positive": true,
+  "dual_guard": "offset D_J >= B_J - epsilon",
+  "epsilon": 1e-09,
+  "python": "3.11.14",
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "torch": "2.7.0+cu128",
+  "precision": "E37 native N, float64 scores",
+  "device": "cpu",
+  "deterministic": true,
+  "threads_per_fold": 1
+}

@@ -1,0 +1,40 @@
+{
+  "coverage": true,
+  "primary": false,
+  "raw_positive": false,
+  "dual_ok": false,
+  "upgrade": false,
+  "route": "one_correction",
+  "offset": {
+    "G": {
+      "value": -0.003509591384428884,
+      "positive": 1,
+      "minimum": -0.007930502117812543,
+      "passed": false
+    },
+    "D_I": {
+      "value": 0.0005012970963425845,
+      "positive": 3,
+      "minimum": -0.0032511322235791312,
+      "passed": false
+    },
+    "D_F": {
+      "value": 0.0041347195290572375,
+      "positive": 3,
+      "minimum": -0.00046716584043850207,
+      "passed": false
+    }
+  },
+  "raw_G": {
+    "value": -0.006614067704274251,
+    "positive": 3,
+    "minimum": -0.01340825134682569,
+    "passed": false
+  },
+  "N_G": {
+    "value": -0.04602142689351994,
+    "positive": 0,
+    "minimum": -0.05646944248688436,
+    "passed": false
+  }
+}

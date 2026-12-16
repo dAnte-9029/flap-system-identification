@@ -1,0 +1,17 @@
+{
+  "training_grid_origins": 7,
+  "training_branch_rules": 36750,
+  "masked_outer": true,
+  "masked_B_day": true,
+  "masked_future": true,
+  "zero_and_forced": true,
+  "discrete_mismatches": 0,
+  "max_abs": 3.410605131648481e-13,
+  "tolerance": 1e-09,
+  "native_atol_rtol": 1e-05,
+  "branch_cells_per_method": {
+    "offset": 18018,
+    "raw": 18018,
+    "N": 6006
+  }
+}
