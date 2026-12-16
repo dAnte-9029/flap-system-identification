@@ -1,0 +1,10 @@
+{
+  "delta_offset": -0.009964834418615898,
+  "threshold": 0.047619047619047616,
+  "positive_days": 1,
+  "minimum_deleted": -0.014992643522055288,
+  "delta_raw": -0.019097396534371314,
+  "passed": false,
+  "route": "completion_window",
+  "reference": null
+}

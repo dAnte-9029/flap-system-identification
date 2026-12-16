@@ -1,0 +1,14 @@
+{
+  "cells": 37044,
+  "initial_pairs": 6174,
+  "feedback_pairs": 37044,
+  "masked_future": true,
+  "swapped_labels": true,
+  "R1_prior_equals_R0": true,
+  "E33_Pair": true,
+  "native_prefix_max_abs": 0.0,
+  "discrete_mismatches": 0,
+  "max_abs_error": 1.8561541192951836e-16,
+  "atol": 1e-09,
+  "route": "completion_window"
+}
