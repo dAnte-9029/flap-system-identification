@@ -1,0 +1,117 @@
+{
+  "protocol": "1bcc85de5654d5fde779bdf80ba857a044ff783f",
+  "baseline": "7e90f467bc67e84cc08739d5cbc4a26b69ad236d",
+  "implementation": "69d7b7c9b65ae18ad3083c688764c603c8dafc62",
+  "train_identity": {
+    "dataset": "trajectory_v3_september_expanded",
+    "manifest": "46b50d0b23a32b40339a4c07526711d0ff88b55584d309a56807c56905d2817e",
+    "train": "cd95d9db29cfe741c2929d8730fbd09b26fafcc54107f5faa3cd9d49e861e46e",
+    "logs": 41,
+    "errors": {
+      "Z": 0.0,
+      "U": 0.0,
+      "Y": 0.0
+    },
+    "windows": {
+      "6": 4048,
+      "11": 1345,
+      "12": 5767,
+      "13": 3766,
+      "14": 2326,
+      "15": 3593,
+      "16": 2966,
+      "18": 2069
+    }
+  },
+  "cohorts": [
+    "E27 metadata mode 3",
+    "S27 E33 support",
+    "S15 full record and common support"
+  ],
+  "folds": [
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18
+  ],
+  "models": [
+    "E21 N",
+    "E24 P only"
+  ],
+  "P_seeds": [
+    17,
+    29,
+    43
+  ],
+  "device": "cpu",
+  "threads": 1,
+  "deterministic": true,
+  "precision": "native E33 replay, float64 scores",
+  "python": "3.11.14",
+  "torch": "2.7.0+cu128",
+  "numpy": "1.26.0",
+  "pandas": "2.3.3",
+  "cache": "/home/zn/fwav00-e37/",
+  "step_s": 0.2,
+  "steps": 15,
+  "centers_deg": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "offsets_deg": [
+    -4,
+    4
+  ],
+  "deadlines_s": [
+    2,
+    3
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "leaves": 27,
+  "pairs": 243,
+  "first_motion_step": 4,
+  "consecutive": 3,
+  "tolerance_deg": [
+    2,
+    10
+  ],
+  "tie": 1e-09,
+  "primary": "offset V",
+  "promotion": {
+    "V_min": 0.01,
+    "positive_days_min": 5,
+    "all_deleted_positive": true,
+    "raw_positive": true
+  },
+  "coverage_min": {
+    "origins": 100,
+    "flights": 20,
+    "days": 6,
+    "days_with_two_flights_three_origins": 5
+  }
+}

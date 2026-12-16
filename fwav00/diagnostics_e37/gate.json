@@ -1,0 +1,10 @@
+{
+  "starts": 143,
+  "flights": 30,
+  "days": 7,
+  "qualified_days": 6,
+  "coverage": true,
+  "N": true,
+  "P": true,
+  "formal": true
+}

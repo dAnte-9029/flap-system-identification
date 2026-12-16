@@ -1,0 +1,22 @@
+{
+  "plan_max_abs": 2.1316282072803006e-14,
+  "score_max_abs": 1.3010426069826053e-16,
+  "support_witnesses": 216216,
+  "folds": 7,
+  "centers": 3003,
+  "discrete_mismatches": 0,
+  "native_atol_rtol": 1e-05,
+  "score_atol": 1e-09,
+  "examples": [
+    "earliest_pair_both_deadlines",
+    "one_point",
+    "mixed_leaves",
+    "different_times",
+    "exact_deadline",
+    "fixed_0.50_known_0.625"
+  ],
+  "masked_P": true,
+  "masked_long_tail_for_short": true,
+  "reverse_labels": true,
+  "route": "observed_exit"
+}
