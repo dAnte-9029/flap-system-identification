@@ -1,0 +1,42 @@
+{
+  "R": {
+    "w0": -0.047619047619047616,
+    "wN": -0.0334396662673373,
+    "star": 0.12510378652299736
+  },
+  "tight": {
+    "w0": [
+      "offset/delta_F",
+      "raw/delta_F"
+    ],
+    "wN": [
+      "offset/delta_F"
+    ],
+    "star": [
+      "offset/G",
+      "offset/G_without_13",
+      "offset/G_without_15",
+      "offset/G_without_16",
+      "raw/G",
+      "raw/G_without_6",
+      "raw/G_without_13",
+      "raw/G_without_15",
+      "raw/G_without_16"
+    ]
+  },
+  "route": "prediction_and_disturbance",
+  "certificate": {
+    "primal": 0.12510378652299747,
+    "dual": 0.12510378652299747,
+    "primal_residual": 4.440892098500626e-16,
+    "dual_residual": 5.828670879282072e-16,
+    "gap": 0.0,
+    "variables": 3424,
+    "equalities": 294,
+    "inequalities": 1026,
+    "tolerance": 1e-09,
+    "direct_error": 1.1102230246251565e-16,
+    "lower": 0.12510378652299736,
+    "upper": 0.12510378652299747
+  }
+}

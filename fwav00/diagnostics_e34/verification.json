@@ -1,0 +1,17 @@
+{
+  "e33_reproduced": [
+    "summary_gap8",
+    "deletions",
+    "planners"
+  ],
+  "n_scores": 3087,
+  "interval_cells": 18522,
+  "ordered_pairs_per_cell": 729,
+  "conditions": 54,
+  "G_recomputed": 90,
+  "discrete_mismatches": 0,
+  "max_abs_error": 3.552713678800501e-15,
+  "atol": 1e-09,
+  "lp_atol": 1e-08,
+  "input_isolation": "N-only file allowlist in e34_lock, exact locked-array comparison on rerun"
+}
