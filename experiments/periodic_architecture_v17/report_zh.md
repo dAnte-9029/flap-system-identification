@@ -44,3 +44,16 @@ C2 第一名在两组中都从 0.5 秒的 GRU 变为 1 秒和 1.5 秒的 TCN。1
 |---|---|---|---|
 |开发|[得分](results/development/performance_and_ranks.csv)|[对比](results/development/paired_contrasts.csv)|[明细](results/development/flight_seed_axis_mse.parquet)|
 |历史留出|[得分](results/historical_holdout/performance_and_ranks.csv)|[对比](results/historical_holdout/paired_contrasts.csv)|[明细](results/historical_holdout/flight_seed_axis_mse.parquet)|
+
+## 补充实验 · C1_raw 自主递推前 0.5 s
+
+仅使用 development 的 27 航次、2,851 个窗口。历史和预测均为 RAW。取自主递推的 (0, 0.5] s 全段，在各自原始采样时刻计算六轴误差。每轴先在窗内平均平方误差，再在航次内等权平均各窗，最后等权平均各航次并开方。各轴 RMSE 除以同轴 RAW 初值保持基准的 RMSE 后取六轴均值，再平均种子 17、29、43 的得分。分数越低越好。
+
+| 训练时域 | TCN | Transformer |
+|---|---:|---:|
+| 0.5 s | 0.4402 | 0.4609 |
+| 1.0 s | 0.4525 | 0.4798 |
+| 1.5 s | 0.4719 | 0.4953 |
+| 2.0 s | 0.4821 | 0.5135 |
+
+在保有 V17 本地缓存的工作树中运行 [short_raw.py](short_raw.py)。1.5 s 档核验权重和预测摘要后直接重评缓存，其他三档使用 V17 继承的 V10-lite 逐航次 MSE 复算。[完整精度与逐种子得分](results/development/C1_raw_first_0.5s.csv)
