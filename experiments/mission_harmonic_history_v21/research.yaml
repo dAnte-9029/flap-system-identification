@@ -1,0 +1,34 @@
+base: 5678d1f7384233dfb8e0297008519ecb42d91f7f
+source: Mission V20 D2
+train: [12,73,32086]
+dev: [5,34,15727]
+history: 26
+steps: 50
+dt: 0.02
+seeds: [17,23,42]
+updates: 8000
+optimizer: Adam
+loss: V20 weighted L2
+schedule: mission_phase_tcn.fit.schedule
+sampler: mission_expanded.train.sampling_plan uniform
+bands_ms: [[20,100],[120,200],[20,200],[220,500],[520,1000],[20,1000],[1000,1000]]
+aggregation: within-flight physical RMSE then equal flights within dates then dates then seeds
+bootstrap: 4000
+E0: [Full, wide, hard200, smooth120-320, equal]
+E1: [none, history, fixed, static, forward, reverse, frequency_interaction]
+ridge_per_row: 0.01
+models: {M0: Full, M1: wide, M2: wide_direct, M3: fixed_static, M4: adaptive_static, M5: forward, M6: reverse, M7: ordinary_history}
+head: 15 direct steps with smooth120-320 and shared pq feature readout
+harmonics: [1,2,3,4]
+nodes: 16
+strategies: [T1_frozen,T2_joint,T3_detached]
+extensions:
+  M8: 0.5
+  M9: 2.0
+  M10: P2 predicted phase difference
+  M11: learned scalar initialized at one
+  M12H: two harmonics
+  M12L: 24 nodes
+  M13: gate variance penalty
+  M14: gate variance penalty and 200-500ms transition
+  FixedDelta: adaptive analysis and train mean frequency propagation
