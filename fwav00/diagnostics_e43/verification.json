@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "donor_terms": 7027924,
+    "independent_decisions": 7552,
+    "open_decisions": 186087,
+    "truncated_runs": 4116,
+    "band_wait": 14193,
+    "offset": 18018,
+    "raw": 18018,
+    "N": 6006
+  },
+  "max_abs": {
+    "prefix": 0.0,
+    "V": 2.7755575615628914e-17,
+    "E41": 1.3877787807814457e-17,
+    "E42": 2.7755575615628914e-17,
+    "identities": 8.326672684688674e-17,
+    "summary": 5.551115123125783e-17,
+    "daily": 1.1102230246251565e-16,
+    "deletions": 1.1102230246251565e-16
+  },
+  "discrete_mismatches": 0,
+  "edge_tests": "passed",
+  "support_pairs": 36036,
+  "donor_audit_starts": 7,
+  "decisions": {
+    "net": false,
+    "increment": false,
+    "raw_positive": true,
+    "joint": true,
+    "upgrade": false,
+    "route": 4
+  }
+}
