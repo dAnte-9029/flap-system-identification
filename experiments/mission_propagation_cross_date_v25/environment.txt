@@ -1,0 +1,13 @@
+/home/zn/anaconda3/envs/flap-train-gpu/bin/python 3.11.14 torch 2.7.0+cu128 numpy 1.26.0 pandas 2.3.3 matplotlib 3.10.3
+mission_harmonic_history_v21/network.py
+mission_harmonic_history_v21/mission21.py
+mission_history_audit_v22/audit22.py
+mission_time_sharing_v23/model23.py
+mission_boundary_propagation_v24/core24.py
+mission_harmonic_history_v21/fit21.py
+mission_history_audit_v22/beats.py
+mission_harmonic_history_v21/scores.py
+mission_final_v20/final_model.py
+mission_objective/baselines.py
+0 GPU-3c1b267e-85c0-d179-2a14-4ae44cc6a267
+1 GPU-8779821a-e3ac-305e-698b-553198b51b1f
