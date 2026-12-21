@@ -1,0 +1,16 @@
+model,seed,weights,steps,parameters,training_s,median_ms,p95_ms,prefix,tail,device,replay_max,four_cell_tail_max
+B-V24,17,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_17.pt,8000,104629,12.31748640909791,1.0726395,1.20112195,0.0,0,,,4.053116e-06
+V31-A,17,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-A_17.pt,8000,99157,12.173127798363566,1.0008595,1.0594394,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,5.245208740234375e-06,4.053116e-06
+V31-B,17,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-B_17.pt,8000,94325,12.180742443539202,1.091062,1.1793118,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,5.364418029785156e-06,4.053116e-06
+V31-C,17,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-C_17.pt,8000,88853,11.531629852950571,1.0115310000000002,1.19492005,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,4.172325134277344e-06,4.053116e-06
+F,17,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_17.pt,8000,127669,14.04427901469171,1.048676,1.1527227999999998,0.0,0,,,
+V31-A,23,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-A_23.pt,8000,99157,12.091431020759046,1.0345665,1.1408239,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,5.602836608886719e-06,4.053116e-06
+V31-B,23,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-B_23.pt,8000,94325,12.19602417666465,1.0480795,1.11053345,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,5.7220458984375e-06,4.053116e-06
+V31-C,23,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-C_23.pt,8000,88853,11.47219704464078,1.1068045,1.24578595,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,5.602836608886719e-06,4.053116e-06
+F,23,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_23.pt,8000,127669,14.06025638896972,1.1892125,1.2555414,0.0,0,,,
+B-V24,23,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_23.pt,8000,104629,12.880007142201066,1.213025,1.29656235,0.0,0,,,4.053116e-06
+V31-B,42,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-B_42.pt,8000,94325,12.23942476324737,1.1890304999999999,1.24084745,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,4.231929779052734e-06,3.8146973e-06
+V31-C,42,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-C_42.pt,8000,88853,11.914921461604536,1.162005,1.21917455,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,4.649162292480469e-06,3.8146973e-06
+F,42,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_42.pt,8000,127669,14.188250923529267,1.020306,1.5240717499999998,0.0,0,,,
+B-V24,42,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_42.pt,8000,104629,12.457166316919029,1.1016970000000001,1.24453335,0.0,0,,,3.8146973e-06
+V31-A,42,mission-shared-history-v31/experiments/mission_shared_history_v31/local/V31-A_42.pt,8000,99157,12.17029691208154,1.000286,1.05541015,0.0,0,0 3c1b267e-85c0-d179-2a14-4ae44cc6a267,4.291534423828125e-06,3.8146973e-06
