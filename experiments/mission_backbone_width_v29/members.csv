@@ -1,0 +1,13 @@
+model,seed,weights,steps,parameters,training_s,median_ms,p95_ms,prefix,tail,same_width_max
+F,17,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_17.pt,8000,127669,14.04427901469171,0.8970955,0.93087385,0.0,0,3.8146973e-06
+B-V24,17,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_17.pt,8000,104629,12.31748640909791,0.8818825,0.91754805,0.0,0,3.8146973e-06
+F-32,17,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/F-32_17.pt,8000,90709,11.42466217186302,0.7650835,0.815477,0.0,0,3.8146973e-06
+B-V24-32,17,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/B-V24-32_17.pt,8000,67669,10.098278921097515,0.7993185,0.84345645,0.0,0,3.8146973e-06
+B-V24,23,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_23.pt,8000,104629,12.880007142201066,0.9238525,0.94655275,0.0,0,4.7683716e-06
+F-32,23,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/F-32_23.pt,8000,90709,12.004128579050304,0.7981944999999999,0.8296720000000001,0.0,0,3.8146973e-06
+B-V24-32,23,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/B-V24-32_23.pt,8000,67669,10.658392223529518,0.821327,0.8676739,0.0,0,3.8146973e-06
+F,23,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_23.pt,8000,127669,14.06025638896972,0.8939285,0.928758,0.0,0,4.7683716e-06
+F-32,42,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/F-32_42.pt,8000,90709,11.34413000009954,0.795844,0.8346755,0.0,0,3.8146973e-06
+B-V24-32,42,mission-backbone-width-v29/experiments/mission_backbone_width_v29/local/B-V24-32_42.pt,8000,67669,10.245315128937364,0.77203,0.79171805,0.0,0,3.8146973e-06
+F,42,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_42.pt,8000,127669,14.188250923529267,0.8630255,0.9155243,0.0,0,3.8146973e-06
+B-V24,42,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_42.pt,8000,104629,12.457166316919029,0.8793475,0.9043716,0.0,0,3.8146973e-06
