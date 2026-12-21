@@ -1,0 +1,16 @@
+model,seed,weights,steps,parameters,training_s,median_ms,p95_ms,prefix,tail,lead_norm,replay_max
+WH,17,mission-history-audit-v22/experiments/mission_history_audit_v22/local/WH_17.pt,8000,63541,11.40479890163988,0.817747,0.84474905,0.0,0,,
+WH-T,17,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-T_17.pt,8000,63594,11.376295387744904,0.8302765000000001,0.9063596999999999,0.0,0,0.20530621707439423,4.76837158203125e-06
+WH-TR,17,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-TR_17.pt,8000,63594,11.273234136402609,0.83037,0.85720065,0.0,0,0.6300429105758667,3.814697265625e-06
+B-V24,17,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_17.pt,8000,104629,12.31748640909791,0.9285635,0.9765446,0.0,0,,
+F,17,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_17.pt,8000,127669,14.04427901469171,0.9091155,0.9331347499999999,0.0,0,,
+WH-T,23,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-T_23.pt,8000,63594,11.38999639172107,0.8554014999999999,1.2935013999999998,0.0,0,0.21078211069107056,5.4836273193359375e-06
+WH-TR,23,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-TR_23.pt,8000,63594,11.441809678450229,0.8310435,0.87072135,0.0,0,0.7749161124229431,5.245208740234375e-06
+B-V24,23,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_23.pt,8000,104629,12.880007142201066,0.923181,0.9433085,0.0,0,,
+F,23,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_23.pt,8000,127669,14.06025638896972,0.9074804999999999,0.9981013,0.0,0,,
+WH,23,mission-history-audit-v22/experiments/mission_history_audit_v22/local/WH_23.pt,8000,63541,11.829297131858766,0.8304435,0.8638062,0.0,0,,
+WH-TR,42,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-TR_42.pt,8000,63594,11.3294712100178,0.8405475,0.8756132,0.0,0,0.5278974175453186,4.738569259643555e-06
+B-V24,42,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_42.pt,8000,104629,12.457166316919029,0.9300225,0.9902742999999999,0.0,0,,
+F,42,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_42.pt,8000,127669,14.188250923529267,0.903741,0.92676025,0.0,0,,
+WH,42,mission-history-audit-v22/experiments/mission_history_audit_v22/local/WH_42.pt,8000,63541,10.933451125398278,0.8148945000000001,0.8393996,0.0,0,,
+WH-T,42,mission-lead-padding-v30/experiments/mission_lead_padding_v30/local/WH-T_42.pt,8000,63594,11.0378255257383,0.8208805,0.84681535,0.0,0,0.21646009385585785,4.157423973083496e-06
