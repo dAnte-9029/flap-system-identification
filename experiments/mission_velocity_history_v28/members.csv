@@ -1,0 +1,16 @@
+model,seed,weights,steps,parameters,training_s,median_ms,p95_ms,prefix,tail
+F,17,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_17.pt,8000,127669,14.04427901469171,0.8696284999999999,0.9277114999999999,0.0,0
+F4,17,mission-time-sharing-v23/experiments/mission_time_sharing_v23/local/F4_17.pt,8000,87829,13.221398098394276,0.877924,0.9473089499999999,0.0,0
+B,17,mission-local-simplification-v27/experiments/mission_local_simplification_v27/local/D27B_17.pt,8000,90805,13.018713830970228,0.9046275,0.92634255,0.0,0
+B-V4,17,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V4_17.pt,8000,93109,12.57094371598214,0.8924235,0.9495336,0.0,0
+B-V24,17,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_17.pt,8000,104629,12.31748640909791,0.9083135,0.94605065,0.0,0
+F4,23,mission-time-sharing-v23/experiments/mission_time_sharing_v23/local/F4_23.pt,8000,87829,13.012788333930075,0.8861865,0.9431712999999999,0.0,0
+B,23,mission-local-simplification-v27/experiments/mission_local_simplification_v27/local/D27B_23.pt,8000,90805,12.082887492142618,0.8628405,0.9094864,0.0,0
+B-V4,23,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V4_23.pt,8000,93109,13.107605988159776,0.9135139999999999,0.9479054,0.0,0
+B-V24,23,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_23.pt,8000,104629,12.880007142201066,0.8802065,0.92403205,0.0,0
+F,23,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_23.pt,8000,127669,14.06025638896972,0.9057685,0.9394664,0.0,0
+B,42,mission-local-simplification-v27/experiments/mission_local_simplification_v27/local/D27B_42.pt,8000,90805,12.65817582886666,0.8661845,0.9154856499999999,0.0,0
+B-V4,42,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V4_42.pt,8000,93109,12.468481951393189,0.8903574999999999,0.93202865,0.0,0
+B-V24,42,mission-velocity-history-v28/experiments/mission_velocity_history_v28/local/B-V24_42.pt,8000,104629,12.457166316919029,0.886135,0.9269226,0.0,0
+F,42,mission-harmonic-history-v21/experiments/mission_harmonic_history_v21/local/M14M10_T3_42.pt,8000,127669,14.188250923529267,0.9026985000000001,0.9439004,0.0,0
+F4,42,mission-time-sharing-v23/experiments/mission_time_sharing_v23/local/F4_42.pt,8000,87829,12.969661655835807,0.9197145,0.9588801499999999,0.0,0
