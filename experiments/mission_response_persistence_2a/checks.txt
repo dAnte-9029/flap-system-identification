@@ -1,0 +1,6 @@
+synthetic False -0.002863488339541919 -7.448780695953425e-05 6.591772108462015e-05
+synthetic True 0.07579714337107431 0.1583479505740314 0.001483202405539364
+basis 6.328271240363392e-15
+identity, timing, neighbor uniqueness, future perturbation and 50 suffix checks passed
+60 windows, both beats, four arms, max error 2.4980018054066022e-15
+direct weighting macro error 4.95593149851814e-14
