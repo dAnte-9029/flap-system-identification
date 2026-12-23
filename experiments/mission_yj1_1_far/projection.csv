@@ -1,0 +1,4 @@
+model,speed_bin,coverage,tangent,normal,total,residual
+wide,all,1,0.06046657897,0.1109249717,0.1713915506,1.130806429e-18
+wide,low,0,,,,
+wide,regular,1,0.06046657897,0.1109249717,0.1713915506,1.130806429e-18
