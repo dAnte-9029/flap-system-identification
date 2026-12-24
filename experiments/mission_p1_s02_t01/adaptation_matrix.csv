@@ -1,0 +1,20 @@
+候选,本地HEAD短号,许可依据,依赖依据,路线,同信息条件,首检,工作量与取舍
+PFNN,私有不列,私有不分发,不披露,载荷到状态需新增系统,缺物理与操纵定义,相位和尺度及力矩基准,暂缓
+quadrotor-tcn,6d4448085c58,未见根许可,env.yml torch 1.4.0,接口 End2EndNet_3,固定统计后逐步条件,跨时归一化和轴序,优先 一次卷积序列
+TiDE/tide,b58316bfe718,models.py Apache-2.0,requirements.txt TF 2.10.1,接口 共享轴模型,保持可整段或逐前缀打包,展平前隔离后缀与窗,备选 1或50份编码
+CycleNet,d807e51fc2dc,LICENSE Apache-2.0,requirements.txt torch未锁版,接口 固定周期,受限 无参考和P2,索引起点,低成本对照
+CycleNet 机械查表,d807e51fc2dc,同上,同上,改法,仅变速查表仍无独立参考通路,回绕与插值,暂缓
+POEM,4a36688feaa2,未见根许可,requirements.txt torch 2.6.0,接口 自估相位,逐步条件作标记,26点末端覆盖,优先但先核窗口
+POEM 外置时钟,4a36688feaa2,同上,同上,改法 P2替代自估,需保留独立参考通路,旋转方向和前缀,暂缓
+PhaseFormer,3e7f202b1100,未见根许可,README torch及Lightning≥2.1,接口 固定槽,受限 无逐步条件,循环补齐错槽,暂缓
+PhaseFormerPlus,3e7f202b1100,同上,README torch 2.6.0与Lightning 2.6.5,接口 需补齐截断,受限 无逐步条件,共同整除和单拍退化,暂缓
+PhaseFormer_TSL,ed1db61c6abf,LICENSE MIT,requirements.txt torch 1.7.1,基础版同族,受限 无逐步条件,补齐截断,不重复计
+deepSI,3851ebda1914,LICENSE BSD-3-Clause,models.py torch与nonlinear_benchmarks,接口 SUBNET,逐步条件与历史编码分离,先读后推,优先 50次转移
+deepSI-legacy,109cf74f49a7,LICENSE BSD-3-Clause,setup.py 0.3.29与requirements.txt torch,旧版同族,限无未来创新路径,直通和标签隔离,不重复计
+encoder-automatica-experiments,ee6b66486923,未见根许可,environment.yml torch 1.10.0及旧deepSI接口,旧版实验入口,排除右侧越界与创新回填,入口名称差异,不重复计
+CT-subnet,fc4df7a2d630,未见根许可,environment.yml torch 1.10.0及README deepSI 3.13,接口 连续SUBNET,逐区间保持,时间尺度与首读,暂缓 约200次导数
+CT-subnet Latent Neural ODE,fc4df7a2d630,内置求解器LICENSE MIT不覆盖全仓,本地torchdiffeq外部输入分支,改法 限历史后验,需改整段重构,逆读范围与输入保持,暂缓 每样本约300次导数
+structured_NODEs,b12c9450652e,LICENSE.md MIT,requirements.txt torch与torchdiffeq,替换筛查,待核,识别长度,暂不替换
+HiP-RSSM,f4adef0ce5ed,未见根许可,contextualRKN.py torch,替换筛查,待核,上下文来源,暂不替换
+MTS3,ab971c0ec43d,未见根许可,requirements.txt torch 1.13.1,替换筛查,待核,跨块掩码,暂不替换
+TiDHy,5c6c7cfd8a61,LICENSE GPL-3.0文本,TiDHy_nnx_vmap.py JAX与NNX,替换筛查,待核,迭代隐态推断,暂不替换
