@@ -1,0 +1,7 @@
+{
+ "parent":"5c02071ae633db20561728f87ea27b2c1b3fa11c",
+ "seed":20261224,"draws":10000,"workers":10,
+ "ridge":0.01,"rbf":0.001,
+ "primary":[["GH","p"],["GH","q"],["GL","xy"]],
+ "tails":[0.835,99.165]
+}
