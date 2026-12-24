@@ -1,0 +1,13 @@
+{
+ "parent":"5e51091480a365d0ed4a517d27b258d55a906a5e",
+ "reference":"e143e8baaee98d52b9a623e4416b35f551479c4c",
+ "days":[[6,14,18,25],[11,15,23,27],[12,17,24,29]],
+ "seeds":[17,23,42], "delay":[5,5,4],
+ "support":["TS","dense"], "primary":"TS",
+ "bands":{"near":[0,10],"mid":[10,25],"far":[25,50],"all":[0,50],"end":[49,50]},
+ "risk":"mean seeds of mean dates of mean flights of mean windows of mean squared errors. Sum axes before root",
+ "components":["far","mean2","centered"],
+ "models":"hold, ridge and rbf main B BL BH BLH BR BLHR plus BRL BRH on TS, W Full F B4 WW X on both",
+ "pairs":"B4 same seed Full/W, WW unordered distinct W, X ordered distinct Full/W. Uniform. Compare against W and mean member MSE. Also compare B4 vs WW and averaging gains.",
+ "draws":10000,"rng":20261224,"quantiles":[0.025,0.975]
+}
