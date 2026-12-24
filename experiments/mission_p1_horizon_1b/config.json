@@ -1,0 +1,14 @@
+{
+ "parent":"9f2e842f543183297def2e298b484173aae8a404",
+ "train":"V25 Mission 2026-09 TS",
+ "days":[[6,14,18,25],[11,15,23,27],[12,17,24,29]],
+ "counts":[848,984,2250],
+ "delay":[5,5,4],
+ "history":[0,25],"short":[8,24],"origin":25,"steps":50,"dt":0.02,
+ "rcond":1e-10,"old_seconds":[5,10],
+ "main":["C","CP","B","BL","BH","BLH","BR","BLHR"],
+ "old":["BL","BLH","BLO","BLHO"],
+ "ridge":0.01,"weak":0.001,"strong":0.1,"rbf":0.001,
+ "clock_seed":17,"seed":20261224,"draws":10000,"workers":10,
+ "versions":{"python":"3.11.14","numpy":"1.26.0","scipy":"1.15.3","pandas":"2.3.3","matplotlib":"3.10.3"}
+}
