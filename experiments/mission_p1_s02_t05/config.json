@@ -1,0 +1,169 @@
+{
+  "id": "P1-S02-T05-R01",
+  "base": "3d46f1e1891f33192b3649e963039b5fbac7fc4c",
+  "seeds": [
+    17,
+    23,
+    42
+  ],
+  "stages": [
+    [
+      3200,
+      32
+    ],
+    [
+      4800,
+      128
+    ]
+  ],
+  "warmup": 400,
+  "peak": 0.001,
+  "end_ratio": 0.01,
+  "adamw": [
+    0.9,
+    0.999
+  ],
+  "decay": 0.0001,
+  "clip": 1,
+  "loss": "J-xy Add-xy (S+3*xy)/600, otherwise S/300",
+  "sampling": "numpy PCG64 SeedSequence([seed,fold]), replacement, T01 dense training order",
+  "evaluation": "final RR TS+dense, TS paths BR J G J-static and J split clock",
+  "pairs": [
+    [
+      "J",
+      "BR-44"
+    ],
+    [
+      "J-127",
+      "BR-127"
+    ],
+    [
+      "J",
+      "G"
+    ],
+    [
+      "J",
+      "J-static"
+    ],
+    [
+      "G",
+      "J-static"
+    ],
+    [
+      "J-xy",
+      "J"
+    ],
+    [
+      "Add-xy",
+      "Add"
+    ],
+    [
+      "J-xy",
+      "BR-xy"
+    ],
+    [
+      "Add-xy",
+      "BR-xy"
+    ],
+    [
+      "J-xy",
+      "Add-xy"
+    ],
+    [
+      "BR-xy",
+      "BR"
+    ],
+    [
+      "BR-44",
+      "BR"
+    ],
+    [
+      "BR-127",
+      "BR"
+    ],
+    [
+      "BR-127",
+      "BR-44"
+    ],
+    [
+      "J-127",
+      "J"
+    ],
+    [
+      "J",
+      "BR"
+    ],
+    [
+      "Add",
+      "BR"
+    ],
+    [
+      "Add",
+      "J"
+    ],
+    [
+      "G",
+      "J"
+    ],
+    [
+      "BR-44",
+      "F"
+    ],
+    [
+      "BR-127",
+      "F"
+    ],
+    [
+      "J-127",
+      "F"
+    ]
+  ],
+  "bootstrap": [
+    20261224,
+    10000
+  ],
+  "batch_cost": 128,
+  "params": {
+    "BR": 40974,
+    "BRL": 41998,
+    "BRH": 43022,
+    "J": 44046,
+    "J-static": 44046,
+    "Add": 43854,
+    "BR-time": 40974,
+    "BR-xy": 40974,
+    "BR-mean": 40974,
+    "BR-44": 44070,
+    "BR-127": 126894,
+    "J-127": 126462,
+    "J-xy": 44046,
+    "Add-xy": 43854,
+    "G": 46094
+  },
+  "widths": {
+    "BR-44": [
+      56,
+      100
+    ],
+    "BR-127": [
+      168,
+      128
+    ],
+    "J-127": [
+      160,
+      128
+    ],
+    "J-xy": [
+      56,
+      64
+    ],
+    "Add-xy": [
+      56,
+      64
+    ],
+    "G": [
+      56,
+      64
+    ]
+  }
+}
