@@ -1,0 +1,89 @@
+{
+  "id": "P1-S02-T04-R01",
+  "base": "4087c84bbad2c4f2d55b70c52d48b50133e8b88f",
+  "seeds": [
+    17,
+    23,
+    42
+  ],
+  "stages": [
+    [
+      3200,
+      32
+    ],
+    [
+      4800,
+      128
+    ]
+  ],
+  "warmup": 400,
+  "peak": 0.001,
+  "end_ratio": 0.01,
+  "adamw": [
+    0.9,
+    0.999
+  ],
+  "decay": 0.0001,
+  "clip": 1,
+  "loss": "BR-time equal bands; BR-xy (S+3*xy)/600; BR-mean (S+75*far_xy_mean_squared)/450; otherwise S/300",
+  "sampling": "numpy PCG64 SeedSequence([seed,fold]), replacement, T01 dense training order",
+  "evaluation": "T01 TS primary and dense, BR and J TS direct x clock; final update",
+  "pairs": [
+    [
+      "J",
+      "BR"
+    ],
+    [
+      "J",
+      "BRL"
+    ],
+    [
+      "BRL",
+      "BR"
+    ],
+    [
+      "BRH",
+      "BR"
+    ],
+    [
+      "J",
+      "BRH"
+    ],
+    [
+      "J",
+      "J-static"
+    ],
+    [
+      "Add",
+      "J"
+    ],
+    [
+      "BR-time",
+      "BR"
+    ],
+    [
+      "BR-xy",
+      "BR"
+    ],
+    [
+      "BR-mean",
+      "BR"
+    ]
+  ],
+  "bootstrap": [
+    20261224,
+    10000
+  ],
+  "batch_cost": 128,
+  "params": {
+    "BR": 40974,
+    "BRL": 41998,
+    "BRH": 43022,
+    "J": 44046,
+    "J-static": 44046,
+    "Add": 43854,
+    "BR-time": 40974,
+    "BR-xy": 40974,
+    "BR-mean": 40974
+  }
+}
