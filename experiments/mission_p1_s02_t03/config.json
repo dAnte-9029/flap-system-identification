@@ -1,0 +1,11 @@
+{
+ "id":"P1-S02-T03-R01","base":"ca8dbd5224c3af32a42e6aafce78bfd0f2ecae26",
+ "main":["BR","TCN","SUBNET","CT"],"seeds":[17,23,42],"POEM":[17],
+ "stages":[[3200,32],[4800,128]],"warmup":400,"peak":0.001,"poem_peak":0.0001,"end_ratio":0.01,
+ "adamw":[0.9,0.999],"decay":0.0001,"clip":1,"loss":"FP32 mean standardized squared error B x 50 x 6, final update",
+ "sampling":"numpy PCG64 SeedSequence([seed,fold]), replacement, T01 dense training order",
+ "evaluation":"T01 config and score, TS primary, dense separate, TS flat history and held references separately",
+ "pairs":[["TCN","BR"],["SUBNET","BR"],["CT","BR"],["CT","SUBNET"]],
+ "selection":"minimax percentage regret near/far vel/rate, exact ties GPU single total P95; Pareto including latency; tolerance 0,1,2 and continuous",
+ "bootstrap":[20261224,10000],"batch_cost":128
+}
