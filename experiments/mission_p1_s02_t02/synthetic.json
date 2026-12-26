@@ -1,0 +1,8 @@
+{
+  "synthetic_only": true,
+  "seed": 9029,
+  "clock": {"delay": 0, "p": 0.8, "bias": 3.0, "gain": 4.0},
+  "state_scale": [0.5, 0.5, 3, 3, 2, 4, 4, 4],
+  "mark_center": [0, 0, 0.5, 0, 0, 5],
+  "mark_scale": [0.5, 0.5, 0.25, 1, 1, 2]
+}
